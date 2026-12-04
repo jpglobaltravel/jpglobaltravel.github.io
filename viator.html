@@ -156,12 +156,8 @@
       document.title = lang === 'pt' ? 'Passeios e experiências | JP Global Travel' : 'Excursiones y experiencias | JP Global Travel';
       document.querySelectorAll('[data-t]').forEach(el => { const value=t[el.dataset.t]; if(value) el.textContent=value; });
       if (expired) {
-        document.getElementById('promo-heading').textContent=t['expired-title'];
-        document.querySelector('.promo .code').hidden=true;
-        document.querySelector('.promo [data-t="limited"]').hidden=true;
-        document.querySelector('.promo [data-t="expiry"]').hidden=true;
-        document.querySelector('.promo [data-t="offer"]').textContent=t['expired-body'];
-      }
+  document.querySelector('.promo').style.display = 'none';
+}
       select.value=lang;
     }
     select.addEventListener('change', ev => {
