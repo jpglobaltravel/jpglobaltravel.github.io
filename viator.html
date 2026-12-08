@@ -3,10 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Reserva excursiones y experiencias Viator desde JP Global Travel. Acceso para viajeros de Chile y Brasil.">
+  <meta name="description" content="Descubre y reserva excursiones, tours guiados y experiencias en Río de Janeiro, Santiago, Capadocia y destinos de todo el mundo con JP Global Travel y Viator.">
   <meta name="theme-color" content="#192f44">
-  <title>Excursiones y experiencias | JP Global Travel</title>
+  <title>Excursiones y experiencias por el mundo | JP Global Travel</title>
+  <link rel="canonical" href="https://jpglobaltravel.com/viator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JP Global Travel">
+  <meta property="og:title" content="Excursiones y experiencias por el mundo | JP Global Travel">
+  <meta property="og:description" content="Explora tours, actividades y experiencias en destinos de todo el mundo.">
+  <meta property="og:url" content="https://jpglobaltravel.com/viator.html">
+  <meta property="og:image" content="https://jpglobaltravel.com/portada-excursiones.png">
+  <meta property="og:image:alt" content="Collage ilustrativo de Río de Janeiro, Santiago, Capadocia y Paraty">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Excursiones y experiencias por el mundo","url":"https://jpglobaltravel.com/viator.html","inLanguage":"es","publisher":{"@type":"Organization","name":"JP Global Travel","url":"https://jpglobaltravel.com/"}}</script>
   <style>
+    .cover { margin:0; width:100%; background:#fff; }
+    .cover img { display:block; width:100%; height:auto; }
     :root { --navy:#253443; --deep:#162b40; --gold:#b69a63; --cream:#faf8f3; --muted:#607080; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
@@ -66,9 +78,10 @@
   </header>
 
   <main>
+    <figure class="cover"><img src="portada-excursiones.png" alt="Collage ilustrativo de Río de Janeiro, Santiago, globos de Capadocia y calles de Paraty" fetchpriority="high"></figure>
     <section class="intro">
-      <div class="eyebrow">JP GLOBAL TRAVEL · VIATOR</div>
-      <h1 data-t="title">Experiencias que transforman cada viaje.</h1>
+      <div class="eyebrow">JP GLOBAL TRAVEL</div>
+      <h1 data-t="title">Excursiones y experiencias por el mundo</h1>
       <p class="lead" data-t="intro">Descubre tours, excursiones y actividades por el mundo a través de nuestros enlaces personalizados de Viator. Elige la opción correspondiente a tu país y explora a tu ritmo.</p>
       <div class="rule"></div>
     </section>
@@ -130,21 +143,12 @@
       </div>
     </section>
 
-    <section class="promo" id="promocion" aria-labelledby="promo-heading">
-      <div class="promo-inner">
-        <div class="eyebrow" data-t="limited">BENEFICIO POR TIEMPO LIMITADO</div>
-        <h2 class="promotitle" id="promo-heading" data-t="discount">10 % de descuento</h2>
-        <div class="code">FALLSAVE10</div>
-        <p data-t="offer">Utiliza este código antes de pagar para obtener un 10 % de descuento en experiencias Viator elegibles.</p>
-        <p class="fine" data-t="expiry">Válido para reservas hasta el 2 de diciembre de 2026. Sujeto a exclusiones y condiciones de Viator. El descuento no incluye automáticamente vuelos ni alojamientos.</p>
-      </div>
-    </section>
     <section class="section" aria-labelledby="how-title">
       <h2 id="how-title" data-t="how-title">Así de sencillo</h2>
       <div class="how">
         <div><strong>01</strong><span data-t="how-1">Elige el enlace de Chile o Brasil.</span></div>
         <div><strong>02</strong><span data-t="how-2">Busca el destino y la experiencia que te interesa.</span></div>
-        <div><strong>03</strong><span data-t="how-3">Si la experiencia participa en la promoción, ingresa FALLSAVE10 antes de finalizar la reserva.</span></div>
+        <div><strong>03</strong><span data-t="how-3">Consulta disponibilidad, condiciones y precio final antes de reservar.</span></div>
       </div>
     </section>
   </main>
@@ -153,32 +157,27 @@
   (() => {
     const translations = {
       es: {
-        home:'Inicio', services:'Servicios', contact:'Cotizar viaje', title:'Experiencias que transforman cada viaje.',
+        home:'Inicio', services:'Servicios', contact:'Cotizar viaje', title:'Excursiones y experiencias por el mundo',
         intro:'Descubre tours, excursiones y actividades por el mundo a través de nuestros enlaces personalizados de Viator. Elige la opción correspondiente a tu país y explora a tu ritmo.',
         choose:'¿Desde dónde nos visitas?', 'choose-sub':'Selecciona el acceso para Chile o Brasil. Ambos te llevan a Viator para elegir experiencias en destinos de todo el mundo.',
         'chile-title':'Viajeros de Chile', 'chile-desc':'Visita Viator en español y descubre experiencias en Brasil, Argentina, Perú, España y muchos destinos más.',
         'chile-button':'EXPLORAR VIATOR CHILE ↗','brasil-title':'Viajeros de Brasil',
         'brasil-desc':'Visita Viator en portugués y descubre experiencias en Chile, Argentina, Perú, España y muchos destinos más.',
-        'brasil-button':'EXPLORAR VIATOR BRASIL ↗', limited:'BENEFICIO POR TIEMPO LIMITADO',discount:'10 % de descuento',
-        offer:'Utiliza este código antes de pagar para obtener un 10 % de descuento en experiencias Viator elegibles.',
-        expiry:'Válido para reservas hasta el 2 de diciembre de 2026. Sujeto a exclusiones y condiciones de Viator. El descuento no incluye automáticamente vuelos ni alojamientos.',
+        'brasil-button':'EXPLORAR VIATOR BRASIL ↗',
         'how-title':'Así de sencillo','how-1':'Elige el enlace de Chile o Brasil.','how-2':'Busca el destino y la experiencia que te interesa.',
-        'how-3':'Si la experiencia participa en la promoción, ingresa FALLSAVE10 antes de finalizar la reserva.',
-        footer:'Asesoría personalizada de viajes',back:'Volver a la página principal', 'expired-title':'La promoción ha finalizado',
-        'expired-body':'Puedes seguir explorando y reservando experiencias desde nuestros enlaces de Viator. Las ofertas vigentes se muestran directamente en la plataforma.'
+        'how-3':'Consulta disponibilidad, condiciones y precio final antes de reservar.',
+        footer:'Asesoría personalizada de viajes',back:'Volver a la página principal'
       },
       pt: {
-        home:'Início', services:'Serviços', contact:'Solicitar cotação',title:'Experiências que transformam cada viagem.',
+        home:'Início', services:'Serviços', contact:'Solicitar cotação',title:'Passeios e experiências pelo mundo',
         intro:'Descubra passeios, excursões e atividades pelo mundo por meio dos nossos links personalizados da Viator. Escolha a opção do seu país e explore no seu ritmo.',
         choose:'De onde você está nos visitando?', 'choose-sub':'Escolha o acesso para o Chile ou para o Brasil. Os dois levam à Viator, com experiências em destinos de todo o mundo.',
         'chile-title':'Viajantes do Chile','chile-desc':'Acesse a Viator em espanhol e descubra experiências no Brasil, na Argentina, no Peru, na Espanha e em muitos outros destinos.',
         'chile-button':'EXPLORAR VIATOR CHILE ↗','brasil-title':'Viajantes do Brasil',
         'brasil-desc':'Acesse a Viator em português e descubra experiências no Chile, na Argentina, no Peru, na Espanha e em muitos outros destinos.',
-        'brasil-button':'EXPLORAR VIATOR BRASIL ↗', limited:'BENEFÍCIO POR TEMPO LIMITADO',discount:'10% de desconto',
-        offer:'Use este código antes de concluir o pagamento para obter 10% de desconto em experiências Viator elegíveis.',
-        expiry:'Válido para reservas realizadas até 2 de dezembro de 2026. Sujeito às condições e exclusões da Viator. O desconto não inclui automaticamente passagens aéreas nem hospedagem.',
+        'brasil-button':'EXPLORAR VIATOR BRASIL ↗',
         'how-title':'É muito simples','how-1':'Escolha o link do Chile ou do Brasil.','how-2':'Busque o destino e a experiência de seu interesse.',
-        'how-3':'Se a experiência participar da promoção, insira FALLSAVE10 antes de concluir a reserva.',
+        'how-3':'Confira a disponibilidade, as condições e o preço final antes de reservar.',
         footer:'Assessoria de viagens personalizada', back:'Voltar à página inicial','expired-title':'A promoção terminou',
         'expired-body':'Você ainda pode explorar e reservar experiências usando nossos links da Viator. Confira as ofertas disponíveis diretamente na plataforma.'
       }
@@ -186,16 +185,12 @@
     const select = document.getElementById('lang');
     const requested = new URLSearchParams(location.search).get('lang');
     const language = requested === 'pt' ? 'pt' : requested === 'es' ? 'es' : 'es';
-    const promotionEnd = Date.parse('2026-12-03T05:00:00Z'); // Dec 2, 23:59:59 EST
-    const expired = Date.now() >= promotionEnd;
     function translate(lang) {
       const t = translations[lang];
       document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'es';
-      document.title = lang === 'pt' ? 'Passeios e experiências | JP Global Travel' : 'Excursiones y experiencias | JP Global Travel';
+      document.title = lang === 'pt' ? 'Passeios e experiências | JP Global Travel' : 'Excursiones y experiencias por el mundo | JP Global Travel';
       document.querySelectorAll('[data-t]').forEach(el => { const value=t[el.dataset.t]; if(value) el.textContent=value; });
-      if (expired) {
-  document.querySelector('.promo').style.display = 'none';
-}
+
       select.value=lang;
     }
     select.addEventListener('change', ev => {
