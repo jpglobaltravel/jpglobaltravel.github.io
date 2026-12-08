@@ -74,6 +74,28 @@ main > #excursiones-rio { order: 4; }
 main > #excursiones-destacadas { order: 5; }
 main > section[aria-labelledby="how-title"] { order: 6; }
 main > .section { width: 100%; }
+
+main > section[aria-labelledby="choice-title"] .choices {
+  display: flex;
+  justify-content: center;
+}
+main > section[aria-labelledby="choice-title"] .choice {
+  text-align: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+main > section[aria-labelledby="choice-title"] .choice img,
+main > section[aria-labelledby="choice-title"] .choice .flag,
+main > section[aria-labelledby="choice-title"] .choice h3,
+main > section[aria-labelledby="choice-title"] .choice p {
+  display: none;
+}
+html[lang="es"] .choices .choice:nth-child(2),
+html[lang="pt-BR"] .choices .choice:nth-child(1) {
+  display: none;
+}
 </style>
 </head>
 <body>
