@@ -1,3 +1,108 @@
+
+Cargando mensajes anteriores…
+vamos con el portuges
+Vamos, amigo. Solo faltan tres reemplazos en portugués. Utiliza Ctrl + H y presiona Replace All en cada uno.
+
+1. Introducción
+Buscar:
+
+Escolha a opção do seu país e explore no seu ritmo.
+Reemplazar por:
+
+Escolha seu próximo destino e explore no seu ritmo.
+2. Acceso mundial
+Buscar:
+
+Escolha o acesso para o Chile ou para o Brasil. Os dois levam à Viator, com experiências em destinos de todo o mundo.
+Reemplazar por:
+
+Acesse nosso catálogo mundial de passeios e descubra experiências em destinos de todo o mundo com a Viator.
+3. Instrucciones de reserva
+Buscar:
+
+Escolha o link do Chile ou do Brasil.
+Reemplazar por:
+
+Acesse a Viator pelo nosso botão de exploração.
+Una vez realizados los tres reemplazos, ya puedes presionar Commit changes.
+
+Después comprobaremos la página en español y portugués. Conservamos el widget de Río, las excursiones destacadas, los enlaces de afiliación y el SEO existente. Queda pendiente únicamente la traducción de las secciones específicas de Río y la reorganización interna del HTML.
+
+Bien porque los anteriores no le puse reemplazar todo.
+Amigo, si en los cambios anteriores utilizaste Replace en lugar de Replace All, es posible que algunos textos antiguos hayan quedado en las traducciones.
+
+No presiones Commit changes todavía.
+
+Para evitar revisar cada reemplazo nuevamente, copia todo el código actualizado con Ctrl + A y Ctrl + C y pégalo aquí.
+
+Revisaré de una sola vez:
+
+Los textos en español y portugués.
+
+El botón universal de Viator.
+
+El widget y las excursiones de Río.
+
+Los enlaces de afiliación.
+
+El SEO y los metadatos Open Graph.
+
+Así confirmamos que todo esté correcto antes de guardar. No necesitas repetir ningún cambio por ahora.
+
+
+Texto pegado.txt
+Documento
+
+Ha pensado durante 19s
+Amigo, revisé todo el código. Efectivamente, habían quedado varios textos antiguos en español y portugués.
+
+Ya los corregí directamente en el archivo completo. Además, ordené internamente el HTML para que no dependamos de los cambios visuales mediante CSS.
+
+Código Viator corregido
+
+Archivo completo, listo para copiar y pegar.
+Descargar código completo corregido⁠
+
+Todo lo que quedó incorporado
+ Un único botón de acceso mundial a Viator.
+
+ Cambio automático del enlace según el idioma ES/PT.
+
+ Widget original de Río de Janeiro.
+
+ Excursión individual de Río y su enlace de reserva.
+
+ Identificador de afiliado original.
+
+ SEO, Open Graph y datos estructurados.
+
+ Portada y estética original.
+
+¿Qué haces ahora?
+Descarga el archivo que te dejé arriba.
+
+Ábrelo y presiona Ctrl + A, luego Ctrl + C.
+
+Regresa al editor de GitHub.
+
+Haz clic dentro del código y presiona Ctrl + A, luego Ctrl + V.
+
+Presiona Commit changes y confirma.
+
+No tienes que buscar ni reemplazar ninguna palabra más.
+
+He comprobado la estructura del archivo y la conservación de los identificadores originales. Queda pendiente comprobar el funcionamiento en la web publicada y la atribución efectiva de las reservas. Las descripciones específicas de Río permanecen en español.
+
+Hagamos una sola actualización y terminemos esta etapa.
+
+
+viator-corregido.txt
+Documento
+Tu biblioteca de archivos está llena. Los archivos nuevos no se guardarán en tu biblioteca, pero puedes seguir usándolos en este chat. Para guardar archivos nuevos para más tarde, libera espacio o amplía tu almacenamiento.
+
+
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -63,39 +168,7 @@
     @media(max-width:700px) { .header { flex-direction:column; gap:0; padding:12px 10px 15px; } .brand img{width:130px} .nav{gap:16px; justify-content:center} .intro { padding:52px 21px 55px; } .lead{font-size:15px} .section { padding:49px 20px 59px; } .choices{grid-template-columns:1fr;gap:16px} .choice{padding:27px 25px} .choice p{min-height:0}.how{grid-template-columns:1fr;gap:8px} .how div{padding-top:15px} }
   img[src$="portada-excursiones.png"] { display:block; width:60% !important; height:auto !important; margin:20px auto; } @media(max-width:700px) { img[src$="portada-excursiones.png"] { width:100% !important; } }
   
-main {
-  display: flex;
-  flex-direction: column;
-}
-main > .cover { order: 1; }
-main > .intro { order: 2; }
-main > section[aria-labelledby="choice-title"] { order: 3; }
-main > #excursiones-rio { order: 4; }
-main > #excursiones-destacadas { order: 5; }
-main > section[aria-labelledby="how-title"] { order: 6; }
-main > .section { width: 100%; }
-
-main > section[aria-labelledby="choice-title"] .choices {
-  display: flex;
-  justify-content: center;
-}
-main > section[aria-labelledby="choice-title"] .choice {
-  text-align: center;
-  background: transparent;
-  border: 0;
-  box-shadow: none;
-  padding: 0;
-}
-main > section[aria-labelledby="choice-title"] .choice img,
-main > section[aria-labelledby="choice-title"] .choice .flag,
-main > section[aria-labelledby="choice-title"] .choice h3,
-main > section[aria-labelledby="choice-title"] .choice p {
-  display: none;
-}
-html[lang="es"] .choices .choice:nth-child(2),
-html[lang="pt-BR"] .choices .choice:nth-child(1) {
-  display: none;
-}
+    .world-access { text-align:center; }
 </style>
 </head>
 <body>
@@ -117,10 +190,16 @@ html[lang="pt-BR"] .choices .choice:nth-child(1) {
     <section class="intro">
       <div class="eyebrow">JP GLOBAL TRAVEL</div>
       <h1 data-t="title">Excursiones y experiencias</h1>
-      <p class="lead" data-t="intro">Descubre tours, excursiones y actividades por el mundo a través de nuestros enlaces personalizados de Viator. Elige la opción correspondiente a tu país y explora a tu ritmo.</p>
+      <p class="lead" data-t="intro">Descubre tours, excursiones y actividades por el mundo a través de nuestros enlaces personalizados de Viator. Elige tu próximo destino y explora a tu ritmo.</p>
       <div class="rule"></div>
     </section>
- <section class="section" id="excursiones-rio">
+
+    <section class="section world-access" aria-labelledby="choice-title">
+      <h2 id="choice-title" data-t="choose">Explora experiencias por el mundo</h2>
+      <p class="section-sub" data-t="choose-sub">Busca tu próximo destino y reserva directamente con Viator.</p>
+      <a id="world-link" class="cta" href="https://www.viator.com/es-CL/?pid=P00006875&amp;uid=U00892229&amp;mcid=58086&amp;currency=USD" target="_blank" rel="noopener noreferrer sponsored" data-t="world-button">EXPLORA EL MUNDO CON VIATOR ↗</a>
+    </section>
+    <section class="section" id="excursiones-rio">
   <h2>Río de Janeiro y sus alrededores</h2>
 
   <p class="section-sub">
@@ -157,31 +236,12 @@ html[lang="pt-BR"] .choices .choice:nth-child(1) {
   <a class="cta" href="/excursion-rio-de-janeiro.html">VER EXCURSIÓN Y RESERVAR</a>
   </article>
 </section>
-   <section class="section" aria-labelledby="choice-title">
-      <h2 id="choice-title" data-t="choose">¿Desde dónde nos visitas?</h2>
-      <p class="section-sub" data-t="choose-sub">Selecciona el acceso para Chile o Brasil. Ambos te llevan a la plataforma Viator para elegir experiencias en destinos de todo el mundo.</p>
-      <div class="choices">
-        <article class="choice">
-<img src="viator-chile.jpg" alt="Santiago de Chile" style="width:100%;height:320px;object-fit:cover;object-position:center 30%;border-radius:8px;margin-bottom:18px;">
-          <span class="flag" aria-hidden="true">🇨🇱</span>
-          <h3 data-t="chile-title">Viajeros de Chile</h3>
-          <p data-t="chile-desc">Visita Viator en español y descubre experiencias en Brasil, Argentina, Perú, España y muchos destinos más.</p>
-          <a class="cta" href="https://www.viator.com/es-CL/?pid=P00006875&amp;uid=U00892229&amp;mcid=58086&amp;currency=USD" target="_blank" rel="noopener noreferrer sponsored" data-t="chile-button">EXPLORAR VIATOR CHILE ↗</a>
-        </article>
-        <article class="choice">
-         <img src="viator-brasil.jpg" alt="Brasil" style="width:100%;height:320px;object-fit:cover;object-position:center 65%;border-radius:8px;margin-bottom:18px;">
-          <span class="flag" aria-hidden="true">🇧🇷</span>
-          <h3 data-t="brasil-title">Viajantes do Brasil</h3>
-          <p data-t="brasil-desc">Acesse a Viator em português e descubra experiências no Chile, na Argentina, no Peru, na Espanha e em muitos outros destinos.</p>
-          <a class="cta" href="https://www.viator.com/pt-BR/?pid=P00006875&amp;uid=U00892229&amp;mcid=58086&amp;currency=USD" target="_blank" rel="noopener noreferrer sponsored" data-t="brasil-button">EXPLORAR VIATOR BRASIL ↗</a>
-        </article>
-      </div>
-    </section>
+
 
     <section class="section" aria-labelledby="how-title">
       <h2 id="how-title" data-t="how-title">Así de sencillo</h2>
       <div class="how">
-        <div><strong>01</strong><span data-t="how-1">Elige el enlace de Chile o Brasil.</span></div>
+        <div><strong>01</strong><span data-t="how-1">Accede a Viator desde nuestro botón de exploración.</span></div>
         <div><strong>02</strong><span data-t="how-2">Busca el destino y la experiencia que te interesa.</span></div>
         <div><strong>03</strong><span data-t="how-3">Consulta disponibilidad, condiciones y precio final antes de reservar.</span></div>
       </div>
@@ -193,25 +253,19 @@ html[lang="pt-BR"] .choices .choice:nth-child(1) {
     const translations = {
       es: {
         home:'Inicio', services:'Servicios', contact:'Cotizar viaje', title:'Excursiones y experiencias',
-        intro:'Descubre tours, excursiones y actividades por el mundo a través de nuestros enlaces personalizados de Viator. Elige la opción correspondiente a tu país y explora a tu ritmo.',
-        choose:'¿Desde dónde nos visitas?', 'choose-sub':'Selecciona el acceso para Chile o Brasil. Ambos te llevan a Viator para elegir experiencias en destinos de todo el mundo.',
-        'chile-title':'Viajeros de Chile', 'chile-desc':'Visita Viator en español y descubre experiencias en Brasil, Argentina, Perú, España y muchos destinos más.',
-        'chile-button':'EXPLORAR VIATOR CHILE ↗','brasil-title':'Viajeros de Brasil',
-        'brasil-desc':'Visita Viator en portugués y descubre experiencias en Chile, Argentina, Perú, España y muchos destinos más.',
-        'brasil-button':'EXPLORAR VIATOR BRASIL ↗',
-        'how-title':'Así de sencillo','how-1':'Elige el enlace de Chile o Brasil.','how-2':'Busca el destino y la experiencia que te interesa.',
+        intro:'Descubre tours, excursiones y actividades por el mundo a través de nuestros enlaces personalizados de Viator. Elige tu próximo destino y explora a tu ritmo.',
+        choose:'Explora experiencias por el mundo', 'choose-sub':'Busca tu próximo destino y reserva directamente con Viator.',
+        'world-button':'EXPLORA EL MUNDO CON VIATOR ↗',
+        'how-title':'Así de sencillo','how-1':'Accede a Viator desde nuestro botón de exploración.','how-2':'Busca el destino y la experiencia que te interesa.',
         'how-3':'Consulta disponibilidad, condiciones y precio final antes de reservar.',
         footer:'Asesoría personalizada de viajes',back:'Volver a la página principal'
       },
       pt: {
         home:'Início', services:'Serviços', contact:'Solicitar cotação',title:'Passeios e experiências',
-        intro:'Descubra passeios, excursões e atividades pelo mundo por meio dos nossos links personalizados da Viator. Escolha a opção do seu país e explore no seu ritmo.',
-        choose:'De onde você está nos visitando?', 'choose-sub':'Escolha o acesso para o Chile ou para o Brasil. Os dois levam à Viator, com experiências em destinos de todo o mundo.',
-        'chile-title':'Viajantes do Chile','chile-desc':'Acesse a Viator em espanhol e descubra experiências no Brasil, na Argentina, no Peru, na Espanha e em muitos outros destinos.',
-        'chile-button':'EXPLORAR VIATOR CHILE ↗','brasil-title':'Viajantes do Brasil',
-        'brasil-desc':'Acesse a Viator em português e descubra experiências no Chile, na Argentina, no Peru, na Espanha e em muitos outros destinos.',
-        'brasil-button':'EXPLORAR VIATOR BRASIL ↗',
-        'how-title':'É muito simples','how-1':'Escolha o link do Chile ou do Brasil.','how-2':'Busque o destino e a experiência de seu interesse.',
+        intro:'Descubra passeios, excursões e atividades pelo mundo por meio dos nossos links personalizados da Viator. Escolha seu próximo destino e explore no seu ritmo.',
+        choose:'Explore experiências pelo mundo', 'choose-sub':'Busque seu próximo destino e reserve diretamente com a Viator.',
+        'world-button':'EXPLORE O MUNDO COM A VIATOR ↗',
+        'how-title':'É muito simples','how-1':'Acesse a Viator pelo nosso botão de exploração.','how-2':'Busque o destino e a experiência de seu interesse.',
         'how-3':'Confira a disponibilidade, as condições e o preço final antes de reservar.',
         footer:'Assessoria de viagens personalizada', back:'Voltar à página inicial','expired-title':'A promoção terminou',
         'expired-body':'Você ainda pode explorar e reservar experiências usando nossos links da Viator. Confira as ofertas disponíveis diretamente na plataforma.'
@@ -226,6 +280,7 @@ html[lang="pt-BR"] .choices .choice:nth-child(1) {
       document.title = lang === 'pt' ? 'Passeios e experiências | JP Global Travel' : 'Excursiones y experiencias por el mundo | JP Global Travel';
       document.querySelectorAll('[data-t]').forEach(el => { const value=t[el.dataset.t]; if(value) el.textContent=value; });
 
+      document.getElementById('world-link').href = 'https://www.viator.com/' + (lang === 'pt' ? 'pt-BR' : 'es-CL') + '/?pid=P00006875&uid=U00892229&mcid=58086&currency=USD';
       select.value=lang;
     }
     select.addEventListener('change', ev => {
