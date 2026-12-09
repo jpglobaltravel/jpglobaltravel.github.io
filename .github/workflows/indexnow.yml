@@ -1,0 +1,60 @@
+name: IndexNow Automatic Submission
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify IndexNow
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          import json
+          import time
+
+          host = "www.jpglobaltravel.com"
+          key = "638a0a3e78bf49e1bc14b64c94bf6af0"
+          base = "https://" + host
+
+          time.sleep(120)
+
+          sitemap = urllib.request.urlopen(
+              base + "/sitemap.xml"
+          ).read()
+
+          root = ET.fromstring(sitemap)
+          urls = [
+              e.text for e in root.findall(".//{*}loc")
+              if e.text and e.text.startswith(base + "/")
+          ]
+
+          data = {
+              "host": host,
+              "key": key,
+              "keyLocation": base + "/" + key + ".txt",
+              "urlList": urls
+          }
+
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(data).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request) as response:
+              print("IndexNow:", response.status)
+              print("URLs submitted:", len(urls))
+          PY
