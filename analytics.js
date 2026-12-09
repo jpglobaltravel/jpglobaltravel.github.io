@@ -7,7 +7,6 @@
     if (started) return;
     started = true;
 
-    // Google Analytics 4
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () {
       window.dataLayer.push(arguments);
@@ -21,14 +20,16 @@
     });
 
     gtag('js', new Date());
-    gtag('config', 'G-G1B6BJYH11');
+    gtag('config', 'G-G1B6BJYH11', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
 
     const google = document.createElement('script');
     google.async = true;
     google.src = 'https://www.googletagmanager.com/gtag/js?id=G-G1B6BJYH11';
     document.head.appendChild(google);
 
-    // Microsoft Clarity
     window.clarity = window.clarity || function () {
       (window.clarity.q = window.clarity.q || []).push(arguments);
     };
@@ -45,57 +46,233 @@
   }
 
   function init() {
-    const lang = (document.documentElement.lang || 'es').slice(0, 2);
-
     const translations = {
-      es: ['Utilizamos herramientas de análisis para mejorar tu experiencia.', 'Aceptar', 'Rechazar', 'Privacidad'],
-      en: ['We use analytics tools to improve your experience.', 'Accept', 'Decline', 'Privacy'],
-      pt: ['Utilizamos ferramentas de análise para melhorar sua experiência.', 'Aceitar', 'Recusar', 'Privacidade'],
-      fr: ['Nous utilisons des outils d’analyse pour améliorer votre expérience.', 'Accepter', 'Refuser', 'Confidentialité'],
-      it: ['Utilizziamo strumenti di analisi per migliorare la tua esperienza.', 'Accetta', 'Rifiuta', 'Privacy']
+      es: [
+        'Tu privacidad',
+        'Con tu permiso, utilizamos cookies de análisis y medición de navegación para mejorar nuestra web. Puedes navegar sin aceptarlas.',
+        'Aceptar', 'Rechazar', 'Privacidad'
+      ],
+      en: [
+        'Your privacy',
+        'With your permission, we use analytics cookies and interaction measurement to improve our website. You can browse without accepting.',
+        'Accept', 'Decline', 'Privacy'
+      ],
+      pt: [
+        'Sua privacidade',
+        'Com sua autorização, utilizamos cookies de análise e medição de navegação para melhorar nosso site. Você pode navegar sem aceitar.',
+        'Aceitar', 'Recusar', 'Privacidade'
+      ],
+      fr: [
+        'Votre confidentialité',
+        'Avec votre accord, nous utilisons des cookies analytiques et des mesures de navigation pour améliorer notre site. Vous pouvez naviguer sans accepter.',
+        'Accepter', 'Refuser', 'Confidentialité'
+      ],
+      it: [
+        'La tua privacy',
+        'Con il tuo consenso utilizziamo cookie analitici e misurazioni della navigazione per migliorare il sito. Puoi navigare senza accettare.',
+        'Accetta', 'Rifiuta', 'Privacy'
+      ]
     };
 
-    const t = translations[lang] || translations.es;
-
-    const banner = document.createElement('div');
-    banner.style.cssText = 'position:fixed;bottom:20px;left:20px;right:20px;max-width:650px;margin:auto;background:#102438;color:#fff;padding:20px;border:1px solid #b9a477;border-radius:10px;z-index:99999;font:14px Arial;box-shadow:0 4px 20px #0003;';
-
-    const message = document.createElement('p');
-    message.textContent = t[0];
-    banner.appendChild(message);
-
-    function button(label, action) {
-      const b = document.createElement('button');
-      b.textContent = label;
-      b.style.cssText = 'background:#fff;color:#102438;border:0;border-radius:5px;padding:10px 18px;margin:5px;cursor:pointer;font-size:14px;';
-      b.onclick = action;
-      return b;
-    }
-
-    function choose(value) {
-      const previous = localStorage.getItem(key);
-      localStorage.setItem(key, value);
-      banner.hidden = true;
-
-      if (value === 'yes') {
-        startAnalytics();
-      } else if (previous === 'yes') {
-        location.reload();
+    function getConsent() {
+      try {
+        return localStorage.getItem(key);
+      } catch (e) {
+        return null;
       }
     }
 
-    banner.appendChild(button(t[1], () => choose('yes')));
-    banner.appendChild(button(t[2], () => choose('no')));
-    document.body.appendChild(banner);
+    function saveConsent(value) {
+      try {
+        localStorage.setItem(key, value);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
 
-    const privacy = button(t[3], () => {
-      banner.hidden = false;
-    });
+    const style = document.createElement('style');
 
-    privacy.style.cssText += 'position:fixed;bottom:5px;left:5px;z-index:99998;font-size:11px;padding:5px 9px;';
-    document.body.appendChild(privacy);
+    style.textContent = `
+      #jp-privacy-banner {
+        position: fixed;
+        bottom: 16px;
+        left: 16px;
+        width: calc(100% - 100px);
+        max-width: 370px;
+        box-sizing: border-box;
+        background: #faf8f3;
+        color: #263746;
+        border: 1px solid #c8b797;
+        border-radius: 8px;
+        padding: 14px;
+        box-shadow: 0 3px 16px rgba(0,0,0,.09);
+        font: 12px/1.5 Arial, sans-serif;
+        z-index: 99999;
+      }
 
-    const saved = localStorage.getItem(key);
+      #jp-privacy-banner[hidden] {
+        display: none !important;
+      }
+
+      #jp-privacy-banner h2 {
+        font: 500 16px Georgia, serif;
+        margin: 0 0 6px;
+        color: #102438;
+      }
+
+      #jp-privacy-banner p {
+        margin: 0 0 10px;
+        color: #52606b;
+      }
+
+      .jp-privacy-actions {
+        display: flex;
+        gap: 8px;
+      }
+
+      .jp-privacy-actions button {
+        flex: 1;
+        background: transparent;
+        color: #263746;
+        border: 1px solid #b8b3a8;
+        border-radius: 4px;
+        padding: 8px 6px;
+        font: 12px Arial, sans-serif;
+        cursor: pointer;
+      }
+
+      .jp-privacy-actions button:hover {
+        background: #eee9df;
+      }
+
+      #jp-privacy-settings {
+        position: fixed;
+        bottom: 5px;
+        left: 8px;
+        background: #faf8f3;
+        color: #52606b;
+        border: 1px solid #ded8cb;
+        border-radius: 4px;
+        padding: 5px 8px;
+        font: 11px Arial, sans-serif;
+        cursor: pointer;
+        z-index: 99998;
+      }
+
+      @media (max-width: 480px) {
+        #jp-privacy-banner {
+          bottom: 14px;
+          left: 10px;
+          width: calc(100% - 90px);
+          padding: 12px;
+        }
+      }
+    `;
+
+    document.head.appendChild(style);
+
+    const banner = document.createElement('aside');
+    banner.id = 'jp-privacy-banner';
+    banner.setAttribute('aria-labelledby', 'jp-privacy-title');
+
+    const title = document.createElement('h2');
+    title.id = 'jp-privacy-title';
+
+    const message = document.createElement('p');
+    const actions = document.createElement('div');
+    actions.className = 'jp-privacy-actions';
+
+    const accept = document.createElement('button');
+    const reject = document.createElement('button');
+    const settings = document.createElement('button');
+
+    accept.type = 'button';
+    reject.type = 'button';
+    settings.type = 'button';
+    settings.id = 'jp-privacy-settings';
+
+    function updateLanguage() {
+      const lang = (document.documentElement.lang || 'es')
+        .toLowerCase().slice(0, 2);
+
+      const t = translations[lang] || translations.es;
+
+      title.textContent = t[0];
+      message.textContent = t[1];
+      accept.textContent = t[2];
+      reject.textContent = t[3];
+      settings.textContent = t[4];
+    }
+
+    function removeAnalyticsCookies() {
+      document.cookie.split(';').forEach(function (cookie) {
+        const name = cookie.split('=')[0].trim();
+
+        if (/^(_ga($|_)|_gid$|_gat|_clck$|_clsk$)/.test(name)) {
+          ['', location.hostname, 'jpglobaltravel.com',
+            '.jpglobaltravel.com'].forEach(function (domain) {
+            document.cookie = name +
+              '=; Max-Age=0; path=/' +
+              (domain ? '; domain=' + domain : '');
+          });
+        }
+      });
+    }
+
+    accept.onclick = function () {
+      saveConsent('yes');
+      banner.hidden = true;
+      startAnalytics();
+    };
+
+    reject.onclick = function () {
+      saveConsent('no');
+      banner.hidden = true;
+
+      if (started) {
+        window['ga-disable-G-G1B6BJYH11'] = true;
+
+        if (window.gtag) {
+          gtag('consent', 'update', {
+            analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+          });
+        }
+
+        if (window.clarity) {
+          clarity('consentv2', {
+            ad_Storage: 'denied',
+            analytics_Storage: 'denied'
+          });
+        }
+
+        removeAnalyticsCookies();
+        location.reload();
+      } else {
+        removeAnalyticsCookies();
+      }
+    };
+
+    settings.onclick = function () {
+      updateLanguage();
+      banner.hidden = !banner.hidden;
+    };
+
+    actions.append(accept, reject);
+    banner.append(title, message, actions);
+    document.body.append(banner, settings);
+
+    updateLanguage();
+
+    new MutationObserver(updateLanguage).observe(
+      document.documentElement,
+      { attributes: true, attributeFilter: ['lang'] }
+    );
+
+    const saved = getConsent();
     banner.hidden = saved === 'yes' || saved === 'no';
 
     if (saved === 'yes') startAnalytics();
