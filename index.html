@@ -142,8 +142,8 @@ nav a{margin-left:0}
 
 <a class="card" href="cruceros.html" data-lang-link style="display:block;text-decoration:none;color:inherit;"><h3 data-i18n="cruisesTitle">Cruceros</h3><p data-i18n="cruisesText">Una manera diferente de explorar nuevos horizontes.</p></a>
 <a class="card" href="viator.html" data-lang-link style="display:block;text-decoration:none;color:inherit;">
-  <h3>Experiencias y excursiones</h3>
-  <p>Descubre actividades y tours en Chile, Brasil y destinos de todo el mundo con Viator.</p>
+ <h3 data-i18n="toursTitle">Experiencias y excursiones</h3>
+<p data-i18n="toursText">Descubre actividades y tours en Chile, Brasil y destinos de todo el mundo con Viator.</p>
 </a>
 </div>
 </section>
@@ -809,7 +809,30 @@ const jpTranslations = {
     "description": "Scopri hotel, voli, pacchetti e crociere con la consulenza personalizzata di JP Global Travel."
   }
 };
-const jpLanguageStorageKey = 'jpglobaltravel-language';
+Object.assign(jpTranslations.es, {
+  toursTitle: "Experiencias y excursiones",
+  toursText: "Descubre actividades y tours en Chile, Brasil y destinos de todo el mundo con Viator."
+});
+
+Object.assign(jpTranslations.en, {
+  toursTitle: "Tours & Experiences",
+  toursText: "Discover activities and tours in Chile, Brazil and destinations worldwide with Viator."
+});
+
+Object.assign(jpTranslations.pt, {
+  toursTitle: "Passeios e experiências",
+  toursText: "Descubra atividades e passeios no Chile, no Brasil e em destinos do mundo inteiro com a Viator."
+});
+
+Object.assign(jpTranslations.fr, {
+  toursTitle: "Excursions et expériences",
+  toursText: "Découvrez des activités et des excursions au Chili, au Brésil et dans le monde entier avec Viator."
+});
+
+Object.assign(jpTranslations.it, {
+  toursTitle: "Escursioni ed esperienze",
+  toursText: "Scopri attività ed escursioni in Cile, Brasile e destinazioni di tutto il mondo con Viator."
+});const jpLanguageStorageKey = 'jpglobaltravel-language';
 const allowedLanguages = ['es','en','pt','fr','it'];
 const languageSelector = document.getElementById('site-language');
 const paramLang = new URLSearchParams(window.location.search).get('lang');
