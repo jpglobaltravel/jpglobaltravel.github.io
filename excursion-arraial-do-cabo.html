@@ -224,6 +224,51 @@ summary {
     gap: 8px;
   }
 }
+.destination {
+  width: 100%;
+  max-width: 1050px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  background: transparent;
+}
+
+.destination img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.gallery {
+  max-width: 640px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+@media(max-width:650px) {
+  .destination {
+    width: 100%;
+    padding: 0 20px;
+    margin-top: 16px;
+  }
+  .gallery {
+    gap: 8px;
+  }
+}
 </style>
 
 <script type="application/ld+json">
