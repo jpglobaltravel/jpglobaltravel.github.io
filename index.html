@@ -171,6 +171,7 @@ nav a{margin-left:0}
 <article class="jp-tour-card"><img src="/machu-picchu-portada.jpg" alt="Machu Picchu, Perú" loading="lazy"><div class="jp-tour-body"><h3 data-i18n="machuTitle">Machu Picchu en tren desde Cusco</h3><p data-i18n="machuText">Descubre la ciudadela inca y los paisajes andinos.</p><a data-lang-link data-i18n="featuredBook" href="/excursion-machu-picchu.html">Ver excursión y reservar</a></div></article>
   <article class="jp-tour-card"><img src="/san-andres-portada.jpg" alt="Mar de San Andrés, Colombia" loading="lazy"><div class="jp-tour-body"><h3 data-i18n="sanTitle">San Andrés: mar de los siete colores</h3><p data-i18n="sanText">Cayos, snorkel y paisajes del Caribe colombiano.</p><a data-lang-link data-i18n="featuredBook" href="/excursion-san-andres.html">Ver excursión y reservar</a></div></article>
 <article class="jp-tour-card"><img src="/chichen-itza-portada.jpg" alt="Chichén Itzá, Yucatán, México" loading="lazy"><div class="jp-tour-body"><h3 data-i18n="chichenTitle">Chichén Itzá y cultura maya</h3><p data-i18n="chichenText">Descubre la historia maya, los cenotes y los sabores tradicionales de Yucatán.</p><a data-lang-link data-i18n="featuredBook" href="/excursion-chichen-itza.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img src="/teotihuacan-portada.jpg" alt="Globos aerostáticos sobre Teotihuacán, México" loading="lazy"><div class="jp-tour-body"><h3 data-i18n="teotiTitle">Teotihuacán en globo aerostático</h3><p data-i18n="teotiText">Un amanecer entre globos y pirámides.</p><a data-lang-link data-i18n="featuredBook" href="/excursion-teotihuacan.html">Ver excursión y reservar</a></div></article>
 </div>
 </section>
 
@@ -888,6 +889,11 @@ Object.assign(jpTranslations.en, {"chichenTitle": "Chichén Itzá and Mayan cult
 Object.assign(jpTranslations.pt, {"chichenTitle": "Chichén Itzá e cultura maia", "chichenText": "Descubra a história maia, os cenotes e os sabores tradicionais de Yucatán."});
 Object.assign(jpTranslations.fr, {"chichenTitle": "Chichén Itzá et culture maya", "chichenText": "Découvrez l’histoire maya, les cénotes et les saveurs traditionnelles du Yucatán."});
 Object.assign(jpTranslations.it, {"chichenTitle": "Chichén Itzá e cultura maya", "chichenText": "Scopri la storia maya, i cenote e i sapori tradizionali dello Yucatán."});
+Object.assign(jpTranslations.es, {"teotiTitle": "Teotihuacán en globo aerostático", "teotiText": "Un amanecer entre globos y pirámides."});
+Object.assign(jpTranslations.en, {"teotiTitle": "Teotihuacán hot air balloon flight", "teotiText": "A sunrise among balloons and pyramids."});
+Object.assign(jpTranslations.pt, {"teotiTitle": "Teotihuacán de balão", "teotiText": "Um amanhecer entre balões e pirâmides."});
+Object.assign(jpTranslations.fr, {"teotiTitle": "Teotihuacán en montgolfière", "teotiText": "Un lever de soleil entre montgolfières et pyramides."});
+Object.assign(jpTranslations.it, {"teotiTitle": "Teotihuacán in mongolfiera", "teotiText": "Un’alba tra mongolfiere e piramidi."});
 const jpLanguageStorageKey = 'jpglobaltravel-language';
 const allowedLanguages = ['es','en','pt','fr','it'];
 const languageSelector = document.getElementById('site-language');
@@ -910,7 +916,7 @@ function setSiteLanguage(lang) {
   document.querySelectorAll('[data-lang-link]').forEach(link => {
     const target = link.getAttribute('data-original-href') || link.getAttribute('href').split('?')[0];
     link.setAttribute('data-original-href',target);
-    link.setAttribute('href',lang === 'es' ? target : target === '/excursion-chichen-itza.html' ? '/excursion-chichen-itza-' + lang + '.html' : target + '?lang=' + encodeURIComponent(lang));
+    link.setAttribute('href',lang === 'es' ? target : ['/excursion-chichen-itza.html','/excursion-teotihuacan.html'].includes(target) ? target.replace(/\.html$/, '-' + lang + '.html') : target + '?lang=' + encodeURIComponent(lang));
   });
   languageSelector.value = lang;
   try { localStorage.setItem(jpLanguageStorageKey,lang); } catch (error) { /* privacidad del navegador */ }
