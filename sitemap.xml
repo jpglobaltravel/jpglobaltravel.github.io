@@ -1,46 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://www.jpglobaltravel.com/</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/hoteles.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/cruceros.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/viator.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/navidad-en-rio.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/rio-botafogo-11-18-enero-2027.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/rio-botafogo-18-25-enero-2027.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/rio-botafogo-25-enero-1-febrero-2027.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/rio-botafogo-4-11-enero-2027.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-rio-de-janeiro.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/viator-en.html</loc>
   </url>
@@ -83,7 +72,6 @@
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-ilha-grande-angra-dos-reis-it.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-paraty.html</loc>
   </url>
@@ -99,23 +87,18 @@
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-paraty-it.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-san-andres.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-san-andres-en.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-san-andres-pt.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-san-andres-fr.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-san-andres-it.html</loc>
   </url>
@@ -134,7 +117,6 @@
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-machu-picchu-it.html</loc>
   </url>
-
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-chichen-itza.html</loc>
   </url>
@@ -150,9 +132,19 @@
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-chichen-itza-it.html</loc>
   </url>
-
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-teotihuacan.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-teotihuacan-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-teotihuacan-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-teotihuacan-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-teotihuacan-it.html</loc>
+  </url>
 </urlset>
-
-
-
-
