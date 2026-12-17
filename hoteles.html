@@ -239,7 +239,16 @@
 </section>
 
 
-    <section class="collection" aria-labelledby="titulo-categorias">
+    <section id="maceio-destacado" style="max-width:960px;margin:30px auto;padding:24px;box-sizing:border-box;background:#faf8f3;border-radius:8px;text-align:center;border-top:3px solid #B89B5E;">
+  <p style="letter-spacing:3px;color:#766b58;font-size:12px;">BRASIL · MACEIÓ</p>
+  <h2 style="font-size:clamp(26px,4vw,36px);color:#14283e;" data-i18n="maceioTitle">Maceió · Verano frente al mar</h2>
+  <a data-maceio-link href="maceio-verano-2027.html"><img src="maceio-assets/01-hotel-frente-al-mar.webp" alt="Costa de Ponta Verde, Maceió" loading="lazy" style="display:block;width:100%;max-width:850px;aspect-ratio:16/9;object-fit:cover;margin:0 auto;border-radius:6px;"></a>
+  <h3 style="font-family:Georgia,serif;color:#14283e;font-size:25px;">Hotel Ponta Verde Maceió</h3>
+  <p data-i18n="maceioDates">8 fechas para elegir · Verano 2027</p><p data-i18n="maceioStay">6 noches · 2 adultos · Desayuno incluido</p>
+  <a class="contact-link" data-maceio-link data-i18n="maceioCTA" href="maceio-verano-2027.html">Ver fechas y tarifas</a>
+  <p style="font-size:12px;color:#555;margin-top:16px" data-i18n="maceioNote">Tarifas referenciales, sujetas a disponibilidad.</p>
+</section>
+<section class="collection" aria-labelledby="titulo-categorias">
       <h2 id="titulo-categorias" data-i18n="sectionTitle">Una estadía para cada viaje.</h2>
       <p class="section-text" data-i18n="sectionText">Desde el ritmo de una ciudad hasta la calma junto al mar, explora el estilo de alojamiento que mejor acompaña tu próxima experiencia.</p>
       <div class="cards">
@@ -440,7 +449,12 @@
     "footer": "JP Global Travel · Consulenza di viaggio indipendente"
   }
 };
-    const jpLanguageStorageKey = 'jpglobaltravel-language';
+    Object.assign(jpHotelTranslations.es, {"maceioTitle": "Maceió · Verano frente al mar", "maceioDates": "8 fechas para elegir · Verano 2027", "maceioStay": "6 noches · 2 adultos · Desayuno incluido", "maceioCTA": "Ver fechas y tarifas", "maceioRates": "Consultar las ocho tarifas", "maceioNote": "Tarifas referenciales, sujetas a disponibilidad."});
+Object.assign(jpHotelTranslations.pt, {"maceioTitle": "Maceió · Verão à beira-mar", "maceioDates": "8 datas para escolher · Verão 2027", "maceioStay": "6 noites · 2 adultos · Café da manhã incluído", "maceioCTA": "Ver datas e tarifas", "maceioRates": "Consultar as oito tarifas", "maceioNote": "Valores referenciais sujeitos à disponibilidade."});
+Object.assign(jpHotelTranslations.en, {"maceioTitle": "Maceió · Summer by the sea", "maceioDates": "8 dates to choose from · Summer 2027", "maceioStay": "6 nights · 2 adults · Breakfast included", "maceioCTA": "View dates and rates", "maceioRates": "Check all eight rates", "maceioNote": "Indicative rates subject to availability."});
+Object.assign(jpHotelTranslations.fr, {"maceioTitle": "Maceió · Été en bord de mer", "maceioDates": "8 dates au choix · Été 2027", "maceioStay": "6 nuits · 2 adultes · Petit-déjeuner inclus", "maceioCTA": "Voir les dates et tarifs", "maceioRates": "Consulter les huit tarifs", "maceioNote": "Tarifs indicatifs sous réserve de disponibilité."});
+Object.assign(jpHotelTranslations.it, {"maceioTitle": "Maceió · Estate sul mare", "maceioDates": "8 date tra cui scegliere · Estate 2027", "maceioStay": "6 notti · 2 adulti · Colazione inclusa", "maceioCTA": "Vedi date e tariffe", "maceioRates": "Consulta tutte le otto tariffe", "maceioNote": "Tariffe indicative soggette a disponibilità."});
+const jpLanguageStorageKey = 'jpglobaltravel-language';
     const allowedLanguages = ['es', 'en', 'pt', 'fr', 'it'];
     const languageSelector = document.getElementById('site-language');
     const paramLang = new URLSearchParams(window.location.search).get('lang');
@@ -479,7 +493,8 @@
         else url.searchParams.set('lang', lang);
         link.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
       });
-      languageSelector.value = lang;
+      document.querySelectorAll('[data-maceio-link]').forEach(a => a.setAttribute('href', 'maceio-verano-2027'+(lang==='es'?'':'-'+lang)+'.html'));
+  languageSelector.value = lang;
       try { localStorage.setItem(jpLanguageStorageKey, lang); } catch (error) { /* navegación privada */ }
     }
     languageSelector.addEventListener('change', event => setSiteLanguage(event.target.value));

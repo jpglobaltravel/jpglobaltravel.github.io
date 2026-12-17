@@ -251,6 +251,16 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
 </p>
 </div>
 </article>
+<article id="maceio-destacado" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
+<img src="maceio-assets/01-hotel-frente-al-mar.webp" alt="Costa de Ponta Verde, Maceió" loading="lazy" style="width:100%;height:205px;object-fit:cover;display:block;">
+<div style="padding:26px 22px 30px;">
+<h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;" data-i18n="maceioTitle">Maceió · Verano frente al mar</h3>
+<p style="font-size:14px;line-height:1.8;color:#65717b;"><span data-i18n="maceioDates">8 fechas para elegir · Verano 2027</span><br><span data-i18n="maceioStay">6 noches · 2 adultos · Desayuno incluido</span><br>Hotel Ponta Verde Maceió</p>
+<p style="font-family:Georgia,serif;font-size:25px;color:#253443;margin:15px 0;" data-i18n="maceioRates">Consultar las ocho tarifas</p>
+<a data-maceio-link data-i18n="maceioCTA" href="maceio-verano-2027.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:#fff;text-decoration:none;">Ver fechas y tarifas</a>
+<p style="font-size:11px;color:#8a8a8a;margin-top:16px;" data-i18n="maceioNote">Tarifas referenciales, sujetas a disponibilidad.</p>
+</div></article>
+
 <article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2DB;border-top:3px solid #B89B5E;overflow:hidden;">
 <img alt="Río de Janeiro: Cristo Redentor, Pan de Azúcar, Catedral Metropolitana, samba y Escalera Selarón" loading="lazy" src="rio-experiencias.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
 <div style="padding:18px 22px 20px;">
@@ -806,6 +816,11 @@ Object.assign(jpTranslations.en, {"montesTitle": "Viña Montes: private winery t
 Object.assign(jpTranslations.pt, {"montesTitle": "Viña Montes: visita privativa e degustação de vinhos", "montesText": "Descubra a vinícola Montes e seus vinhos no Vale de Colchagua."});
 Object.assign(jpTranslations.fr, {"montesTitle": "Viña Montes : visite privée et dégustation de vins", "montesText": "Découvrez le domaine Montes et ses vins dans la vallée de Colchagua."});
 Object.assign(jpTranslations.it, {"montesTitle": "Viña Montes: visita privata e degustazione di vini", "montesText": "Scopri la cantina Montes e i suoi vini nella valle di Colchagua."});
+Object.assign(jpTranslations.es, {"maceioTitle": "Maceió · Verano frente al mar", "maceioDates": "8 fechas para elegir · Verano 2027", "maceioStay": "6 noches · 2 adultos · Desayuno incluido", "maceioCTA": "Ver fechas y tarifas", "maceioRates": "Consultar las ocho tarifas", "maceioNote": "Tarifas referenciales, sujetas a disponibilidad."});
+Object.assign(jpTranslations.pt, {"maceioTitle": "Maceió · Verão à beira-mar", "maceioDates": "8 datas para escolher · Verão 2027", "maceioStay": "6 noites · 2 adultos · Café da manhã incluído", "maceioCTA": "Ver datas e tarifas", "maceioRates": "Consultar as oito tarifas", "maceioNote": "Valores referenciais sujeitos à disponibilidade."});
+Object.assign(jpTranslations.en, {"maceioTitle": "Maceió · Summer by the sea", "maceioDates": "8 dates to choose from · Summer 2027", "maceioStay": "6 nights · 2 adults · Breakfast included", "maceioCTA": "View dates and rates", "maceioRates": "Check all eight rates", "maceioNote": "Indicative rates subject to availability."});
+Object.assign(jpTranslations.fr, {"maceioTitle": "Maceió · Été en bord de mer", "maceioDates": "8 dates au choix · Été 2027", "maceioStay": "6 nuits · 2 adultes · Petit-déjeuner inclus", "maceioCTA": "Voir les dates et tarifs", "maceioRates": "Consulter les huit tarifs", "maceioNote": "Tarifs indicatifs sous réserve de disponibilité."});
+Object.assign(jpTranslations.it, {"maceioTitle": "Maceió · Estate sul mare", "maceioDates": "8 date tra cui scegliere · Estate 2027", "maceioStay": "6 notti · 2 adulti · Colazione inclusa", "maceioCTA": "Vedi date e tariffe", "maceioRates": "Consulta tutte le otto tariffe", "maceioNote": "Tariffe indicative soggette a disponibilità."});
 const jpLanguageStorageKey = 'jpglobaltravel-language';
 const allowedLanguages = ['es','en','pt','fr','it'];
 const languageSelector = document.getElementById('site-language');
@@ -830,6 +845,7 @@ function setSiteLanguage(lang) {
     link.setAttribute('data-original-href',target);
     link.setAttribute('href',lang === 'es' ? target : ['/excursion-chichen-itza.html','/excursion-teotihuacan.html','/excursion-isla-mujeres.html','/excursion-safari-aquila.html','/excursion-vinicunca.html','/excursion-valle-de-la-luna.html','/excursion-isla-saona.html','/excursion-islas-del-rosario.html','/excursion-valparaiso-vina-del-mar-casablanca.html','/excursion-vina-montes.html'].includes(target) ? target.replace(/\.html$/, '-' + lang + '.html') : target + '?lang=' + encodeURIComponent(lang));
   });
+  document.querySelectorAll('[data-maceio-link]').forEach(a => a.setAttribute('href', 'maceio-verano-2027'+(lang==='es'?'':'-'+lang)+'.html'));
   languageSelector.value = lang;
   try { localStorage.setItem(jpLanguageStorageKey,lang); } catch (error) { /* privacidad del navegador */ }
 }
