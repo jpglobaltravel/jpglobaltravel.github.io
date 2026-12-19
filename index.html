@@ -132,6 +132,7 @@ nav a{margin-left:0}
 #servicios .card:hover,#servicios .card:focus-visible{border-color:#B6A27C;box-shadow:0 8px 24px rgba(37,55,71,.12)}
 @media(max-width:760px){#servicios .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#servicios .card{padding:24px 12px}#servicios .card h3{font-size:17px}}
 .jp-country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1100px;margin:30px auto 0}.jp-country-card{display:block;background:#fff;border:1px solid #B6A27C;border-radius:6px;overflow:hidden;color:#253443;text-decoration:none}.jp-country-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.jp-country-card span{display:block;padding:16px 8px;font:normal 22px Georgia,serif}.jp-country-card:focus-visible{outline:2px solid #253443;outline-offset:3px}@media(max-width:760px){.jp-country-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.jp-country-card img{aspect-ratio:1}.jp-country-card span{font-size:17px}}
+.jp-more-offers{margin:30px auto 0;max-width:1200px}.jp-more-offers summary{display:list-item;cursor:pointer;width:fit-content;margin:auto;padding:14px 24px;border:1px solid #B6A27C;color:#253443;background:#FAF8F3;border-radius:4px}.jp-more-offers summary:focus-visible{outline:2px solid #253443}
 </style>
 <script defer="" src="/analytics.js"></script>
 </head>
@@ -175,58 +176,22 @@ nav a{margin-left:0}
 <a class="card" href="#explorar-destinos" style="display:block;text-decoration:none;color:inherit;"><h3 data-i18n="browseDestinationsTitle">Destinos</h3><p data-i18n="browseDestinationsText">Explora nuestras propuestas por destino.</p></a>
 </div>
 </section>
-<section id="explorar-destinos" style="background:#F8F6F1;padding:60px 8%;text-align:center"><h2 data-i18n="countryHeading">Explora nuestros destinos</h2><p data-i18n="countryIntro">Una selección de experiencias para inspirar tu próximo viaje.</p><div class="jp-country-grid"><a class="jp-country-card" data-maceio-link href="maceio-verano-2027.html"><img src="maceio-assets/02-costa-ponta-verde.webp" alt="Brasil" loading="lazy"><span data-i18n="country0">Brasil</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-valle-de-la-luna.html"><img src="/valle-de-la-luna-portada.jpg" alt="Chile" loading="lazy"><span data-i18n="country1">Chile</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-machu-picchu.html"><img src="/machu-picchu-portada.jpg" alt="Perú" loading="lazy"><span data-i18n="country2">Perú</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-chichen-itza.html"><img src="/chichen-itza-portada.jpg" alt="México" loading="lazy"><span data-i18n="country3">México</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-san-andres.html"><img src="/san-andres-portada.jpg" alt="Colombia" loading="lazy"><span data-i18n="country4">Colombia</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-isla-saona.html"><img src="/isla-saona-portada.jpg" alt="República Dominicana" loading="lazy"><span data-i18n="country5">República Dominicana</span></a></div></section>
-<section id="excursiones-destacadas" style="padding:65px 8%;background:#fff;text-align:center;">
-<p style="font-size:11px;letter-spacing:3px;color:#B69A63;">JP GLOBAL TRAVEL</p>
-<h2 data-i18n="featuredTours">Excursiones y experiencias destacadas</h2>
-<p data-i18n="featuredIntro" style="color:#65717b;font-size:15px;line-height:1.7;">Descubre destinos inolvidables y reserva a tu ritmo.</p>
-<div class="jp-tour-grid">
-<article class="jp-tour-card"><img alt="Playas de Arraial do Cabo, Brasil" loading="lazy" src="/arraial-do-cabo-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="arraialTitle">Arraial do Cabo desde Río de Janeiro</h3><p data-i18n="arraialText">Playas turquesas y paseo en barco.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-arraial-do-cabo.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Ilha Grande y Angra dos Reis, Brasil" loading="lazy" src="/ilha-grande-1.jpg"/><div class="jp-tour-body"><h3 data-i18n="ilhaTitle">Ilha Grande y Angra dos Reis</h3><p data-i18n="ilhaText">Playas tropicales y aguas cristalinas.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-ilha-grande-angra-dos-reis.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Centro histórico de Paraty, Brasil" loading="lazy" src="/paraty-portada-horizontal.jpg"/><div class="jp-tour-body"><h3 data-i18n="paratyTitle">Paraty histórico</h3><p data-i18n="paratyText">Tour privado a pie por el casco histórico.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-paraty.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Machu Picchu, Perú" loading="lazy" src="/machu-picchu-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="machuTitle">Machu Picchu en tren desde Cusco</h3><p data-i18n="machuText">Descubre la ciudadela inca y los paisajes andinos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-machu-picchu.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Mar de San Andrés, Colombia" loading="lazy" src="/san-andres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="sanTitle">San Andrés: mar de los siete colores</h3><p data-i18n="sanText">Cayos, snorkel y paisajes del Caribe colombiano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-san-andres.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Chichén Itzá, Yucatán, México" loading="lazy" src="/chichen-itza-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="chichenTitle">Chichén Itzá y cultura maya</h3><p data-i18n="chichenText">Descubre la historia maya, los cenotes y los sabores tradicionales de Yucatán.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-chichen-itza.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Globos aerostáticos sobre Teotihuacán, México" loading="lazy" src="/teotihuacan-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="teotiTitle">Teotihuacán en globo aerostático</h3><p data-i18n="teotiText">Un amanecer entre globos y pirámides.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-teotihuacan.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Catamarán en aguas turquesas de Isla Mujeres, México" loading="lazy" src="/isla-mujeres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="islaMujeresTitle">Isla Mujeres en catamarán</h3><p data-i18n="islaMujeresText">Snorkel, Playa Norte y club de playa en el Caribe mexicano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-mujeres.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Safari Big Five y degustación de vinos desde Ciudad del Cabo" loading="lazy" src="/safari-aquila-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="safariAquilaTitle">Safari Big Five y degustación de vinos desde Ciudad del Cabo</h3><p data-i18n="safariAquilaText">Descubre la fauna de Aquila y los vinos y quesos de Fairview, en Paarl.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-safari-aquila.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Montaña de Siete Colores desde Cusco" loading="lazy" src="/vinicunca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="vinicuncaTitle">Montaña de Siete Colores desde Cusco</h3><p data-i18n="vinicuncaText">Descubre Vinicunca y los paisajes de los Andes peruanos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vinicunca.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Valle de la Luna al atardecer desde San Pedro de Atacama" loading="lazy" src="/valle-de-la-luna-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="atacamaTitle">Valle de la Luna al atardecer desde San Pedro de Atacama</h3><p data-i18n="atacamaText">Explora las dunas y formaciones del desierto de Atacama y disfruta de un aperitivo al atardecer.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valle-de-la-luna.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Isla Saona desde Punta Cana: playas y experiencia caribeña" loading="lazy" src="/isla-saona-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="saonaTitle">Isla Saona desde Punta Cana: playas y experiencia caribeña</h3><p data-i18n="saonaText">Descubre Mano Juan, playas de aguas turquesas y un almuerzo buffet frente al Caribe.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-saona.html">Ver excursión y reservar</a></div></article><article class="jp-tour-card"><img alt="Islas del Rosario en catamarán desde Cartagena" loading="lazy" src="/islas-del-rosario-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="rosarioTitle">Islas del Rosario en catamarán desde Cartagena</h3><p data-i18n="rosarioText">Navega por el Caribe colombiano con almuerzo a bordo y esnórquel.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-islas-del-rosario.html">Ver excursión y reservar</a></div></article><article class="jp-tour-card"><img alt="Valparaíso, Viña del Mar y Casablanca desde Santiago" loading="lazy" src="/valparaiso-vina-del-mar-casablanca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="valpoTitle">Valparaíso, Viña del Mar y Casablanca desde Santiago</h3><p data-i18n="valpoText">Descubre la costa chilena, los cerros patrimoniales y los vinos de Casablanca en un día.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valparaiso-vina-del-mar-casablanca.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Viña Montes, valle de Colchagua, Chile" loading="lazy" src="/montes-final-portada.webp"/><div class="jp-tour-body"><h3 data-i18n="montesTitle">Viña Montes: visita privada y degustación de vinos</h3><p data-i18n="montesText">Descubre la bodega Montes y sus vinos en el valle de Colchagua.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vina-montes.html">Ver excursión y reservar</a></div></article>
-</div>
-<aside hidden="" id="decflash-home" style="display:none;max-width:724px;margin:32px auto;padding:24px 18px;text-align:center;border:1px solid #b69a63;border-radius:8px;background:#192f44;color:#fff;box-sizing:border-box"><h3 data-i18n="decflashTitle" style="font:normal 25px Georgia,serif;color:#fff;margin:0 0 12px">10 % de descuento en excursiones y experiencias</h3><p style="font-size:22px;letter-spacing:2px;color:#f4e4bd;font-weight:bold;margin:10px 0">DECFLASH10</p><p data-i18n="decflashText" style="color:#fff;margin:10px 0">Introduce el código al pagar en Viator a través de nuestros enlaces de reserva.</p><p data-i18n="decflashTerms" style="font-size:13px;color:#eee;margin:10px 0 0">Reserva hasta el 21 de diciembre de 2026, 23:59 EST. Máximo US$25 por transacción. Productos seleccionados; no acumulable con otros códigos.</p></aside><script>(function(){var el=document.getElementById('decflash-home');if(Date.now()>=Date.parse('2026-12-14T05:00:00Z')&&Date.now()<Date.parse('2026-12-22T05:00:00Z')){el.hidden=false;el.style.display='block';}})();</script>
-</section>
-<!-- JP Global Travel | Destinos destacados -->
 <section id="destinos-destacados" style="padding:65px 8%;background:#fff;text-align:center;">
 <p style="font-size:11px;letter-spacing:3px;color:#B69A63;">
     JP GLOBAL TRAVEL
   </p>
-<h2 style="font-family:Georgia,serif;font-weight:400;font-size:34px;color:#253443;">
-    Destinos destacados
-  </h2>
-<p style="color:#65717b;font-size:15px;line-height:1.7;">
-    Inspírate con nuestra selección de destinos y descubre nuevas experiencias.
-  </p>
+<h2 data-i18n="summerHeading">Verano 2027</h2>
+<p data-i18n="summerIntro">Descubre nuestra selección de propuestas para tu próximo viaje.</p>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:35px;">
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:5px;overflow:hidden;">
-<div style="height:205px;background-image:url('Florian%C3%B3polis_%20Bah%C3%ADa%2C%20Playa%20y%20Monta%C3%B1as.png');background-size:cover;background-position:center;">
-</div>
+<article id="maceio-destacado" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
+<img src="maceio-assets/02-costa-ponta-verde.webp" alt="Costa de Ponta Verde, Maceió" loading="lazy" style="width:100%;height:205px;object-fit:cover;display:block;">
 <div style="padding:26px 22px 30px;">
-<h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;">
-          Florianópolis, Brasil
-        </h3>
-<p style="font-size:14px;line-height:1.8;color:#65717b;">
-          Descubre alojamientos para tu próxima escapada a la isla y explora las ofertas disponibles.
-        </p>
-<a href="https://expedia.com/affiliate/Br3tppS" rel="noopener noreferrer sponsored" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:#fff;text-decoration:none;font-size:13px;letter-spacing:0.5px;border-radius:3px;" target="_blank">
-          Ver hoteles y ofertas
-        </a>
-<p style="font-size:11px;color:#8a8a8a;margin-top:16px;">
-          Ofertas sujetas a disponibilidad y condiciones del proveedor.
-        </p>
-</div>
-</article>
+<h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;" data-i18n="maceioTitle">Maceió · Verano frente al mar</h3>
+<p style="font-size:14px;line-height:1.8;color:#65717b;"><span data-i18n="maceioDates">8 fechas para elegir · Verano 2027</span><br><span data-i18n="maceioStay">6 noches · 2 adultos · Desayuno incluido</span><br>Hotel Ponta Verde Maceió</p>
+<p style="font-family:Georgia,serif;font-size:25px;color:#253443;margin:15px 0;" data-i18n="maceioRates">Consultar las ocho tarifas</p>
+<a data-maceio-link data-i18n="maceioCTA" href="maceio-verano-2027.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:#fff;text-decoration:none;">Ver fechas y tarifas</a>
+<p style="font-size:11px;color:#8a8a8a;margin-top:16px;" data-i18n="maceioNote">Tarifas referenciales, sujetas a disponibilidad.</p>
+</div></article>
 <article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
 <img alt="Atardecer dorado en Ipanema, Río de Janeiro, Brasil" loading="lazy" src="Atardecer, gratitud y más vida.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
 <div style="padding:26px 22px 30px;">
@@ -251,40 +216,6 @@ Ver fechas y tarifas
 <p style="font-size:11px;color:#8a8a8a;margin-top:16px;">
 Tarifa sujeta a disponibilidad y condiciones del proveedor.
 </p>
-</div>
-</article>
-<article id="maceio-destacado" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
-<img src="maceio-assets/02-costa-ponta-verde.webp" alt="Costa de Ponta Verde, Maceió" loading="lazy" style="width:100%;height:205px;object-fit:cover;display:block;">
-<div style="padding:26px 22px 30px;">
-<h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;" data-i18n="maceioTitle">Maceió · Verano frente al mar</h3>
-<p style="font-size:14px;line-height:1.8;color:#65717b;"><span data-i18n="maceioDates">8 fechas para elegir · Verano 2027</span><br><span data-i18n="maceioStay">6 noches · 2 adultos · Desayuno incluido</span><br>Hotel Ponta Verde Maceió</p>
-<p style="font-family:Georgia,serif;font-size:25px;color:#253443;margin:15px 0;" data-i18n="maceioRates">Consultar las ocho tarifas</p>
-<a data-maceio-link data-i18n="maceioCTA" href="maceio-verano-2027.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:#fff;text-decoration:none;">Ver fechas y tarifas</a>
-<p style="font-size:11px;color:#8a8a8a;margin-top:16px;" data-i18n="maceioNote">Tarifas referenciales, sujetas a disponibilidad.</p>
-</div></article>
-
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2DB;border-top:3px solid #B89B5E;overflow:hidden;">
-<img alt="Río de Janeiro: Cristo Redentor, Pan de Azúcar, Catedral Metropolitana, samba y Escalera Selarón" loading="lazy" src="rio-experiencias.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
-<div style="padding:18px 22px 20px;">
-<h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;">
-      Río de Janeiro · Experiencias que inspiran
-    </h3>
-<p style="font-size:14px;line-height:1.8;color:#65717b;">
-      Descubre las mejores experiencias en Río de Janeiro, Brasil.<br/>
-      Cristo Redentor y Pan de Azúcar.<br/>
-      Paseos en barco, naturaleza y cultura.<br/>
-      Elige tus fechas y reserva a tu ritmo.
-    </p>
-<p style="font-family:Georgia,serif;font-size:25px;color:#253443;margin:15px 0;">
-      Descubre tu próxima aventura
-    </p>
-<a href="viator.html#excursiones-destacadas" style="display:block;background:#253443;color:white;padding:14px;text-align:center;text-decoration:none;font-size:13px;">
-      EXPLORAR EXPERIENCIAS
-    </a>
-<p style="font-size:11px;color:#65717b;margin-top:10px;">
-      Disponibilidad y tarifas actualizadas por Viator.
-      Reserva y pago directamente con el proveedor.
-    </p>
 </div>
 </article>
 <article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2D8;overflow:hidden;">
@@ -341,6 +272,98 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
     </a>
 <p style="font-size:11px;color:#8a8a8a;margin-top:16px;">
       Cancelación gratuita hasta el 5 de enero, según horario y condiciones del proveedor. Tarifa sujeta a disponibilidad.
+    </p>
+</div>
+</article>
+<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
+<div style="height:205px;background-image:url('Atardecer%20sobre%20Buenos%20Aires.png');background-size:cover;background-position:center;"></div>
+<div style="padding:18px 22px 20px;">
+<h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
+      Buenos Aires · Argentina
+    </h3>
+<p style="font-size:14px;line-height:1.5;color:#65717b;margin:10px 0;">
+      19 al 24 de enero de 2027<br/>
+      6 días · 5 noches<br/>
+      Vuelo + hotel para 2 personas
+    </p>
+<p style="font-family:Georgia,serif;font-size:28px;color:#253443;margin:14px 0 4px;">
+      $1.244.000 CLP
+    </p>
+<p style="font-size:14px;color:#65717b;margin:6px 0;">
+      Precio referencial total para 2 personas
+    </p>
+<a href="cotizacion.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:white;text-decoration:none;border-radius:4px;font-size:14px;">
+      Solicitar cotización
+    </a>
+<p style="font-size:12px;line-height:1.6;color:#65717b;margin-top:18px;">
+      Tarifa sujeta a disponibilidad, tipo de cambio y confirmación.
+    </p>
+</div>
+</article>
+<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
+<div style="height:205px;background-image:url('Atardecer%20dorado%20en%20el%20faro%20de%20Salvador.png');background-size:cover;background-position:center;background-repeat:no-repeat;"></div>
+<div style="padding:18px 22px 20px;">
+<h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
+      Salvador de Bahía · Brasil
+    </h3>
+<p style="font-size:14px;line-height:1.5;color:#65717b;margin:10px 0;">
+      17 al 24 de enero de 2027<br/>
+      8 días · 7 noches<br/>
+      Vuelos LATAM + hotel + traslado<br/>
+      Casa do Amarelindo · Desayuno incluido
+    </p>
+<p style="font-family:Georgia,serif;font-size:28px;color:#253443;margin:14px 0 4px;">
+      $2.468.221 CLP
+    </p>
+<p style="font-size:14px;color:#65717b;margin:6px 0;">
+      Precio referencial total para 2 personas
+    </p>
+<a href="cotizacion.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:white;text-decoration:none;border-radius:4px;font-size:14px;">
+      Solicitar cotización
+    </a>
+<p style="font-size:12px;line-height:1.6;color:#65717b;margin-top:18px;">
+      Tarifa sujeta a disponibilidad, tipo de cambio y confirmación.
+    </p>
+</div>
+</article></div><details class="jp-more-offers"><summary data-i18n="summerMore">Ver todas las propuestas</summary><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:25px"><article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:5px;overflow:hidden;">
+<div style="height:205px;background-image:url('Florian%C3%B3polis_%20Bah%C3%ADa%2C%20Playa%20y%20Monta%C3%B1as.png');background-size:cover;background-position:center;">
+</div>
+<div style="padding:26px 22px 30px;">
+<h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;">
+          Florianópolis, Brasil
+        </h3>
+<p style="font-size:14px;line-height:1.8;color:#65717b;">
+          Descubre alojamientos para tu próxima escapada a la isla y explora las ofertas disponibles.
+        </p>
+<a href="https://expedia.com/affiliate/Br3tppS" rel="noopener noreferrer sponsored" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:#fff;text-decoration:none;font-size:13px;letter-spacing:0.5px;border-radius:3px;" target="_blank">
+          Ver hoteles y ofertas
+        </a>
+<p style="font-size:11px;color:#8a8a8a;margin-top:16px;">
+          Ofertas sujetas a disponibilidad y condiciones del proveedor.
+        </p>
+</div>
+</article>
+<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2DB;border-top:3px solid #B89B5E;overflow:hidden;">
+<img alt="Río de Janeiro: Cristo Redentor, Pan de Azúcar, Catedral Metropolitana, samba y Escalera Selarón" loading="lazy" src="rio-experiencias.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
+<div style="padding:18px 22px 20px;">
+<h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;">
+      Río de Janeiro · Experiencias que inspiran
+    </h3>
+<p style="font-size:14px;line-height:1.8;color:#65717b;">
+      Descubre las mejores experiencias en Río de Janeiro, Brasil.<br/>
+      Cristo Redentor y Pan de Azúcar.<br/>
+      Paseos en barco, naturaleza y cultura.<br/>
+      Elige tus fechas y reserva a tu ritmo.
+    </p>
+<p style="font-family:Georgia,serif;font-size:25px;color:#253443;margin:15px 0;">
+      Descubre tu próxima aventura
+    </p>
+<a href="viator.html#excursiones-destacadas" style="display:block;background:#253443;color:white;padding:14px;text-align:center;text-decoration:none;font-size:13px;">
+      EXPLORAR EXPERIENCIAS
+    </a>
+<p style="font-size:11px;color:#65717b;margin-top:10px;">
+      Disponibilidad y tarifas actualizadas por Viator.
+      Reserva y pago directamente con el proveedor.
     </p>
 </div>
 </article>
@@ -438,57 +461,6 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
 </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
-<div style="height:205px;background-image:url('Atardecer%20sobre%20Buenos%20Aires.png');background-size:cover;background-position:center;"></div>
-<div style="padding:18px 22px 20px;">
-<h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
-      Buenos Aires · Argentina
-    </h3>
-<p style="font-size:14px;line-height:1.5;color:#65717b;margin:10px 0;">
-      19 al 24 de enero de 2027<br/>
-      6 días · 5 noches<br/>
-      Vuelo + hotel para 2 personas
-    </p>
-<p style="font-family:Georgia,serif;font-size:28px;color:#253443;margin:14px 0 4px;">
-      $1.244.000 CLP
-    </p>
-<p style="font-size:14px;color:#65717b;margin:6px 0;">
-      Precio referencial total para 2 personas
-    </p>
-<a href="cotizacion.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:white;text-decoration:none;border-radius:4px;font-size:14px;">
-      Solicitar cotización
-    </a>
-<p style="font-size:12px;line-height:1.6;color:#65717b;margin-top:18px;">
-      Tarifa sujeta a disponibilidad, tipo de cambio y confirmación.
-    </p>
-</div>
-</article>
-<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
-<div style="height:205px;background-image:url('Atardecer%20dorado%20en%20el%20faro%20de%20Salvador.png');background-size:cover;background-position:center;background-repeat:no-repeat;"></div>
-<div style="padding:18px 22px 20px;">
-<h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
-      Salvador de Bahía · Brasil
-    </h3>
-<p style="font-size:14px;line-height:1.5;color:#65717b;margin:10px 0;">
-      17 al 24 de enero de 2027<br/>
-      8 días · 7 noches<br/>
-      Vuelos LATAM + hotel + traslado<br/>
-      Casa do Amarelindo · Desayuno incluido
-    </p>
-<p style="font-family:Georgia,serif;font-size:28px;color:#253443;margin:14px 0 4px;">
-      $2.468.221 CLP
-    </p>
-<p style="font-size:14px;color:#65717b;margin:6px 0;">
-      Precio referencial total para 2 personas
-    </p>
-<a href="cotizacion.html" style="display:inline-block;margin-top:15px;padding:13px 22px;background:#253443;color:white;text-decoration:none;border-radius:4px;font-size:14px;">
-      Solicitar cotización
-    </a>
-<p style="font-size:12px;line-height:1.6;color:#65717b;margin-top:18px;">
-      Tarifa sujeta a disponibilidad, tipo de cambio y confirmación.
-    </p>
-</div>
-</article>
 <article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.08);">
 <img alt="Viña del Mar al atardecer, imagen referencial" src="vina-navidad.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
 <div style="padding:18px 22px 20px;">
@@ -543,9 +515,31 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
       Tarifa sujeta a disponibilidad, impuestos aplicables y condiciones de reserva. Imagen referencial.
     </p>
 </div>
-</article>
+</article></div></details></section>
+<section id="explorar-destinos" style="background:#F8F6F1;padding:60px 8%;text-align:center"><h2 data-i18n="countryHeading">Explora nuestros destinos</h2><p data-i18n="countryIntro">Una selección de experiencias para inspirar tu próximo viaje.</p><div class="jp-country-grid"><a class="jp-country-card" data-maceio-link href="maceio-verano-2027.html"><img src="maceio-assets/02-costa-ponta-verde.webp" alt="Brasil" loading="lazy"><span data-i18n="country0">Brasil</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-valle-de-la-luna.html"><img src="/valle-de-la-luna-portada.jpg" alt="Chile" loading="lazy"><span data-i18n="country1">Chile</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-machu-picchu.html"><img src="/machu-picchu-portada.jpg" alt="Perú" loading="lazy"><span data-i18n="country2">Perú</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-chichen-itza.html"><img src="/chichen-itza-portada.jpg" alt="México" loading="lazy"><span data-i18n="country3">México</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-san-andres.html"><img src="/san-andres-portada.jpg" alt="Colombia" loading="lazy"><span data-i18n="country4">Colombia</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-isla-saona.html"><img src="/isla-saona-portada.jpg" alt="República Dominicana" loading="lazy"><span data-i18n="country5">República Dominicana</span></a></div></section>
+<section id="excursiones-destacadas" style="padding:65px 8%;background:#fff;text-align:center;">
+<p style="font-size:11px;letter-spacing:3px;color:#B69A63;">JP GLOBAL TRAVEL</p>
+<h2 data-i18n="featuredTours">Excursiones y experiencias destacadas</h2>
+<p data-i18n="featuredIntro" style="color:#65717b;font-size:15px;line-height:1.7;">Descubre destinos inolvidables y reserva a tu ritmo.</p>
+<div class="jp-tour-grid">
+<article class="jp-tour-card"><img alt="Playas de Arraial do Cabo, Brasil" loading="lazy" src="/arraial-do-cabo-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="arraialTitle">Arraial do Cabo desde Río de Janeiro</h3><p data-i18n="arraialText">Playas turquesas y paseo en barco.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-arraial-do-cabo.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Ilha Grande y Angra dos Reis, Brasil" loading="lazy" src="/ilha-grande-1.jpg"/><div class="jp-tour-body"><h3 data-i18n="ilhaTitle">Ilha Grande y Angra dos Reis</h3><p data-i18n="ilhaText">Playas tropicales y aguas cristalinas.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-ilha-grande-angra-dos-reis.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Centro histórico de Paraty, Brasil" loading="lazy" src="/paraty-portada-horizontal.jpg"/><div class="jp-tour-body"><h3 data-i18n="paratyTitle">Paraty histórico</h3><p data-i18n="paratyText">Tour privado a pie por el casco histórico.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-paraty.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Machu Picchu, Perú" loading="lazy" src="/machu-picchu-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="machuTitle">Machu Picchu en tren desde Cusco</h3><p data-i18n="machuText">Descubre la ciudadela inca y los paisajes andinos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-machu-picchu.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Mar de San Andrés, Colombia" loading="lazy" src="/san-andres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="sanTitle">San Andrés: mar de los siete colores</h3><p data-i18n="sanText">Cayos, snorkel y paisajes del Caribe colombiano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-san-andres.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Chichén Itzá, Yucatán, México" loading="lazy" src="/chichen-itza-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="chichenTitle">Chichén Itzá y cultura maya</h3><p data-i18n="chichenText">Descubre la historia maya, los cenotes y los sabores tradicionales de Yucatán.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-chichen-itza.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Globos aerostáticos sobre Teotihuacán, México" loading="lazy" src="/teotihuacan-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="teotiTitle">Teotihuacán en globo aerostático</h3><p data-i18n="teotiText">Un amanecer entre globos y pirámides.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-teotihuacan.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Catamarán en aguas turquesas de Isla Mujeres, México" loading="lazy" src="/isla-mujeres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="islaMujeresTitle">Isla Mujeres en catamarán</h3><p data-i18n="islaMujeresText">Snorkel, Playa Norte y club de playa en el Caribe mexicano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-mujeres.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Safari Big Five y degustación de vinos desde Ciudad del Cabo" loading="lazy" src="/safari-aquila-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="safariAquilaTitle">Safari Big Five y degustación de vinos desde Ciudad del Cabo</h3><p data-i18n="safariAquilaText">Descubre la fauna de Aquila y los vinos y quesos de Fairview, en Paarl.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-safari-aquila.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Montaña de Siete Colores desde Cusco" loading="lazy" src="/vinicunca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="vinicuncaTitle">Montaña de Siete Colores desde Cusco</h3><p data-i18n="vinicuncaText">Descubre Vinicunca y los paisajes de los Andes peruanos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vinicunca.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Valle de la Luna al atardecer desde San Pedro de Atacama" loading="lazy" src="/valle-de-la-luna-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="atacamaTitle">Valle de la Luna al atardecer desde San Pedro de Atacama</h3><p data-i18n="atacamaText">Explora las dunas y formaciones del desierto de Atacama y disfruta de un aperitivo al atardecer.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valle-de-la-luna.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Isla Saona desde Punta Cana: playas y experiencia caribeña" loading="lazy" src="/isla-saona-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="saonaTitle">Isla Saona desde Punta Cana: playas y experiencia caribeña</h3><p data-i18n="saonaText">Descubre Mano Juan, playas de aguas turquesas y un almuerzo buffet frente al Caribe.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-saona.html">Ver excursión y reservar</a></div></article><article class="jp-tour-card"><img alt="Islas del Rosario en catamarán desde Cartagena" loading="lazy" src="/islas-del-rosario-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="rosarioTitle">Islas del Rosario en catamarán desde Cartagena</h3><p data-i18n="rosarioText">Navega por el Caribe colombiano con almuerzo a bordo y esnórquel.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-islas-del-rosario.html">Ver excursión y reservar</a></div></article><article class="jp-tour-card"><img alt="Valparaíso, Viña del Mar y Casablanca desde Santiago" loading="lazy" src="/valparaiso-vina-del-mar-casablanca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="valpoTitle">Valparaíso, Viña del Mar y Casablanca desde Santiago</h3><p data-i18n="valpoText">Descubre la costa chilena, los cerros patrimoniales y los vinos de Casablanca en un día.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valparaiso-vina-del-mar-casablanca.html">Ver excursión y reservar</a></div></article>
+<article class="jp-tour-card"><img alt="Viña Montes, valle de Colchagua, Chile" loading="lazy" src="/montes-final-portada.webp"/><div class="jp-tour-body"><h3 data-i18n="montesTitle">Viña Montes: visita privada y degustación de vinos</h3><p data-i18n="montesText">Descubre la bodega Montes y sus vinos en el valle de Colchagua.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vina-montes.html">Ver excursión y reservar</a></div></article>
 </div>
+<aside hidden="" id="decflash-home" style="display:none;max-width:724px;margin:32px auto;padding:24px 18px;text-align:center;border:1px solid #b69a63;border-radius:8px;background:#192f44;color:#fff;box-sizing:border-box"><h3 data-i18n="decflashTitle" style="font:normal 25px Georgia,serif;color:#fff;margin:0 0 12px">10 % de descuento en excursiones y experiencias</h3><p style="font-size:22px;letter-spacing:2px;color:#f4e4bd;font-weight:bold;margin:10px 0">DECFLASH10</p><p data-i18n="decflashText" style="color:#fff;margin:10px 0">Introduce el código al pagar en Viator a través de nuestros enlaces de reserva.</p><p data-i18n="decflashTerms" style="font-size:13px;color:#eee;margin:10px 0 0">Reserva hasta el 21 de diciembre de 2026, 23:59 EST. Máximo US$25 por transacción. Productos seleccionados; no acumulable con otros códigos.</p></aside><script>(function(){var el=document.getElementById('decflash-home');if(Date.now()>=Date.parse('2026-12-14T05:00:00Z')&&Date.now()<Date.parse('2026-12-22T05:00:00Z')){el.hidden=false;el.style.display='block';}})();</script>
 </section>
+<!-- JP Global Travel | Destinos destacados -->
+
 <section id="nosotros" style="background:#F8F6F1; padding:80px 8%; text-align:center;">
 <p style="color:#A58A5F; font-size:13px; letter-spacing:3px; margin-bottom:20px;">JP GLOBAL TRAVEL</p>
 <h2 style="font-family:Georgia,serif; font-size:clamp(30px,4vw,44px); font-weight:normal; color:#253443; margin-bottom:25px;">
@@ -724,6 +718,9 @@ const jpTranslations = {
 Object.assign(jpTranslations.es, {
   toursTitle: "Experiencias y excursiones",
   browseDestinationsTitle: "Destinos",
+  summerHeading: "Verano 2027",
+  summerIntro: "Descubre nuestra selección de propuestas para tu próximo viaje.",
+  summerMore: "Ver todas las propuestas",
   countryHeading: "Explora nuestros destinos",
   countryIntro: "Una selección de experiencias para inspirar tu próximo viaje.",
   country0: "Brasil",
@@ -739,6 +736,9 @@ Object.assign(jpTranslations.es, {
 Object.assign(jpTranslations.en, {
   toursTitle: "Tours & Experiences",
   browseDestinationsTitle: "Destinations",
+  summerHeading: "Summer 2027",
+  summerIntro: "Discover our selection of ideas for your next trip.",
+  summerMore: "View all travel offers",
   countryHeading: "Explore our destinations",
   countryIntro: "A selection of experiences to inspire your next trip.",
   country0: "Brazil",
@@ -754,6 +754,9 @@ Object.assign(jpTranslations.en, {
 Object.assign(jpTranslations.pt, {
   toursTitle: "Passeios e experiências",
   browseDestinationsTitle: "Destinos",
+  summerHeading: "Verão 2027",
+  summerIntro: "Descubra nossa seleção de propostas para sua próxima viagem.",
+  summerMore: "Ver todas as propostas",
   countryHeading: "Explore nossos destinos",
   countryIntro: "Uma seleção de experiências para inspirar sua próxima viagem.",
   country0: "Brasil",
@@ -769,6 +772,9 @@ Object.assign(jpTranslations.pt, {
 Object.assign(jpTranslations.fr, {
   toursTitle: "Excursions et expériences",
   browseDestinationsTitle: "Destinations",
+  summerHeading: "Été 2027",
+  summerIntro: "Découvrez notre sélection de propositions pour votre prochain voyage.",
+  summerMore: "Voir toutes les offres",
   countryHeading: "Explorez nos destinations",
   countryIntro: "Une sélection d’expériences pour inspirer votre prochain voyage.",
   country0: "Brésil",
@@ -784,6 +790,9 @@ Object.assign(jpTranslations.fr, {
 Object.assign(jpTranslations.it, {
   toursTitle: "Escursioni ed esperienze",
   browseDestinationsTitle: "Destinazioni",
+  summerHeading: "Estate 2027",
+  summerIntro: "Scopri la nostra selezione di proposte per il tuo prossimo viaggio.",
+  summerMore: "Vedi tutte le proposte",
   countryHeading: "Esplora le nostre destinazioni",
   countryIntro: "Una selezione di esperienze per ispirare il tuo prossimo viaggio.",
   country0: "Brasile",
