@@ -131,6 +131,7 @@ nav a{margin-left:0}
 #servicios .card{transition:border-color .2s,box-shadow .2s}
 #servicios .card:hover,#servicios .card:focus-visible{border-color:#B6A27C;box-shadow:0 8px 24px rgba(37,55,71,.12)}
 @media(max-width:760px){#servicios .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#servicios .card{padding:24px 12px}#servicios .card h3{font-size:17px}}
+.jp-country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1100px;margin:30px auto 0}.jp-country-card{display:block;background:#fff;border:1px solid #B6A27C;border-radius:6px;overflow:hidden;color:#253443;text-decoration:none}.jp-country-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.jp-country-card span{display:block;padding:16px 8px;font:normal 22px Georgia,serif}.jp-country-card:focus-visible{outline:2px solid #253443;outline-offset:3px}@media(max-width:760px){.jp-country-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.jp-country-card img{aspect-ratio:1}.jp-country-card span{font-size:17px}}
 </style>
 <script defer="" src="/analytics.js"></script>
 </head>
@@ -171,9 +172,10 @@ nav a{margin-left:0}
 <h3 data-i18n="toursTitle">Experiencias y excursiones</h3>
 <p data-i18n="toursText">Descubre actividades y tours en Chile, Brasil y destinos de todo el mundo con Viator.</p>
 </a>
-<a class="card" href="#destinos-destacados" style="display:block;text-decoration:none;color:inherit;"><h3 data-i18n="browseDestinationsTitle">Destinos</h3><p data-i18n="browseDestinationsText">Explora nuestras propuestas por destino.</p></a>
+<a class="card" href="#explorar-destinos" style="display:block;text-decoration:none;color:inherit;"><h3 data-i18n="browseDestinationsTitle">Destinos</h3><p data-i18n="browseDestinationsText">Explora nuestras propuestas por destino.</p></a>
 </div>
 </section>
+<section id="explorar-destinos" style="background:#F8F6F1;padding:60px 8%;text-align:center"><h2 data-i18n="countryHeading">Explora nuestros destinos</h2><p data-i18n="countryIntro">Una selección de experiencias para inspirar tu próximo viaje.</p><div class="jp-country-grid"><a class="jp-country-card" data-maceio-link href="maceio-verano-2027.html"><img src="maceio-assets/02-costa-ponta-verde.webp" alt="Brasil" loading="lazy"><span data-i18n="country0">Brasil</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-valle-de-la-luna.html"><img src="/valle-de-la-luna-portada.jpg" alt="Chile" loading="lazy"><span data-i18n="country1">Chile</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-machu-picchu.html"><img src="/machu-picchu-portada.jpg" alt="Perú" loading="lazy"><span data-i18n="country2">Perú</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-chichen-itza.html"><img src="/chichen-itza-portada.jpg" alt="México" loading="lazy"><span data-i18n="country3">México</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-san-andres.html"><img src="/san-andres-portada.jpg" alt="Colombia" loading="lazy"><span data-i18n="country4">Colombia</span></a><a class="jp-country-card" data-lang-link="" href="/excursion-isla-saona.html"><img src="/isla-saona-portada.jpg" alt="República Dominicana" loading="lazy"><span data-i18n="country5">República Dominicana</span></a></div></section>
 <section id="excursiones-destacadas" style="padding:65px 8%;background:#fff;text-align:center;">
 <p style="font-size:11px;letter-spacing:3px;color:#B69A63;">JP GLOBAL TRAVEL</p>
 <h2 data-i18n="featuredTours">Excursiones y experiencias destacadas</h2>
@@ -722,6 +724,14 @@ const jpTranslations = {
 Object.assign(jpTranslations.es, {
   toursTitle: "Experiencias y excursiones",
   browseDestinationsTitle: "Destinos",
+  countryHeading: "Explora nuestros destinos",
+  countryIntro: "Una selección de experiencias para inspirar tu próximo viaje.",
+  country0: "Brasil",
+  country1: "Chile",
+  country2: "Perú",
+  country3: "México",
+  country4: "Colombia",
+  country5: "República Dominicana",
   browseDestinationsText: "Explora nuestras propuestas por destino.",
   toursText: "Descubre actividades y tours en Chile, Brasil y destinos de todo el mundo con Viator."
 });
@@ -729,6 +739,14 @@ Object.assign(jpTranslations.es, {
 Object.assign(jpTranslations.en, {
   toursTitle: "Tours & Experiences",
   browseDestinationsTitle: "Destinations",
+  countryHeading: "Explore our destinations",
+  countryIntro: "A selection of experiences to inspire your next trip.",
+  country0: "Brazil",
+  country1: "Chile",
+  country2: "Peru",
+  country3: "Mexico",
+  country4: "Colombia",
+  country5: "Dominican Republic",
   browseDestinationsText: "Explore our travel selections by destination.",
   toursText: "Discover activities and tours in Chile, Brazil and destinations worldwide with Viator."
 });
@@ -736,6 +754,14 @@ Object.assign(jpTranslations.en, {
 Object.assign(jpTranslations.pt, {
   toursTitle: "Passeios e experiências",
   browseDestinationsTitle: "Destinos",
+  countryHeading: "Explore nossos destinos",
+  countryIntro: "Uma seleção de experiências para inspirar sua próxima viagem.",
+  country0: "Brasil",
+  country1: "Chile",
+  country2: "Peru",
+  country3: "México",
+  country4: "Colômbia",
+  country5: "República Dominicana",
   browseDestinationsText: "Explore nossas sugestões de viagem por destino.",
   toursText: "Descubra atividades e passeios no Chile, no Brasil e em destinos do mundo inteiro com a Viator."
 });
@@ -743,6 +769,14 @@ Object.assign(jpTranslations.pt, {
 Object.assign(jpTranslations.fr, {
   toursTitle: "Excursions et expériences",
   browseDestinationsTitle: "Destinations",
+  countryHeading: "Explorez nos destinations",
+  countryIntro: "Une sélection d’expériences pour inspirer votre prochain voyage.",
+  country0: "Brésil",
+  country1: "Chili",
+  country2: "Pérou",
+  country3: "Mexique",
+  country4: "Colombie",
+  country5: "République dominicaine",
   browseDestinationsText: "Explorez nos sélections de voyages par destination.",
   toursText: "Découvrez des activités et des excursions au Chili, au Brésil et dans le monde entier avec Viator."
 });
@@ -750,6 +784,14 @@ Object.assign(jpTranslations.fr, {
 Object.assign(jpTranslations.it, {
   toursTitle: "Escursioni ed esperienze",
   browseDestinationsTitle: "Destinazioni",
+  countryHeading: "Esplora le nostre destinazioni",
+  countryIntro: "Una selezione di esperienze per ispirare il tuo prossimo viaggio.",
+  country0: "Brasile",
+  country1: "Cile",
+  country2: "Perù",
+  country3: "Messico",
+  country4: "Colombia",
+  country5: "Repubblica Dominicana",
   browseDestinationsText: "Esplora le nostre proposte di viaggio per destinazione.",
   toursText: "Scopri attività ed escursioni in Cile, Brasile e destinazioni di tutto il mondo con Viator."
 });
