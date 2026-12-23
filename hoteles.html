@@ -92,7 +92,16 @@
 .signature{font-family:Georgia,serif;letter-spacing:2px;color:#766b58;margin:28px auto 8px;}
 .back{display:block;max-width:960px;margin:22px auto 0;padding:0 24px;color:#253443;text-decoration:none;font-size:14px}
 @media(max-width:700px){.hotel-promo{padding:18px 14px;margin:18px 10px;}.hero-pic{aspect-ratio:16/9}.gallery{gap:12px}.week-grid{gap:12px;grid-template-columns:1fr}.week{padding:18px}.back{padding:0 24px}.hotel-copy p{font-size:15px}.detail-list{gap:5px 14px;}}
-.hero-pic{aspect-ratio:3.7/1;object-position:center 55%}.gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.week-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.hotel-copy h2,.weeks h2{font-weight:bold}@media(max-width:700px){.hero-pic{aspect-ratio:2.5/1}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.week-grid{grid-template-columns:1fr}}</style>
+.hero-pic{aspect-ratio:3.7/1;object-position:center 55%}.gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.week-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.hotel-copy h2,.weeks h2{font-weight:bold}@media(max-width:700px){.hero-pic{aspect-ratio:2.5/1}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.week-grid{grid-template-columns:1fr}}
+.jp-service-destinations{max-width:960px;margin:30px auto;padding:24px 18px;text-align:center;color:#253443}
+.jp-service-destinations h2{font:normal clamp(25px,4vw,34px) Georgia,serif;margin:0 0 24px}
+.jp-service-country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:16px}
+.jp-service-country{background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:6px;padding:18px 14px}
+.jp-service-country h3{font:normal 23px Georgia,serif;margin:0 0 14px}
+.jp-service-country a{display:block;background:#253443;color:#fff;padding:12px;text-decoration:none;border-radius:3px;font:14px Arial,Helvetica,sans-serif;margin:8px 0}
+.jp-service-country a:focus-visible{outline:2px solid #B69A63;outline-offset:3px}
+
+</style>
 <script src="/analytics.js" defer></script>
 </head>
 <body>
@@ -120,6 +129,7 @@
       <h1 id="titulo-pagina" data-i18n="title">Hoteles y Resorts</h1>
       <p data-i18n="intro">Cada estadía forma parte de la experiencia. Descubre distintas maneras de alojarte y comienza a imaginar tu próximo viaje.</p>
     </section>
+<section class="jp-service-destinations" id="destinos-por-pais"><h2 data-jp-service-label="heading">Elige tu país</h2><div class="jp-service-country-grid"><article class="jp-service-country"><h3 data-jp-service-label="country_br">Brasil</h3><a data-jp-service-label="rio" href="#ibis-botafogo">Río de Janeiro</a><a data-jp-service-label="maceio" href="#maceio-destacado">Maceió</a><a data-jp-service-label="hotel_br" href="index.html?pais=br&amp;servicio=hotel#oferta-florianopolis" data-jp-home-filter="true">Ver más destinos en Brasil</a></article><article class="jp-service-country"><h3 data-jp-service-label="country_cl">Chile</h3><a data-jp-home-filter="true" href="index.html?pais=cl&amp;servicio=hotel#oferta-santiago">Santiago</a><a data-jp-home-filter="true" href="index.html?pais=cl&amp;servicio=hotel#oferta-valdivia">Valdivia</a><a data-jp-home-filter="true" href="index.html?pais=cl&amp;servicio=hotel#oferta-vina-del-mar">Viña del Mar</a><a data-jp-home-filter="true" href="index.html?pais=cl&amp;servicio=hotel#oferta-la-serena">La Serena</a><a data-jp-home-filter="true" href="index.html?pais=cl&amp;servicio=hotel#oferta-valle-del-elqui">Valle del Elqui</a></article></div></section>
     
 
 <section aria-labelledby="ibis-botafogo"
@@ -522,5 +532,6 @@ const jpLanguageStorageKey = 'jpglobaltravel-language';
     languageSelector.addEventListener('change', event => setSiteLanguage(event.target.value));
     setSiteLanguage(initialLang);
   </script>
+<script>(function(){const t={"es": {"heading": "Elige tu país", "country_br": "Brasil", "rio": "Río de Janeiro", "maceio": "Maceió", "hotel_br": "Ver más destinos en Brasil", "country_cl": "Chile", "santiago": "Santiago · Valdivia · Viña del Mar · La Serena · Valle del Elqui"}, "en": {"heading": "Choose a country", "country_br": "Brazil", "rio": "Río de Janeiro", "maceio": "Maceió", "hotel_br": "More destinations in Brazil", "country_cl": "Chile", "santiago": "Santiago · Valdivia · Viña del Mar · La Serena · Valle del Elqui"}, "pt": {"heading": "Escolha um país", "country_br": "Brasil", "rio": "Río de Janeiro", "maceio": "Maceió", "hotel_br": "Mais destinos no Brasil", "country_cl": "Chile", "santiago": "Santiago · Valdivia · Viña del Mar · La Serena · Valle del Elqui"}, "fr": {"heading": "Choisissez un pays", "country_br": "Brésil", "rio": "Río de Janeiro", "maceio": "Maceió", "hotel_br": "Autres destinations au Brésil", "country_cl": "Chili", "santiago": "Santiago · Valdivia · Viña del Mar · La Serena · Valle del Elqui"}, "it": {"heading": "Scegli un Paese", "country_br": "Brasile", "rio": "Río de Janeiro", "maceio": "Maceió", "hotel_br": "Altre destinazioni in Brasile", "country_cl": "Cile", "santiago": "Santiago · Valdivia · Viña del Mar · La Serena · Valle del Elqui"}};const selector=document.querySelector("select#site-language")||document.querySelector("select[aria-label]");function update(){const l=(document.documentElement.lang||"es").slice(0,2);document.querySelectorAll("[data-jp-service-label]").forEach(e=>{const v=(t[l]||t.es)[e.dataset.jpServiceLabel];if(v)e.textContent=v});document.querySelectorAll("[data-jp-home-filter]").forEach(a=>{const u=new URL(a.href,location.href);u.searchParams.set("lang",l);a.href=u.pathname.split("/").pop()+u.search+u.hash})}if(selector)selector.addEventListener("change",update);update()})();</script>
 </body>
 </html>

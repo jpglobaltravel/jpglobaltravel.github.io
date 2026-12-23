@@ -237,6 +237,16 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 @media (max-width:700px) {
  article.choice > img[src="/rio-de-janeiro-collage-portada.png"], article.choice > img[src="/arraial-do-cabo-portada.jpg"], article.choice > img[src*="Praia_do_Forno_-_Arraial.jpg"] {height:280px !important; aspect-ratio:auto !important; object-fit:cover !important; border-radius:8px !important;}
 }
+.jp-country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1100px;margin:30px auto 0}.jp-country-card{display:block;background:#fff;border:1px solid #B6A27C;border-radius:6px;overflow:hidden;color:#253443;text-decoration:none}.jp-country-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.jp-country-card span{display:block;padding:16px 8px;font:normal 22px Georgia,serif}.jp-country-card:focus-visible{outline:2px solid #253443;outline-offset:3px}@media(max-width:760px){.jp-country-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.jp-country-card img{aspect-ratio:1}.jp-country-card span{font-size:17px}}
+.jp-country-list{max-width:850px;margin:35px auto 0}.jp-country-group{border:1px solid #e7dfd2;border-top:3px solid var(--gold);border-radius:6px;margin:18px 0;scroll-margin-top:16px;background:#fff}
+.jp-country-group>summary{cursor:pointer;padding:20px 18px;font:normal 25px Georgia,serif;color:#253443}
+.jp-country-group[open]>summary{border-bottom:1px solid #e7dfd2}
+.jp-country-content{padding:20px 14px 28px}
+.jp-country-content .jp-destination-title{text-align:center;font:normal 27px Georgia,serif;color:#253443;margin:24px 0 0}
+.jp-return{display:block;text-align:center;color:#253443;text-decoration:underline;margin:10px auto 0}
+.jp-country-card{text-align:center}.jp-country-card span{color:#253443}
+@media(max-width:700px){.jp-country-list{margin-top:24px}.jp-country-content{padding:10px 0 22px}.jp-country-content .choice{padding:22px 16px}.jp-country-group>summary{font-size:22px}.jp-country-content .jp-destination-title{font-size:23px}}
+
 </style>
 <link href="https://www.jpglobaltravel.com/viator.html" hreflang="es" rel="alternate"/><link href="https://www.jpglobaltravel.com/viator-en.html" hreflang="en" rel="alternate"/><link href="https://www.jpglobaltravel.com/viator-pt.html" hreflang="pt-BR" rel="alternate"/><link href="https://www.jpglobaltravel.com/viator-fr.html" hreflang="fr" rel="alternate"/><link href="https://www.jpglobaltravel.com/viator-it.html" hreflang="it" rel="alternate"/><link href="https://www.jpglobaltravel.com/viator.html" hreflang="x-default" rel="alternate"/><script defer="" src="/analytics.js"></script>
 </head>
@@ -271,6 +281,19 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <section class="section" id="excursiones-destacadas">
 <h2 data-t="featured-title">Esperienze selezionate</h2>
 <p class="section-sub" data-t="featured-sub">Scopri destinazioni indimenticabili al tuo ritmo.</p>
+<div class="jp-country-grid" aria-label="Scegli un Paese">
+<a class="jp-country-card" href="#pais-br"><img src="/arraial-do-cabo-portada.jpg" alt="" loading="lazy"/><span>Brasile</span></a>
+<a class="jp-country-card" href="#pais-cl"><img src="/valle-de-la-luna-portada.jpg" alt="" loading="lazy"/><span>Cile</span></a>
+<a class="jp-country-card" href="#pais-tr"><img src="/capadocia-globos/00-portada.jpg" alt="" loading="lazy"/><span>Turchia</span></a>
+<a class="jp-country-card" href="#pais-mx"><img src="/chichen-itza-portada.jpg" alt="" loading="lazy"/><span>Messico</span></a>
+<a class="jp-country-card" href="#pais-co"><img src="/guatape/00-portada.jpg" alt="" loading="lazy"/><span>Colombia</span></a>
+<a class="jp-country-card" href="#pais-pe"><img src="/machu-picchu-portada.jpg" alt="" loading="lazy"/><span>Perù</span></a>
+<a class="jp-country-card" href="#pais-do"><img src="/isla-saona-portada.jpg" alt="" loading="lazy"/><span>Repubblica Dominicana</span></a>
+<a class="jp-country-card" href="#pais-za"><img src="/safari-aquila-portada.jpg" alt="" loading="lazy"/><span>Sudafrica</span></a>
+</div>
+<div class="jp-country-list">
+<details class="jp-country-group" id="pais-br"><summary>Brasile</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">Rio de Janeiro</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Collage di Rio de Janeiro: Pan di Zucchero, Cristo Redentore, cattedrale metropolitana, ballerine e scalinata Selarón" loading="lazy" src="/rio-de-janeiro-collage-portada.png" style="width:100%;max-width:100%;height:auto;display:block;border-radius:6px;"/>
 <span class="flag" data-t="rio-country">BRASILE · RIO DE JANEIRO</span>
@@ -299,6 +322,7 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da 63,27 USD a persona. Prezzo ordinario indicativo, soggetto a variazioni.</p>
 <a class="cta" href="/excursion-ilha-grande-angra-dos-reis-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<h3 class="jp-destination-title">Paraty</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Paraty storica: tour privato a piedi" loading="lazy" src="paraty-portada-horizontal.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
 <span class="flag">BRASILE · PARATY</span>
@@ -308,6 +332,7 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da 80 USD per gruppo privato. Massimo 15 partecipanti. Verifica il prezzo finale in base alla data e al numero di viaggiatori. Prezzo indicativo, soggetto a variazioni.</p>
 <a class="cta" href="/excursion-paraty-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<h3 class="jp-destination-title">Porto de Galinhas</h3>
 <article data-porto-card class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Cappella di São Benedito in riva al mare a Carneiros" loading="lazy" src="/porto-galinhas-05-carneiros-iglesia.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
 <span class="flag">BRASILE · PERNAMBUCO E ALAGOAS</span>
@@ -317,52 +342,36 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da 108,39 USD a persona. Prezzo indicativo, soggetto a disponibilità.</p>
 <a class="cta" href="/excursion-porto-de-galinhas-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-cl"><summary>Cile</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">San Pedro de Atacama</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Mare dai sette colori di San Andrés, Colombia" loading="lazy" src="san-andres-portada.jpg" style="width:100%;height:300px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">COLOMBIA · SAN ANDRÉS</span>
-<h3>San Andrés: scopri il mare dai sette colori</h3>
-<p>Scopri isolotti paradisiaci, acque cristalline e la magia dei Caraibi colombiani.</p>
-<p>Da 5 a 7 ore · Gita in barca, snorkeling e bevande di cortesia · Massimo 15 viaggiatori.</p>
-<p>Cancellazione gratuita fino a 24 ore prima. Verifica disponibilità e prezzi per la tua data.</p>
-<a class="cta" href="/excursion-san-andres-it.html">VEDI ESCURSIONE E PRENOTA</a>
+<img alt="Valle della Luna al tramonto da San Pedro de Atacama" loading="lazy" src="/valle-de-la-luna-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">CILE · ATACAMA</span>
+<h3>Valle della Luna al tramonto da San Pedro de Atacama</h3>
+<p>Esplora le dune e le formazioni del deserto di Atacama e gusta un aperitivo al tramonto.</p>
+<p>4 ore e 30 minuti · Partenza pomeridiana · Massimo 18 viaggiatori</p>
+<p>Da 76,93 US$ a persona</p>
+<a class="cta" href="/excursion-valle-de-la-luna-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
-<article data-guatape-card class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Piedra del Peñol e lago di Guatapé tra montagne verdi" loading="lazy" src="/guatape/00-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">COLOMBIA · GUATAPÉ</span>
-<h3>Guatapé: tra montagne, colori e acque smeraldo</h3>
-<p>Piedra del Peñol, giro in barca e villaggio colorato.</p>
-<p>10 ore · Colazione e pranzo inclusi · Partenza da Medellín. Salita alla roccia non inclusa.</p>
-<p>Da 37 US$ a persona · 74 US$ per 2 adulti. Prezzo indicativo, soggetto a data e disponibilità.</p>
-<a class="cta" href="/excursion-guatape-it.html">VEDI ESCURSIONE E PRENOTA</a>
-</article>
-
+<h3 class="jp-destination-title">Valle di Colchagua</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Machu Picchu in treno da Cusco" loading="lazy" src="/machu-picchu-portada.jpg" style="width:100%;height:340px;object-fit:cover;object-position:center 15%;border-radius:8px;"/>
-<span class="flag">PERÙ · CUSCO</span>
-<h3>Machu Picchu in treno da Cusco</h3>
-<p>Scopri la cittadella inca e i paesaggi andini.</p>
-<p>Viaggio in treno e visita a Machu Picchu.</p>
-<p>Consulta disponibilità, servizi inclusi e prezzo per la tua data.</p>
-<a class="cta" href="/excursion-machu-picchu-it.html">VEDI ESCURSIONE E PRENOTA</a>
+<img alt="Viña Montes, Apalta" loading="lazy" src="/montes-final-portada.webp" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">CILE · COLCHAGUA</span><h3>Tour privato di Viña Montes e trasferimento in hotel</h3><p>Scopri la cantina di Apalta nella valle di Colchagua con visita guidata e degustazione di vini.</p><p>Durata annunciata 5–6 ore · Tour privato · 07:00, 09:00 o 12:00</p><p>640 US$ per due adulti (320 US$ a persona), prezzo indicativo.</p><a class="cta" href="/excursion-vina-montes-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<h3 class="jp-destination-title">Santiago · Valparaíso</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Chichén Itzá e cultura maya" loading="lazy" src="/chichen-itza-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">MESSICO · YUCATÁN</span>
-<h3>Chichén Itzá e cultura maya</h3>
-<p>Scopri la storia maya, i cenote e i sapori tradizionali dello Yucatán.</p>
-<p>Trasporto, pranzo a buffet ed esperienza culinaria maya.</p>
-<p>Ingressi al sito archeologico e al cenote da pagare a parte. Consulta il prezzo finale.</p>
-<a class="cta" href="/excursion-chichen-itza-it.html">VEDI ESCURSIONE E PRENOTA</a>
+<img alt="Valparaíso, Viña del Mar e Casablanca da Santiago" loading="lazy" src="/valparaiso-vina-del-mar-casablanca-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">CILE · VALPARAÍSO</span>
+<h3>Valparaíso, Viña del Mar e Casablanca da Santiago</h3>
+<p>Scopri la costa cilena, le colline storiche e i vini di Casablanca in un giorno.</p>
+<p>Circa 10 ore · Inizio 06:30 · Massimo 18 viaggiatori</p>
+<p>Da 65,80 US$ a persona · 131,60 US$ per due adulti</p>
+<a class="cta" href="/excursion-valparaiso-vina-del-mar-casablanca-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
-<article data-oaxaca-card class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Viaggiatrice vicino alle piscine naturali di Hierve el Agua" loading="lazy" src="/oaxaca/00-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">MESSICO · OAXACA</span>
-<h3>Hierve el Agua, Mitla e le tradizioni di Oaxaca</h3>
-<p>Piscine naturali, Mitla, albero del Tule, tessuti e mezcal.</p>
-<p>11 ore · Ingressi inclusi · Cancellazione gratuita fino a 24 ore prima.</p>
-<p>Da 64,50 USD a persona. Prezzo indicativo, soggetto a disponibilità.</p>
-<a class="cta" href="/excursion-hierve-el-agua-it.html">VEDI ESCURSIONE E PRENOTA</a>
-</article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-tr"><summary>Turchia</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">Cappadocia</h3>
 <article data-capadocia-card class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Panorama di Göreme al crepuscolo" loading="lazy" src="/capadocia/00-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
 <span class="flag">TURCHIA · CAPPADOCIA</span>
@@ -381,6 +390,7 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da 140,50 USD a persona. Prezzo indicativo, soggetto a disponibilità.</p>
 <a class="cta" href="/excursion-capadocia-globos-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<h3 class="jp-destination-title">Istanbul</h3>
 <article data-bosforo-yate-privado-card class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Veduta aerea dello yacht sul Bosforo" loading="lazy" src="/bosforo-yate-privado/00-portada.jpg?v=20261222b" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
 <span class="flag">TURCHIA · ISTANBUL</span>
@@ -389,7 +399,6 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da US$452 per gruppo fino a 15 persone. Prezzo indicativo, secondo data e disponibilità.</p>
 <a class="cta" href="/excursion-bosforo-yate-privado-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
-
 <article data-estambul-privado-card class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Moschea Blu di Istanbul tra alberi autunnali" loading="lazy" src="/estambul-privado/00-portada.jpg?v=20261222c" style="width:100%;height:280px;object-fit:cover;object-position:center top;border-radius:8px;"/>
 <span class="flag">TURCHIA · ISTANBUL</span>
@@ -398,7 +407,9 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da US$200 per 2 adulti. Prezzo indicativo, secondo data e disponibilità.</p>
 <a class="cta" href="/excursion-estambul-privado-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
-
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-mx"><summary>Messico</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">Città del Messico</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Volo in mongolfiera sopra Teotihuacán" loading="lazy" src="/teotihuacan-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
 <span class="flag">MESSICO · TEOTIHUACÁN</span>
@@ -407,6 +418,16 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Volo in mongolfiera all’alba (secondo il meteo), colazione in una grotta naturale, trasferimenti di andata e ritorno da Città del Messico e visita alle piramidi fino a 2 ore.</p>
 <p>232,31 USD a persona. Prezzo indicativo; ingresso archeologico non incluso.</p>
 <a class="cta" href="/excursion-teotihuacan-it.html">VEDI ESCURSIONE E PRENOTA</a>
+</article>
+<h3 class="jp-destination-title">Yucatán · Cancún</h3>
+<article class="choice" style="max-width:760px;margin:30px auto;">
+<img alt="Chichén Itzá e cultura maya" loading="lazy" src="/chichen-itza-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">MESSICO · YUCATÁN</span>
+<h3>Chichén Itzá e cultura maya</h3>
+<p>Scopri la storia maya, i cenote e i sapori tradizionali dello Yucatán.</p>
+<p>Trasporto, pranzo a buffet ed esperienza culinaria maya.</p>
+<p>Ingressi al sito archeologico e al cenote da pagare a parte. Consulta il prezzo finale.</p>
+<a class="cta" href="/excursion-chichen-itza-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
 <article class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Isla Mujeres in catamarano premium da Cancún" loading="lazy" src="/isla-mujeres-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
@@ -417,14 +438,59 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Da US$84 + US$25 di tasse obbligatorie a persona. Totale indicativo: US$109 a persona (US$218 per due adulti).</p>
 <a class="cta" href="/excursion-isla-mujeres-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<h3 class="jp-destination-title">Oaxaca</h3>
+<article data-oaxaca-card class="choice" style="max-width:760px;margin:30px auto;">
+<img alt="Viaggiatrice vicino alle piscine naturali di Hierve el Agua" loading="lazy" src="/oaxaca/00-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">MESSICO · OAXACA</span>
+<h3>Hierve el Agua, Mitla e le tradizioni di Oaxaca</h3>
+<p>Piscine naturali, Mitla, albero del Tule, tessuti e mezcal.</p>
+<p>11 ore · Ingressi inclusi · Cancellazione gratuita fino a 24 ore prima.</p>
+<p>Da 64,50 USD a persona. Prezzo indicativo, soggetto a disponibilità.</p>
+<a class="cta" href="/excursion-hierve-el-agua-it.html">VEDI ESCURSIONE E PRENOTA</a>
+</article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-co"><summary>Colombia</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">San Andrés</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Safari Big Five e degustazione di vini da Città del Capo" loading="lazy" src="/safari-aquila-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">SUDAFRICA · AQUILA</span>
-<h3>Safari Big Five e degustazione di vini da Città del Capo</h3>
-<p>Scopri la fauna di Aquila e i vini e formaggi di Fairview, a Paarl.</p>
-<p>Escursione di un giorno · Circa 10 ore · Partenza 08:15 · Rientro previsto 18:15.</p>
-<p>Da US$123,63 a persona · Ingresso obbligatorio non incluso: ZAR 2.365 a persona; dal 15 dicembre al 15 gennaio, ZAR 2.580.</p>
-<a class="cta" href="/excursion-safari-aquila-it.html">VEDI ESCURSIONE E PRENOTA</a>
+<img alt="Mare dai sette colori di San Andrés, Colombia" loading="lazy" src="san-andres-portada.jpg" style="width:100%;height:300px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">COLOMBIA · SAN ANDRÉS</span>
+<h3>San Andrés: scopri il mare dai sette colori</h3>
+<p>Scopri isolotti paradisiaci, acque cristalline e la magia dei Caraibi colombiani.</p>
+<p>Da 5 a 7 ore · Gita in barca, snorkeling e bevande di cortesia · Massimo 15 viaggiatori.</p>
+<p>Cancellazione gratuita fino a 24 ore prima. Verifica disponibilità e prezzi per la tua data.</p>
+<a class="cta" href="/excursion-san-andres-it.html">VEDI ESCURSIONE E PRENOTA</a>
+</article>
+<h3 class="jp-destination-title">Medellín · Guatapé</h3>
+<article data-guatape-card class="choice" style="max-width:760px;margin:30px auto;">
+<img alt="Piedra del Peñol e lago di Guatapé tra montagne verdi" loading="lazy" src="/guatape/00-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">COLOMBIA · GUATAPÉ</span>
+<h3>Guatapé: tra montagne, colori e acque smeraldo</h3>
+<p>Piedra del Peñol, giro in barca e villaggio colorato.</p>
+<p>10 ore · Colazione e pranzo inclusi · Partenza da Medellín. Salita alla roccia non inclusa.</p>
+<p>Da 37 US$ a persona · 74 US$ per 2 adulti. Prezzo indicativo, soggetto a data e disponibilità.</p>
+<a class="cta" href="/excursion-guatape-it.html">VEDI ESCURSIONE E PRENOTA</a>
+</article>
+<h3 class="jp-destination-title">Cartagena</h3>
+<article class="choice" style="max-width:760px;margin:30px auto;">
+<img alt="Isole del Rosario in catamarano da Cartagena" loading="lazy" src="/islas-del-rosario-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">COLOMBIA · CARTAGENA</span>
+<h3>Isole del Rosario in catamarano da Cartagena</h3>
+<p>Naviga nei Caraibi colombiani con pranzo a bordo e snorkeling.</p>
+<p>7 h 30 min · Partenza 08:30 · Rientro previsto 16:00</p>
+<p>Da US$112 a persona · US$224 per due adulti</p>
+<a class="cta" href="/excursion-islas-del-rosario-it.html">VEDI ESCURSIONE E PRENOTA</a>
+</article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-pe"><summary>Perù</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">Cusco</h3>
+<article class="choice" style="max-width:760px;margin:30px auto;">
+<img alt="Machu Picchu in treno da Cusco" loading="lazy" src="/machu-picchu-portada.jpg" style="width:100%;height:340px;object-fit:cover;object-position:center 15%;border-radius:8px;"/>
+<span class="flag">PERÙ · CUSCO</span>
+<h3>Machu Picchu in treno da Cusco</h3>
+<p>Scopri la cittadella inca e i paesaggi andini.</p>
+<p>Viaggio in treno e visita a Machu Picchu.</p>
+<p>Consulta disponibilità, servizi inclusi e prezzo per la tua data.</p>
+<a class="cta" href="/excursion-machu-picchu-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
 <article class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Montagna dei Sette Colori da Cusco" loading="lazy" src="/vinicunca-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
@@ -434,19 +500,11 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Giornata intera · Circa 12 ore · Partenza alle 04:00</p>
 <p>Da US$58,20 a persona</p>
 <a class="cta" href="/excursion-vinicunca-it.html">VEDI ESCURSIONE E PRENOTA</a>
-</article><article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Valle della Luna al tramonto da San Pedro de Atacama" loading="lazy" src="/valle-de-la-luna-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">CILE · ATACAMA</span>
-<h3>Valle della Luna al tramonto da San Pedro de Atacama</h3>
-<p>Esplora le dune e le formazioni del deserto di Atacama e gusta un aperitivo al tramonto.</p>
-<p>4 ore e 30 minuti · Partenza pomeridiana · Massimo 18 viaggiatori</p>
-<p>Da 76,93 US$ a persona</p>
-<a class="cta" href="/excursion-valle-de-la-luna-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-do"><summary>Repubblica Dominicana</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">Punta Cana · Isola Saona</h3>
 <article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Viña Montes, Apalta" loading="lazy" src="/montes-final-portada.webp" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">CILE · COLCHAGUA</span><h3>Tour privato di Viña Montes e trasferimento in hotel</h3><p>Scopri la cantina di Apalta nella valle di Colchagua con visita guidata e degustazione di vini.</p><p>Durata annunciata 5–6 ore · Tour privato · 07:00, 09:00 o 12:00</p><p>640 US$ per due adulti (320 US$ a persona), prezzo indicativo.</p><a class="cta" href="/excursion-vina-montes-it.html">VEDI ESCURSIONE E PRENOTA</a>
-</article><article class="choice" style="max-width:760px;margin:30px auto;">
 <img alt="Isola Saona da Punta Cana: spiagge ed esperienze caraibiche" loading="lazy" src="/isla-saona-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
 <span class="flag">REPUBBLICA DOMINICANA · ISOLA SAONA</span>
 <h3>Isola Saona da Punta Cana: spiagge ed esperienze caraibiche</h3>
@@ -454,23 +512,22 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <p>Intera giornata · Partenza alle 06:00 · Piccolo gruppo</p>
 <p>165 USD a persona · 330 USD per due adulti</p>
 <a class="cta" href="/excursion-isla-saona-it.html">VEDI ESCURSIONE E PRENOTA</a>
-</article><article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Isole del Rosario in catamarano da Cartagena" loading="lazy" src="/islas-del-rosario-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">COLOMBIA · CARTAGENA</span>
-<h3>Isole del Rosario in catamarano da Cartagena</h3>
-<p>Naviga nei Caraibi colombiani con pranzo a bordo e snorkeling.</p>
-<p>7 h 30 min · Partenza 08:30 · Rientro previsto 16:00</p>
-<p>Da US$112 a persona · US$224 per due adulti</p>
-<a class="cta" href="/excursion-islas-del-rosario-it.html">VEDI ESCURSIONE E PRENOTA</a>
-</article><article class="choice" style="max-width:760px;margin:30px auto;">
-<img alt="Valparaíso, Viña del Mar e Casablanca da Santiago" loading="lazy" src="/valparaiso-vina-del-mar-casablanca-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
-<span class="flag">CILE · VALPARAÍSO</span>
-<h3>Valparaíso, Viña del Mar e Casablanca da Santiago</h3>
-<p>Scopri la costa cilena, le colline storiche e i vini di Casablanca in un giorno.</p>
-<p>Circa 10 ore · Inizio 06:30 · Massimo 18 viaggiatori</p>
-<p>Da 65,80 US$ a persona · 131,60 US$ per due adulti</p>
-<a class="cta" href="/excursion-valparaiso-vina-del-mar-casablanca-it.html">VEDI ESCURSIONE E PRENOTA</a>
 </article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+<details class="jp-country-group" id="pais-za"><summary>Sudafrica</summary><div class="jp-country-content">
+<h3 class="jp-destination-title">Città del Capo</h3>
+<article class="choice" style="max-width:760px;margin:30px auto;">
+<img alt="Safari Big Five e degustazione di vini da Città del Capo" loading="lazy" src="/safari-aquila-portada.jpg" style="width:100%;height:280px;object-fit:cover;border-radius:8px;"/>
+<span class="flag">SUDAFRICA · AQUILA</span>
+<h3>Safari Big Five e degustazione di vini da Città del Capo</h3>
+<p>Scopri la fauna di Aquila e i vini e formaggi di Fairview, a Paarl.</p>
+<p>Escursione di un giorno · Circa 10 ore · Partenza 08:15 · Rientro previsto 18:15.</p>
+<p>Da US$123,63 a persona · Ingresso obbligatorio non incluso: ZAR 2.365 a persona; dal 15 dicembre al 15 gennaio, ZAR 2.580.</p>
+<a class="cta" href="/excursion-safari-aquila-it.html">VEDI ESCURSIONE E PRENOTA</a>
+</article>
+<a class="jp-return" href="#excursiones-destacadas">Torna ai Paesi</a></div></details>
+</div>
+
 <aside id="decflash-catalog" hidden style="display:none;max-width:760px;margin:32px auto;padding:24px 18px;text-align:center;border:1px solid #b69a63;border-radius:8px;background:#192f44;color:#fff;box-sizing:border-box"><h3 style="font:normal 25px Georgia,serif;color:#fff;margin:0 0 12px">10% di sconto su escursioni ed esperienze</h3><p style="font-size:22px;letter-spacing:2px;color:#f4e4bd;font-weight:bold;margin:10px 0">DECFLASH10</p><p style="color:#fff;margin:10px 0">Inserisci il codice al pagamento su Viator tramite i nostri link di prenotazione.</p><p style="font-size:13px;color:#eee;margin:10px 0 0">Prenota entro il 21 dicembre 2026, ore 23:59 EST. Massimo 25 USD per transazione. Prodotti selezionati; non cumulabile con altri codici.</p></aside><script>(function(){var el=document.getElementById('decflash-catalog');if(Date.now()>=Date.parse('2026-12-14T05:00:00Z')&&Date.now()<Date.parse('2026-12-22T05:00:00Z')){el.hidden=false;el.style.display='block';}})();</script>
 
 </section>
@@ -501,7 +558,7 @@ article.choice > img + p + .flag {display:block;margin-top:4px;}
 <a data-lang-link="" data-t="back" href="index.html?lang=it">Torna alla pagina principale</a>
 </p>
 </footer>
-<script>(()=>{const pages = {"es": "viator.html", "en": "viator-en.html", "pt": "viator-pt.html", "fr": "viator-fr.html", "it": "viator-it.html"}; const current = "it"; const requested = new URLSearchParams(location.search).get('lang'); if (Object.prototype.hasOwnProperty.call(pages,requested) && requested !== current) { const url = new URL(pages[requested],location.href); url.search = location.search; url.searchParams.delete('lang'); url.hash=location.hash; location.replace(url.href); return; } try {localStorage.setItem('jpglobaltravel-language',current);} catch(e){} })();</script></body>
+<script>(()=>{const pages = {"es": "viator.html", "en": "viator-en.html", "pt": "viator-pt.html", "fr": "viator-fr.html", "it": "viator-it.html"}; const current = "it"; const requested = new URLSearchParams(location.search).get('lang'); if (Object.prototype.hasOwnProperty.call(pages,requested) && requested !== current) { const url = new URL(pages[requested],location.href); url.search = location.search; url.searchParams.delete('lang'); url.hash=location.hash; location.replace(url.href); return; } try {localStorage.setItem('jpglobaltravel-language',current);} catch(e){} })();</script><script>(function(){function openCountry(){const h=location.hash;if(!/^#pais-[a-z]{2}$/.test(h))return;const el=document.getElementById(h.slice(1));if(el&&el.tagName==='DETAILS'){el.open=true;requestAnimationFrame(()=>el.scrollIntoView({block:'start'}))}}document.querySelectorAll('.jp-country-card').forEach(a=>a.addEventListener('click',()=>{let e=document.getElementById(a.hash.slice(1));if(e)e.open=true}));document.querySelectorAll('.nav a[hreflang]').forEach(a=>a.addEventListener('click',()=>{if(/^#pais-[a-z]{2}$/.test(location.hash))a.hash=location.hash}));window.addEventListener('hashchange',openCountry);openCountry()})();</script></body>
 </html>
 
 

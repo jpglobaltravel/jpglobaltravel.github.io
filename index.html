@@ -125,6 +125,15 @@ nav a{margin-left:0}
 @media(max-width:650px){.jp-social-hub{padding:42px 6%}.jp-social-links{flex-direction:column;align-items:center}.jp-social-link{width:100%;max-width:390px}.jp-whatsapp{right:14px;bottom:14px;padding:11px 14px}}
 
 .jp-tour-grid{display:grid;grid-template-columns:repeat(2,minmax(0,350px));justify-content:center;gap:24px;margin:35px auto 0;max-width:724px}.jp-tour-card{background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}.jp-tour-card img{width:100%;height:205px;object-fit:cover;display:block}.jp-tour-body{padding:18px 22px 20px;display:flex;flex-direction:column;flex:1}.jp-tour-body h3{font:400 23px Georgia,serif;color:#253443;margin:0 0 12px}.jp-tour-body p{font-size:14px;line-height:1.8;color:#65717b;margin:0 0 18px}.jp-tour-body a{margin-top:auto;display:block;background:#253443;color:#fff;padding:14px;text-decoration:none;font-size:13px;border-radius:3px}.jp-tour-body a:focus-visible{outline:2px solid #B69A63;outline-offset:3px}@media(max-width:600px){.jp-tour-grid{grid-template-columns:minmax(0,350px)}}
+#servicios .cards{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px;margin:35px auto 0;gap:20px}
+#servicios .card{transition:border-color .2s,box-shadow .2s}
+#servicios .card:hover,#servicios .card:focus-visible{border-color:#B6A27C;box-shadow:0 8px 24px rgba(37,55,71,.12)}
+@media(max-width:760px){#servicios .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#servicios .card{padding:24px 12px}#servicios .card h3{font-size:17px}}
+.jp-country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1100px;margin:30px auto 0}.jp-country-card{display:block;background:#fff;border:1px solid #B6A27C;border-radius:6px;overflow:hidden;color:#253443;text-decoration:none}.jp-country-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.jp-country-card span{display:block;padding:16px 8px;font:normal 22px Georgia,serif}.jp-country-card:focus-visible{outline:2px solid #253443;outline-offset:3px}@media(max-width:760px){.jp-country-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.jp-country-card img{aspect-ratio:1}.jp-country-card span{font-size:17px}}
+.jp-more-offers{margin:30px auto 0;max-width:1200px}.jp-more-offers summary{display:list-item;cursor:pointer;width:fit-content;margin:auto;padding:14px 24px;border:1px solid #B6A27C;color:#253443;background:#FAF8F3;border-radius:4px}.jp-more-offers summary:focus-visible{outline:2px solid #253443}
+.jp-filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:1100px;margin:20px auto;align-items:end}.jp-filter-grid label{display:grid;gap:8px;text-align:left}.jp-filter-grid select,.jp-filter-grid button{width:100%;min-height:44px;border:1px solid #B6A27C;border-radius:4px;background:white;color:#253443;padding:8px;font:inherit}.jp-filter-grid button{cursor:pointer;background:#253443;color:white}[data-jp-country][hidden]{display:none!important}@media(max-width:760px){.jp-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.jp-country-main{display:block;text-decoration:none;color:#253443}.jp-country-services{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:0 6px 14px}.jp-country-services a{color:#253443;text-decoration:underline;padding:6px;font-size:13px}
+
 </style>
 <script defer="" src="/analytics.js"></script>
 </head>
@@ -153,13 +162,11 @@ nav a{margin-left:0}
 <p data-i18n="heroSubtitle">Experiencias de viaje diseñadas para descubrir nuevos horizontes.</p>
 <a class="btn" data-i18n="heroCta" href="#servicios">DESCUBRE NUESTROS SERVICIOS</a>
 </div>
-<section id="nosotros" style="background:#F8F6F1; padding:80px 8%; text-align:center;">
-<p style="color:#A58A5F; font-size:13px; letter-spacing:3px; margin-bottom:20px;">JP GLOBAL TRAVEL</p>
-<h2 style="font-family:Georgia,serif; font-size:clamp(30px,4vw,44px); font-weight:normal; color:#253443; margin-bottom:25px;">
-<span data-i18n="aboutTitle">Más que destinos, experiencias.</span>
-</h2>
-<p data-i18n="aboutText" style="max-width:700px; margin:0 auto; font-size:17px; line-height:1.9; color:#43505B;">JP Global Travel nace de una pasión auténtica por conocer el mundo y de más de 15 años de trayectoria en hotelería. La hospitalidad, el cuidado de los detalles y el trato cercano son parte de nuestra esencia y de la manera en que entendemos el arte de viajar.</p>
-</section>
+
+
+
+<!-- JP Global Travel | Destinos destacados -->
+
 <section id="servicios">
 <h2 data-i18n="servicesTitle">Tu próximo destino, nuestra inspiración.</h2>
 <p data-i18n="servicesText" style="max-width:700px; margin:20px auto 40px; text-align:center; font-size:17px; line-height:1.8; color:#52606D;">Cada destino abre un mundo de posibilidades. Explora nuestras opciones de hoteles, vuelos, paquetes y cruceros, y comienza a dar forma a tu próxima aventura, descubriendo nuevas maneras de recorrer el mundo.</p>
@@ -172,35 +179,10 @@ nav a{margin-left:0}
 <h3 data-i18n="toursTitle">Experiencias y excursiones</h3>
 <p data-i18n="toursText">Descubre actividades y tours en Chile, Brasil y destinos de todo el mundo con Viator.</p>
 </a>
+<a class="card" href="#explorar-destinos" style="display:block;text-decoration:none;color:inherit;"><h3 data-i18n="browseDestinationsTitle">Destinos</h3><p data-i18n="browseDestinationsText">Explora nuestras propuestas por destino.</p></a>
 </div>
 </section>
-<section id="excursiones-destacadas" style="padding:65px 8%;background:#fff;text-align:center;">
-<p style="font-size:11px;letter-spacing:3px;color:#B69A63;">JP GLOBAL TRAVEL</p>
-<h2 data-i18n="featuredTours">Excursiones y experiencias destacadas</h2>
-<p data-i18n="featuredIntro" style="color:#65717b;font-size:15px;line-height:1.7;">Descubre destinos inolvidables y reserva a tu ritmo.</p>
-<div class="jp-tour-grid">
-<article class="jp-tour-card"><img alt="Playas de Arraial do Cabo, Brasil" loading="lazy" src="/arraial-do-cabo-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="arraialTitle">Arraial do Cabo desde Río de Janeiro</h3><p data-i18n="arraialText">Playas turquesas y paseo en barco.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-arraial-do-cabo.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Ilha Grande y Angra dos Reis, Brasil" loading="lazy" src="/ilha-grande-1.jpg"/><div class="jp-tour-body"><h3 data-i18n="ilhaTitle">Ilha Grande y Angra dos Reis</h3><p data-i18n="ilhaText">Playas tropicales y aguas cristalinas.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-ilha-grande-angra-dos-reis.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Centro histórico de Paraty, Brasil" loading="lazy" src="/paraty-portada-horizontal.jpg"/><div class="jp-tour-body"><h3 data-i18n="paratyTitle">Paraty histórico</h3><p data-i18n="paratyText">Tour privado a pie por el casco histórico.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-paraty.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Praia dos Carneiros, Pernambuco, Brasil" loading="lazy" src="/porto-galinhas-05-carneiros-iglesia.jpg"/><div class="jp-tour-body"><h3 data-i18n="portoTitle">Porto de Galinhas · 3 días</h3><p data-i18n="portoText">Buggy, Praia dos Carneiros y Maragogi.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-porto-de-galinhas.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Machu Picchu, Perú" loading="lazy" src="/machu-picchu-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="machuTitle">Machu Picchu en tren desde Cusco</h3><p data-i18n="machuText">Descubre la ciudadela inca y los paisajes andinos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-machu-picchu.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Mar de San Andrés, Colombia" loading="lazy" src="/san-andres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="sanTitle">San Andrés: mar de los siete colores</h3><p data-i18n="sanText">Cayos, snorkel y paisajes del Caribe colombiano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-san-andres.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Piedra del Peñol y embalse de Guatapé, Colombia" loading="lazy" src="/guatape/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="guatapeTitle">Guatapé y Piedra del Peñol</h3><p data-i18n="guatapeText">Paseo en barco, desayuno y almuerzo incluidos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-guatape.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Chichén Itzá, Yucatán, México" loading="lazy" src="/chichen-itza-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="chichenTitle">Chichén Itzá y cultura maya</h3><p data-i18n="chichenText">Descubre la historia maya, los cenotes y los sabores tradicionales de Yucatán.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-chichen-itza.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Globos aerostáticos sobre Teotihuacán, México" loading="lazy" src="/teotihuacan-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="teotiTitle">Teotihuacán en globo aerostático</h3><p data-i18n="teotiText">Un amanecer entre globos y pirámides.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-teotihuacan.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Viajera junto a las piscinas naturales de Hierve el Agua" loading="lazy" src="/oaxaca/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="oaxacaTitle">Hierve el Agua · Oaxaca</h3><p data-i18n="oaxacaText">Cascadas petrificadas, cultura zapoteca y mezcal.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-hierve-el-agua.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Panorámica de Göreme al atardecer" loading="lazy" src="/capadocia/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="capadociaTitle">Capadocia · Tour Rojo</h3><p data-i18n="capadociaText">Paisajes rupestres, cultura y almuerzo tradicional.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-capadocia-tour-rojo.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Globos multicolores sobre los valles de Capadocia al amanecer" loading="lazy" src="/capadocia-globos/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="capadociaGlobosTitle">Capadocia · Vuelo en globo</h3><p data-i18n="capadociaGlobosText">Amanecer entre globos y chimeneas de hadas.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-capadocia-globos.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Catamarán en aguas turquesas de Isla Mujeres, México" loading="lazy" src="/isla-mujeres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="islaMujeresTitle">Isla Mujeres en catamarán</h3><p data-i18n="islaMujeresText">Snorkel, Playa Norte y club de playa en el Caribe mexicano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-mujeres.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Safari Big Five y degustación de vinos desde Ciudad del Cabo" loading="lazy" src="/safari-aquila-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="safariAquilaTitle">Safari Big Five y degustación de vinos desde Ciudad del Cabo</h3><p data-i18n="safariAquilaText">Descubre la fauna de Aquila y los vinos y quesos de Fairview, en Paarl.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-safari-aquila.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Montaña de Siete Colores desde Cusco" loading="lazy" src="/vinicunca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="vinicuncaTitle">Montaña de Siete Colores desde Cusco</h3><p data-i18n="vinicuncaText">Descubre Vinicunca y los paisajes de los Andes peruanos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vinicunca.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Valle de la Luna al atardecer desde San Pedro de Atacama" loading="lazy" src="/valle-de-la-luna-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="atacamaTitle">Valle de la Luna al atardecer desde San Pedro de Atacama</h3><p data-i18n="atacamaText">Explora las dunas y formaciones del desierto de Atacama y disfruta de un aperitivo al atardecer.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valle-de-la-luna.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Isla Saona desde Punta Cana: playas y experiencia caribeña" loading="lazy" src="/isla-saona-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="saonaTitle">Isla Saona desde Punta Cana: playas y experiencia caribeña</h3><p data-i18n="saonaText">Descubre Mano Juan, playas de aguas turquesas y un almuerzo buffet frente al Caribe.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-saona.html">Ver excursión y reservar</a></div></article><article class="jp-tour-card"><img alt="Islas del Rosario en catamarán desde Cartagena" loading="lazy" src="/islas-del-rosario-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="rosarioTitle">Islas del Rosario en catamarán desde Cartagena</h3><p data-i18n="rosarioText">Navega por el Caribe colombiano con almuerzo a bordo y esnórquel.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-islas-del-rosario.html">Ver excursión y reservar</a></div></article><article class="jp-tour-card"><img alt="Valparaíso, Viña del Mar y Casablanca desde Santiago" loading="lazy" src="/valparaiso-vina-del-mar-casablanca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="valpoTitle">Valparaíso, Viña del Mar y Casablanca desde Santiago</h3><p data-i18n="valpoText">Descubre la costa chilena, los cerros patrimoniales y los vinos de Casablanca en un día.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valparaiso-vina-del-mar-casablanca.html">Ver excursión y reservar</a></div></article>
-<article class="jp-tour-card"><img alt="Viña Montes, valle de Colchagua, Chile" loading="lazy" src="/montes-final-portada.webp"/><div class="jp-tour-body"><h3 data-i18n="montesTitle">Viña Montes: visita privada y degustación de vinos</h3><p data-i18n="montesText">Descubre la bodega Montes y sus vinos en el valle de Colchagua.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vina-montes.html">Ver excursión y reservar</a></div></article>
-</div>
-<aside hidden="" id="decflash-home" style="display:none;max-width:724px;margin:32px auto;padding:24px 18px;text-align:center;border:1px solid #b69a63;border-radius:8px;background:#192f44;color:#fff;box-sizing:border-box"><h3 data-i18n="decflashTitle" style="font:normal 25px Georgia,serif;color:#fff;margin:0 0 12px">10 % de descuento en excursiones y experiencias</h3><p style="font-size:22px;letter-spacing:2px;color:#f4e4bd;font-weight:bold;margin:10px 0">DECFLASH10</p><p data-i18n="decflashText" style="color:#fff;margin:10px 0">Introduce el código al pagar en Viator a través de nuestros enlaces de reserva.</p><p data-i18n="decflashTerms" style="font-size:13px;color:#eee;margin:10px 0 0">Reserva hasta el 21 de diciembre de 2026, 23:59 EST. Máximo US$25 por transacción. Productos seleccionados; no acumulable con otros códigos.</p></aside><script>(function(){var el=document.getElementById('decflash-home');if(Date.now()>=Date.parse('2026-12-14T05:00:00Z')&&Date.now()<Date.parse('2026-12-22T05:00:00Z')){el.hidden=false;el.style.display='block';}})();</script>
-</section>
-<!-- JP Global Travel | Destinos destacados -->
+<section id="jp-filtros" style="background:#F8F6F1;padding:36px 8%;text-align:center"><h2 data-i18n="filterTitle">Encuentra tu próxima experiencia</h2><div class="jp-filter-grid"><label><span data-i18n="filterCountry">País</span><select id="jp-country"><option value="" data-i18n="filterAll">Todos</option><option value="br" data-i18n="country_br">Brasil</option><option value="cl" data-i18n="country_cl">Chile</option><option value="tr" data-i18n="country_tr">Turquía</option><option value="mx" data-i18n="country_mx">México</option><option value="co" data-i18n="country_co">Colombia</option><option value="pe" data-i18n="country_pe">Perú</option><option value="do" data-i18n="country_do">República Dominicana</option><option value="za" data-i18n="country_za">Sudáfrica</option><option value="ar" data-i18n="country_ar">Argentina</option></select></label><label><span data-i18n="filterService">Tipo de viaje</span><select id="jp-service"><option value="" data-i18n="filterAll">Todos</option><option value="hotel" data-i18n="filterHotel">Hoteles y resorts</option><option value="package" data-i18n="filterPackage">Paquetes</option><option value="tour" data-i18n="filterTour">Excursiones</option><option value="cruise" data-i18n="filterCruise">Cruceros</option></select></label><label><span data-i18n="filterMonth">Mes</span><select id="jp-month"><option value="" data-i18n="filterAll">Todos</option><option value="12" data-i18n="filterDec">Diciembre 2026</option><option value="01" data-i18n="filterJan">Enero 2027</option><option value="02" data-i18n="filterFeb">Febrero 2027</option><option value="03" data-i18n="filterMar">Marzo 2027</option></select></label><button type="button" id="jp-filter-reset" data-i18n="filterReset">Limpiar filtros</button></div><p data-i18n="filterNote">Las fechas son orientativas; confirma disponibilidad en cada ficha.</p><p id="jp-filter-none" hidden data-i18n="filterNone" role="status">No hay propuestas con estos filtros.</p></section>
 <section id="destinos-destacados" style="padding:65px 8%;background:#fff;text-align:center;">
 <p style="font-size:11px;letter-spacing:3px;color:#B69A63;">
     JP GLOBAL TRAVEL
@@ -212,7 +194,7 @@ nav a{margin-left:0}
     Inspírate con nuestra selección de destinos y descubre nuevas experiencias.
   </p>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:35px;">
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:5px;overflow:hidden;">
+<article id="oferta-florianopolis" data-jp-country="br" data-jp-service="hotel" data-jp-month="" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:5px;overflow:hidden;">
 <div style="height:205px;background-image:url('Florian%C3%B3polis_%20Bah%C3%ADa%2C%20Playa%20y%20Monta%C3%B1as.png');background-size:cover;background-position:center;">
 </div>
 <div style="padding:26px 22px 30px;">
@@ -230,7 +212,7 @@ nav a{margin-left:0}
         </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
+<article id="oferta-rio-verano" data-jp-country="br" data-jp-service="hotel" data-jp-month="12,01,02" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
 <img alt="Atardecer dorado en Ipanema, Río de Janeiro, Brasil" loading="lazy" src="Atardecer, gratitud y más vida.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
 <div style="padding:26px 22px 30px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;">
@@ -256,7 +238,7 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
 </p>
 </div>
 </article>
-<article id="maceio-destacado" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
+<article data-jp-country="br" data-jp-service="hotel" data-jp-month="01,02,03" id="maceio-destacado" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B89B5E;">
 <img src="maceio-assets/02-costa-ponta-verde.webp" alt="Costa de Ponta Verde, Maceió" loading="lazy" style="width:100%;height:205px;object-fit:cover;display:block;">
 <div style="padding:26px 22px 30px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:25px;color:#253443;margin:0 0 12px;" data-i18n="maceioTitle">Maceió · Verano frente al mar</h3>
@@ -266,7 +248,7 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
 <p style="font-size:11px;color:#8a8a8a;margin-top:16px;" data-i18n="maceioNote">Tarifas referenciales, sujetas a disponibilidad.</p>
 </div></article>
 
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2DB;border-top:3px solid #B89B5E;overflow:hidden;">
+<article id="oferta-rio-experiencias" data-jp-country="br" data-jp-service="tour" data-jp-month="" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2DB;border-top:3px solid #B89B5E;overflow:hidden;">
 <img alt="Río de Janeiro: Cristo Redentor, Pan de Azúcar, Catedral Metropolitana, samba y Escalera Selarón" loading="lazy" src="rio-experiencias.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
 <div style="padding:18px 22px 20px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;">
@@ -290,7 +272,7 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
     </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2D8;overflow:hidden;">
+<article id="oferta-santiago" data-jp-country="cl" data-jp-service="hotel" data-jp-month="01" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E2D8;overflow:hidden;">
 <div style="height:205px;background-image:url('Hotel de lujo_ entrada, habitación y desayuno.png');background-size:cover;background-position:center;">
 </div>
 <div style="padding:18px 22px 20px;">
@@ -319,7 +301,7 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
     </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-radius:12px;overflow:hidden;">
+<article id="oferta-valdivia" data-jp-country="cl" data-jp-service="hotel" data-jp-month="01" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-radius:12px;overflow:hidden;">
 <div style="height:205px;background-image:url('Valdivia_portada.jpg');background-size:cover;background-position:center;">
 </div>
 <div style="padding:18px 22px 20px;">
@@ -347,7 +329,7 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
     </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-radius:6px;overflow:hidden;">
+<article id="oferta-atacama" data-jp-country="cl" data-jp-service="package" data-jp-month="01" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-radius:6px;overflow:hidden;">
 <div style="height:205px;background-image:url('Valle del Desierto al Atardecer.png');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;color:white;font-family:Georgia,serif;font-size:24px;text-shadow:0 2px 6px rgba(0,0,0,0.7);">
 </div>
 <div style="padding:18px 22px 20px;">
@@ -380,7 +362,7 @@ Tarifa sujeta a disponibilidad y condiciones del proveedor.
 <p style="font-size:11px;color:#65717b;">Enlace de afiliación.</p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #ddd;border-radius:12px;overflow:hidden;">
+<article id="oferta-santiago-san-valentin" data-jp-country="cl" data-jp-service="hotel" data-jp-month="02" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #ddd;border-radius:12px;overflow:hidden;">
 <div style="height:205px;background-image:url('san-v.png');background-size:cover;background-position:center;">
 </div>
 <div style="padding:18px 22px 20px;">
@@ -409,7 +391,7 @@ Tarifa no reembolsable, sujeta a disponibilidad. Impuestos adicionales según co
 <p style="font-size:11px;color:#65717b;">Enlace de afiliación.</p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:2px solid #B6A27C;border-radius:6px;overflow:hidden;text-align:center;">
+<article id="oferta-valle-del-elqui" data-jp-country="cl" data-jp-service="hotel" data-jp-month="02" style="width:100%;max-width:350px;background:#FAF8F3;border:1px solid #E7E1D7;border-top:2px solid #B6A27C;border-radius:6px;overflow:hidden;text-align:center;">
 <div style="height:205px;background-image:url('Atardecer%20rom%C3%A1ntico%20en%20Valle%20del%20Elqui.png');background-size:cover;background-position:center;">
 </div>
 <div style="padding:18px 22px 20px;">
@@ -441,7 +423,7 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
 </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
+<article id="oferta-buenos-aires" data-jp-country="ar" data-jp-service="package" data-jp-month="01" style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
 <div style="height:205px;background-image:url('Atardecer%20sobre%20Buenos%20Aires.png');background-size:cover;background-position:center;"></div>
 <div style="padding:18px 22px 20px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
@@ -466,7 +448,7 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
     </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
+<article id="oferta-salvador" data-jp-country="br" data-jp-service="package" data-jp-month="01" style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);">
 <div style="height:205px;background-image:url('Atardecer%20dorado%20en%20el%20faro%20de%20Salvador.png');background-size:cover;background-position:center;background-repeat:no-repeat;"></div>
 <div style="padding:18px 22px 20px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
@@ -492,7 +474,7 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
     </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.08);">
+<article id="oferta-vina-del-mar" data-jp-country="cl" data-jp-service="hotel" data-jp-month="12" style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.08);">
 <img alt="Viña del Mar al atardecer, imagen referencial" src="vina-navidad.png" style="width:100%;height:205px;object-fit:cover;display:block;"/>
 <div style="padding:18px 22px 20px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
@@ -518,7 +500,7 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
     </p>
 </div>
 </article>
-<article style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;">
+<article id="oferta-la-serena" data-jp-country="cl" data-jp-service="hotel" data-jp-month="12,01" style="width:100%;max-width:350px;background:#f4f3ef;border-radius:12px;overflow:hidden;">
 <img alt="Año Nuevo en La Serena" src="serena-ano-nuevo.png" style="width:100%;height:220px;object-fit:cover;"/>
 <div style="padding:18px 22px 20px;">
 <h3 style="font-family:Georgia,serif;font-weight:400;font-size:23px;color:#253443;margin:0 0 12px;">
@@ -548,6 +530,50 @@ IVA incluido. Excursiones y traslados no incluidos. Tarifa sujeta a disponibilid
 </div>
 </article>
 </div>
+</section>
+<section id="explorar-destinos" style="background:#F8F6F1;padding:60px 8%;text-align:center"><h2 data-i18n="countryHeading">Explora nuestros destinos</h2><p data-i18n="countryIntro">Una selección de experiencias para inspirar tu próximo viaje.</p><div class="jp-country-grid">
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="br" href="viator.html#pais-br"><img src="/arraial-do-cabo-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_br">Brasil</span></a><div class="jp-country-services"><a data-jp-filter-link="br:hotel" href="?pais=br&amp;servicio=hotel#destinos-destacados" data-i18n="hotelLabel">Hoteles y resorts</a><a data-jp-filter-link="br:package" href="?pais=br&amp;servicio=package#destinos-destacados" data-i18n="packageLabel">Paquetes</a></div></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="cl" href="viator.html#pais-cl"><img src="/valle-de-la-luna-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_cl">Chile</span></a><div class="jp-country-services"><a data-jp-filter-link="cl:hotel" href="?pais=cl&amp;servicio=hotel#destinos-destacados" data-i18n="hotelLabel">Hoteles y resorts</a><a data-jp-filter-link="cl:package" href="?pais=cl&amp;servicio=package#destinos-destacados" data-i18n="packageLabel">Paquetes</a></div></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="tr" href="viator.html#pais-tr"><img src="/capadocia-globos/00-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_tr">Turquía</span></a></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="mx" href="viator.html#pais-mx"><img src="/chichen-itza-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_mx">México</span></a></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="co" href="viator.html#pais-co"><img src="/guatape/00-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_co">Colombia</span></a></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="pe" href="viator.html#pais-pe"><img src="/machu-picchu-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_pe">Perú</span></a></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="do" href="viator.html#pais-do"><img src="/isla-saona-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_do">República Dominicana</span></a></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-catalog="za" href="viator.html#pais-za"><img src="/safari-aquila-portada.jpg" alt="" loading="lazy"/><span data-i18n="country_za">Sudáfrica</span></a></div>
+<div class="jp-country-card"><a class="jp-country-main" data-jp-filter-link="ar:package" href="index.html?pais=ar&amp;servicio=package#destinos-destacados"><img src="Atardecer%20sobre%20Buenos%20Aires.png" alt="" loading="lazy"/><span data-i18n="country_ar">Argentina</span></a><div class="jp-country-services"><a data-jp-filter-link="ar:package" href="index.html?pais=ar&amp;servicio=package#destinos-destacados" data-i18n="packageLabel">Paquetes</a></div></div></div></section>
+<section id="excursiones-destacadas" style="padding:65px 8%;background:#fff;text-align:center;">
+<p style="font-size:11px;letter-spacing:3px;color:#B69A63;">JP GLOBAL TRAVEL</p>
+<h2 data-i18n="featuredTours">Excursiones y experiencias destacadas</h2>
+<p data-i18n="featuredIntro" style="color:#65717b;font-size:15px;line-height:1.7;">Descubre destinos inolvidables y reserva a tu ritmo.</p>
+<div class="jp-tour-grid">
+<article data-jp-country="br" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Playas de Arraial do Cabo, Brasil" loading="lazy" src="/arraial-do-cabo-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="arraialTitle">Arraial do Cabo desde Río de Janeiro</h3><p data-i18n="arraialText">Playas turquesas y paseo en barco.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-arraial-do-cabo.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="br" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Ilha Grande y Angra dos Reis, Brasil" loading="lazy" src="/ilha-grande-1.jpg"/><div class="jp-tour-body"><h3 data-i18n="ilhaTitle">Ilha Grande y Angra dos Reis</h3><p data-i18n="ilhaText">Playas tropicales y aguas cristalinas.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-ilha-grande-angra-dos-reis.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="br" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Centro histórico de Paraty, Brasil" loading="lazy" src="/paraty-portada-horizontal.jpg"/><div class="jp-tour-body"><h3 data-i18n="paratyTitle">Paraty histórico</h3><p data-i18n="paratyText">Tour privado a pie por el casco histórico.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-paraty.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="br" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Praia dos Carneiros, Pernambuco, Brasil" loading="lazy" src="/porto-galinhas-05-carneiros-iglesia.jpg"/><div class="jp-tour-body"><h3 data-i18n="portoTitle">Porto de Galinhas · 3 días</h3><p data-i18n="portoText">Buggy, Praia dos Carneiros y Maragogi.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-porto-de-galinhas.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="pe" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Machu Picchu, Perú" loading="lazy" src="/machu-picchu-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="machuTitle">Machu Picchu en tren desde Cusco</h3><p data-i18n="machuText">Descubre la ciudadela inca y los paisajes andinos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-machu-picchu.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="co" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Mar de San Andrés, Colombia" loading="lazy" src="/san-andres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="sanTitle">San Andrés: mar de los siete colores</h3><p data-i18n="sanText">Cayos, snorkel y paisajes del Caribe colombiano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-san-andres.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="co" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Piedra del Peñol y embalse de Guatapé, Colombia" loading="lazy" src="/guatape/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="guatapeTitle">Guatapé y Piedra del Peñol</h3><p data-i18n="guatapeText">Paseo en barco, desayuno y almuerzo incluidos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-guatape.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="mx" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Chichén Itzá, Yucatán, México" loading="lazy" src="/chichen-itza-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="chichenTitle">Chichén Itzá y cultura maya</h3><p data-i18n="chichenText">Descubre la historia maya, los cenotes y los sabores tradicionales de Yucatán.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-chichen-itza.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="mx" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Globos aerostáticos sobre Teotihuacán, México" loading="lazy" src="/teotihuacan-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="teotiTitle">Teotihuacán en globo aerostático</h3><p data-i18n="teotiText">Un amanecer entre globos y pirámides.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-teotihuacan.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="mx" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Viajera junto a las piscinas naturales de Hierve el Agua" loading="lazy" src="/oaxaca/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="oaxacaTitle">Hierve el Agua · Oaxaca</h3><p data-i18n="oaxacaText">Cascadas petrificadas, cultura zapoteca y mezcal.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-hierve-el-agua.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="tr" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Panorámica de Göreme al atardecer" loading="lazy" src="/capadocia/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="capadociaTitle">Capadocia · Tour Rojo</h3><p data-i18n="capadociaText">Paisajes rupestres, cultura y almuerzo tradicional.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-capadocia-tour-rojo.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="tr" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Globos multicolores sobre los valles de Capadocia al amanecer" loading="lazy" src="/capadocia-globos/00-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="capadociaGlobosTitle">Capadocia · Vuelo en globo</h3><p data-i18n="capadociaGlobosText">Amanecer entre globos y chimeneas de hadas.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-capadocia-globos.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="mx" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Catamarán en aguas turquesas de Isla Mujeres, México" loading="lazy" src="/isla-mujeres-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="islaMujeresTitle">Isla Mujeres en catamarán</h3><p data-i18n="islaMujeresText">Snorkel, Playa Norte y club de playa en el Caribe mexicano.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-mujeres.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="za" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Safari Big Five y degustación de vinos desde Ciudad del Cabo" loading="lazy" src="/safari-aquila-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="safariAquilaTitle">Safari Big Five y degustación de vinos desde Ciudad del Cabo</h3><p data-i18n="safariAquilaText">Descubre la fauna de Aquila y los vinos y quesos de Fairview, en Paarl.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-safari-aquila.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="pe" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Montaña de Siete Colores desde Cusco" loading="lazy" src="/vinicunca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="vinicuncaTitle">Montaña de Siete Colores desde Cusco</h3><p data-i18n="vinicuncaText">Descubre Vinicunca y los paisajes de los Andes peruanos.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vinicunca.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="cl" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Valle de la Luna al atardecer desde San Pedro de Atacama" loading="lazy" src="/valle-de-la-luna-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="atacamaTitle">Valle de la Luna al atardecer desde San Pedro de Atacama</h3><p data-i18n="atacamaText">Explora las dunas y formaciones del desierto de Atacama y disfruta de un aperitivo al atardecer.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valle-de-la-luna.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="do" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Isla Saona desde Punta Cana: playas y experiencia caribeña" loading="lazy" src="/isla-saona-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="saonaTitle">Isla Saona desde Punta Cana: playas y experiencia caribeña</h3><p data-i18n="saonaText">Descubre Mano Juan, playas de aguas turquesas y un almuerzo buffet frente al Caribe.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-isla-saona.html">Ver excursión y reservar</a></div></article><article data-jp-country="co" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Islas del Rosario en catamarán desde Cartagena" loading="lazy" src="/islas-del-rosario-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="rosarioTitle">Islas del Rosario en catamarán desde Cartagena</h3><p data-i18n="rosarioText">Navega por el Caribe colombiano con almuerzo a bordo y esnórquel.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-islas-del-rosario.html">Ver excursión y reservar</a></div></article><article data-jp-country="cl" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Valparaíso, Viña del Mar y Casablanca desde Santiago" loading="lazy" src="/valparaiso-vina-del-mar-casablanca-portada.jpg"/><div class="jp-tour-body"><h3 data-i18n="valpoTitle">Valparaíso, Viña del Mar y Casablanca desde Santiago</h3><p data-i18n="valpoText">Descubre la costa chilena, los cerros patrimoniales y los vinos de Casablanca en un día.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-valparaiso-vina-del-mar-casablanca.html">Ver excursión y reservar</a></div></article>
+<article data-jp-country="cl" data-jp-service="tour" data-jp-month="" class="jp-tour-card"><img alt="Viña Montes, valle de Colchagua, Chile" loading="lazy" src="/montes-final-portada.webp"/><div class="jp-tour-body"><h3 data-i18n="montesTitle">Viña Montes: visita privada y degustación de vinos</h3><p data-i18n="montesText">Descubre la bodega Montes y sus vinos en el valle de Colchagua.</p><a data-i18n="featuredBook" data-lang-link="" href="/excursion-vina-montes.html">Ver excursión y reservar</a></div></article>
+</div>
+<aside hidden="" id="decflash-home" style="display:none;max-width:724px;margin:32px auto;padding:24px 18px;text-align:center;border:1px solid #b69a63;border-radius:8px;background:#192f44;color:#fff;box-sizing:border-box"><h3 data-i18n="decflashTitle" style="font:normal 25px Georgia,serif;color:#fff;margin:0 0 12px">10 % de descuento en excursiones y experiencias</h3><p style="font-size:22px;letter-spacing:2px;color:#f4e4bd;font-weight:bold;margin:10px 0">DECFLASH10</p><p data-i18n="decflashText" style="color:#fff;margin:10px 0">Introduce el código al pagar en Viator a través de nuestros enlaces de reserva.</p><p data-i18n="decflashTerms" style="font-size:13px;color:#eee;margin:10px 0 0">Reserva hasta el 21 de diciembre de 2026, 23:59 EST. Máximo US$25 por transacción. Productos seleccionados; no acumulable con otros códigos.</p></aside><script>(function(){var el=document.getElementById('decflash-home');if(Date.now()>=Date.parse('2026-12-14T05:00:00Z')&&Date.now()<Date.parse('2026-12-22T05:00:00Z')){el.hidden=false;el.style.display='block';}})();</script>
+</section>
+<section id="cruceros-destacados" style="padding:60px 8%;background:#F8F6F1;text-align:center"><h2 data-i18n="homeCruise_featured">Cruceros seleccionados</h2><p data-i18n="homeCruise_featuredIntro">Descubre itinerarios seleccionados para tu próxima travesía.</p><div class="jp-country-grid"><article data-jp-country="" data-jp-service="cruise" data-jp-month="01" class="jp-country-card"><img alt="Star Princess · Princess Cruises" class="star-photo" loading="lazy" src="/star-princess-portada.webp"/><h3 data-i18n="homeCruise_trip">Caribe Occidental con México · Star Princess</h3><p data-i18n="homeCruise_date">16 de enero de 2027 · 8 días / 7 noches</p><a class="btn" data-lang-link="" data-i18n="homeCruise_view" href="crucero-star-princess-caribe-enero-2027.html">Ver itinerario y cotización</a></article><article data-jp-country="" data-jp-service="cruise" data-jp-month="01" class="jp-country-card"><img alt="Regal Princess · Princess Cruises" class="star-photo" loading="lazy" src="/regal-princess-portada.webp"/><h3 data-i18n="homeCruise_regaltrip">Caribe Oriental con Islas Turcas y Caicos · Regal Princess</h3><p data-i18n="homeCruise_regaldate">3–9 de enero de 2027 · 7 días / 6 noches</p><a class="btn" data-lang-link="" data-i18n="homeCruise_view" href="crucero-regal-princess-caribe-enero-2027.html">Ver itinerario y cotización</a></article><article data-jp-country="" data-jp-service="cruise" data-jp-month="02" class="jp-country-card"><img alt="MSC Sinfonia · MSC Cruises" class="star-photo" loading="lazy" src="/msc-sinfonia-portada.webp"/><h3 data-i18n="homeCruise_msctrip">Mediterráneo · MSC Sinfonia</h3><p data-i18n="homeCruise_mscdate">6–13 de febrero de 2027 · 8 días / 7 noches</p><a class="btn" data-lang-link="" data-i18n="homeCruise_view" href="crucero-msc-sinfonia-mediterraneo-febrero-2027.html">Ver itinerario y cotización</a></article></div><a class="btn" data-lang-link="" href="cruceros.html" data-i18n="homeCruise_featured">Cruceros seleccionados</a></section>
+<section id="nosotros" style="background:#F8F6F1; padding:80px 8%; text-align:center;">
+<p style="color:#A58A5F; font-size:13px; letter-spacing:3px; margin-bottom:20px;">JP GLOBAL TRAVEL</p>
+<h2 style="font-family:Georgia,serif; font-size:clamp(30px,4vw,44px); font-weight:normal; color:#253443; margin-bottom:25px;">
+<span data-i18n="aboutTitle">Más que destinos, experiencias.</span>
+</h2>
+<p data-i18n="aboutText" style="max-width:700px; margin:0 auto; font-size:17px; line-height:1.9; color:#43505B;">JP Global Travel nace de una pasión auténtica por conocer el mundo y de más de 15 años de trayectoria en hotelería. La hospitalidad, el cuidado de los detalles y el trato cercano son parte de nuestra esencia y de la manera en que entendemos el arte de viajar.</p>
 </section>
 <section id="contacto">
 <h2 data-i18n="contactTitle">Comencemos a planificar.</h2>
@@ -851,6 +877,56 @@ Object.assign(jpTranslations.pt, {"guatapeTitle":"Guatapé e Pedra do Peñol","g
 Object.assign(jpTranslations.en, {"guatapeTitle":"Guatapé and El Peñol Rock","guatapeText":"Boat ride, breakfast and lunch included."});
 Object.assign(jpTranslations.fr, {"guatapeTitle":"Guatapé et rocher d’El Peñol","guatapeText":"Promenade en bateau, petit-déjeuner et déjeuner inclus."});
 Object.assign(jpTranslations.it, {"guatapeTitle":"Guatapé e Piedra del Peñol","guatapeText":"Giro in barca, colazione e pranzo inclusi."});
+Object.assign(jpTranslations.es, {"browseDestinationsTitle": "Destinos", "browseDestinationsText": "Explora nuestras propuestas por destino.", "filterTitle": "Encuentra tu próxima experiencia", "filterCountry": "País", "filterAll": "Todos", "filterService": "Tipo de viaje", "filterHotel": "Hoteles y resorts", "filterPackage": "Paquetes", "filterTour": "Excursiones", "filterCruise": "Cruceros", "filterMonth": "Mes", "filterDec": "Diciembre 2026", "filterJan": "Enero 2027", "filterFeb": "Febrero 2027", "filterReset": "Limpiar filtros", "filterNote": "Las fechas son orientativas; confirma disponibilidad en cada ficha.", "filterNone": "No hay propuestas con estos filtros.", "countryHeading": "Explora nuestros destinos", "countryIntro": "Una selección de experiencias para inspirar tu próximo viaje.", "chooseCountry": "Elige tu país", "backCountries": "Volver a países", "selectDestination": "Selecciona el destino", "chooseService": "Elige un servicio", "tourLabel": "Excursiones y experiencias", "hotelLabel": "Hoteles y resorts", "packageLabel": "Paquetes", "countryOffers": "Ver propuestas", "country_br": "Brasil", "country_cl": "Chile", "country_tr": "Turquía", "country_mx": "México", "country_co": "Colombia", "country_pe": "Perú", "country_do": "República Dominicana", "country_za": "Sudáfrica", "country_ar": "Argentina", "filterMar": "Marzo 2027"});
+Object.assign(jpTranslations.en, {"browseDestinationsTitle": "Destinations", "browseDestinationsText": "Explore our travel selections by destination.", "filterTitle": "Find your next experience", "filterCountry": "Country", "filterAll": "All", "filterService": "Travel type", "filterHotel": "Hotels and resorts", "filterPackage": "Packages", "filterTour": "Tours", "filterCruise": "Cruises", "filterMonth": "Month", "filterDec": "December 2026", "filterJan": "January 2027", "filterFeb": "February 2027", "filterReset": "Clear filters", "filterNote": "Dates are indicative; confirm availability on each offer.", "filterNone": "No offers match these filters.", "countryHeading": "Explore our destinations", "countryIntro": "A selection of experiences to inspire your next trip.", "chooseCountry": "Choose a country", "backCountries": "Back to countries", "selectDestination": "Choose your destination", "chooseService": "Choose a service", "tourLabel": "Tours and experiences", "hotelLabel": "Hotels and resorts", "packageLabel": "Packages", "countryOffers": "View offers", "country_br": "Brazil", "country_cl": "Chile", "country_tr": "Türkiye", "country_mx": "Mexico", "country_co": "Colombia", "country_pe": "Peru", "country_do": "Dominican Republic", "country_za": "South Africa", "country_ar": "Argentina", "filterMar": "March 2027"});
+Object.assign(jpTranslations.pt, {"browseDestinationsTitle": "Destinos", "browseDestinationsText": "Explore nossas sugestões de viagem por destino.", "filterTitle": "Encontre sua próxima experiência", "filterCountry": "País", "filterAll": "Todos", "filterService": "Tipo de viagem", "filterHotel": "Hotéis e resorts", "filterPackage": "Pacotes", "filterTour": "Passeios", "filterCruise": "Cruzeiros", "filterMonth": "Mês", "filterDec": "Dezembro 2026", "filterJan": "Janeiro 2027", "filterFeb": "Fevereiro 2027", "filterReset": "Limpar filtros", "filterNote": "As datas são indicativas; confirme a disponibilidade em cada oferta.", "filterNone": "Nenhuma oferta corresponde aos filtros.", "countryHeading": "Explore nossos destinos", "countryIntro": "Uma seleção de experiências para inspirar sua próxima viagem.", "chooseCountry": "Escolha um país", "backCountries": "Voltar aos países", "selectDestination": "Escolha o destino", "chooseService": "Escolha um serviço", "tourLabel": "Passeios e experiências", "hotelLabel": "Hotéis e resorts", "packageLabel": "Pacotes", "countryOffers": "Ver propostas", "country_br": "Brasil", "country_cl": "Chile", "country_tr": "Turquia", "country_mx": "México", "country_co": "Colômbia", "country_pe": "Peru", "country_do": "República Dominicana", "country_za": "África do Sul", "country_ar": "Argentina", "filterMar": "Março 2027"});
+Object.assign(jpTranslations.fr, {"browseDestinationsTitle": "Destinations", "browseDestinationsText": "Explorez nos sélections de voyages par destination.", "filterTitle": "Trouvez votre prochaine expérience", "filterCountry": "Pays", "filterAll": "Tous", "filterService": "Type de voyage", "filterHotel": "Hôtels et resorts", "filterPackage": "Forfaits", "filterTour": "Excursions", "filterCruise": "Croisières", "filterMonth": "Mois", "filterDec": "Décembre 2026", "filterJan": "Janvier 2027", "filterFeb": "Février 2027", "filterReset": "Réinitialiser", "filterNote": "Les dates sont indicatives ; vérifiez la disponibilité de chaque offre.", "filterNone": "Aucune offre ne correspond aux filtres.", "countryHeading": "Explorez nos destinations", "countryIntro": "Une sélection d’expériences pour inspirer votre prochain voyage.", "chooseCountry": "Choisissez un pays", "backCountries": "Retour aux pays", "selectDestination": "Choisissez la destination", "chooseService": "Choisissez un service", "tourLabel": "Excursions et expériences", "hotelLabel": "Hôtels et resorts", "packageLabel": "Forfaits", "countryOffers": "Voir les offres", "country_br": "Brésil", "country_cl": "Chili", "country_tr": "Turquie", "country_mx": "Mexique", "country_co": "Colombie", "country_pe": "Pérou", "country_do": "République dominicaine", "country_za": "Afrique du Sud", "country_ar": "Argentine", "filterMar": "Mars 2027"});
+Object.assign(jpTranslations.it, {"browseDestinationsTitle": "Destinazioni", "browseDestinationsText": "Esplora le nostre proposte di viaggio per destinazione.", "filterTitle": "Trova la tua prossima esperienza", "filterCountry": "Paese", "filterAll": "Tutti", "filterService": "Tipo di viaggio", "filterHotel": "Hotel e resort", "filterPackage": "Pacchetti", "filterTour": "Escursioni", "filterCruise": "Crociere", "filterMonth": "Mese", "filterDec": "Dicembre 2026", "filterJan": "Gennaio 2027", "filterFeb": "Febbraio 2027", "filterReset": "Azzera filtri", "filterNote": "Le date sono indicative; verifica la disponibilità di ogni proposta.", "filterNone": "Nessuna offerta corrisponde ai filtri.", "countryHeading": "Esplora le nostre destinazioni", "countryIntro": "Una selezione di esperienze per ispirare il tuo prossimo viaggio.", "chooseCountry": "Scegli un Paese", "backCountries": "Torna ai Paesi", "selectDestination": "Scegli la destinazione", "chooseService": "Scegli un servizio", "tourLabel": "Escursioni ed esperienze", "hotelLabel": "Hotel e resort", "packageLabel": "Pacchetti", "countryOffers": "Vedi le offerte", "country_br": "Brasile", "country_cl": "Cile", "country_tr": "Turchia", "country_mx": "Messico", "country_co": "Colombia", "country_pe": "Perù", "country_do": "Repubblica Dominicana", "country_za": "Sudafrica", "country_ar": "Argentina", "filterMar": "Marzo 2027"});
+Object.assign(jpTranslations.es, {"homeCruise_trip": "Caribe Occidental con México · Star Princess"});
+Object.assign(jpTranslations.en, {"homeCruise_trip": "Western Caribbean with Mexico · Star Princess"});
+Object.assign(jpTranslations.pt, {"homeCruise_trip": "Caribe Ocidental com México · Star Princess"});
+Object.assign(jpTranslations.fr, {"homeCruise_trip": "Caraïbes occidentales et Mexique · Star Princess"});
+Object.assign(jpTranslations.it, {"homeCruise_trip": "Caraibi occidentali e Messico · Star Princess"});
+Object.assign(jpTranslations.es, {"homeCruise_mscdate": "6–13 de febrero de 2027 · 8 días / 7 noches"});
+Object.assign(jpTranslations.en, {"homeCruise_mscdate": "6–13 February 2027 · 8 days / 7 nights"});
+Object.assign(jpTranslations.pt, {"homeCruise_mscdate": "6–13 de fevereiro de 2027 · 8 dias / 7 noites"});
+Object.assign(jpTranslations.fr, {"homeCruise_mscdate": "6–13 février 2027 · 8 jours / 7 nuits"});
+Object.assign(jpTranslations.it, {"homeCruise_mscdate": "6–13 febbraio 2027 · 8 giorni / 7 notti"});
+Object.assign(jpTranslations.es, {"homeCruise_featured": "Cruceros seleccionados"});
+Object.assign(jpTranslations.en, {"homeCruise_featured": "Selected cruises"});
+Object.assign(jpTranslations.pt, {"homeCruise_featured": "Cruzeiros selecionados"});
+Object.assign(jpTranslations.fr, {"homeCruise_featured": "Croisières sélectionnées"});
+Object.assign(jpTranslations.it, {"homeCruise_featured": "Crociere selezionate"});
+Object.assign(jpTranslations.es, {"homeCruise_msctrip": "Mediterráneo · MSC Sinfonia"});
+Object.assign(jpTranslations.en, {"homeCruise_msctrip": "Mediterranean · MSC Sinfonia"});
+Object.assign(jpTranslations.pt, {"homeCruise_msctrip": "Mediterrâneo · MSC Sinfonia"});
+Object.assign(jpTranslations.fr, {"homeCruise_msctrip": "Méditerranée · MSC Sinfonia"});
+Object.assign(jpTranslations.it, {"homeCruise_msctrip": "Mediterraneo · MSC Sinfonia"});
+Object.assign(jpTranslations.es, {"homeCruise_regaltrip": "Caribe Oriental con Islas Turcas y Caicos · Regal Princess"});
+Object.assign(jpTranslations.en, {"homeCruise_regaltrip": "Eastern Caribbean with Turks and Caicos · Regal Princess"});
+Object.assign(jpTranslations.pt, {"homeCruise_regaltrip": "Caribe Oriental com Ilhas Turcas e Caicos · Regal Princess"});
+Object.assign(jpTranslations.fr, {"homeCruise_regaltrip": "Caraïbes orientales et îles Turques-et-Caïques · Regal Princess"});
+Object.assign(jpTranslations.it, {"homeCruise_regaltrip": "Caraibi orientali e isole Turks e Caicos · Regal Princess"});
+Object.assign(jpTranslations.es, {"homeCruise_view": "Ver itinerario y cotización"});
+Object.assign(jpTranslations.en, {"homeCruise_view": "View itinerary and quote"});
+Object.assign(jpTranslations.pt, {"homeCruise_view": "Ver roteiro e orçamento"});
+Object.assign(jpTranslations.fr, {"homeCruise_view": "Voir itinéraire et devis"});
+Object.assign(jpTranslations.it, {"homeCruise_view": "Vedi itinerario e preventivo"});
+Object.assign(jpTranslations.es, {"homeCruise_date": "16 de enero de 2027 · 8 días / 7 noches"});
+Object.assign(jpTranslations.en, {"homeCruise_date": "January 16, 2027 · 8 days / 7 nights"});
+Object.assign(jpTranslations.pt, {"homeCruise_date": "16 de janeiro de 2027 · 8 dias / 7 noites"});
+Object.assign(jpTranslations.fr, {"homeCruise_date": "16 janvier 2027 · 8 jours / 7 nuits"});
+Object.assign(jpTranslations.it, {"homeCruise_date": "16 gennaio 2027 · 8 giorni / 7 notti"});
+Object.assign(jpTranslations.es, {"homeCruise_regaldate": "3–9 de enero de 2027 · 7 días / 6 noches"});
+Object.assign(jpTranslations.en, {"homeCruise_regaldate": "3–9 January 2027 · 7 days / 6 nights"});
+Object.assign(jpTranslations.pt, {"homeCruise_regaldate": "3–9 de janeiro de 2027 · 7 dias / 6 noites"});
+Object.assign(jpTranslations.fr, {"homeCruise_regaldate": "3–9 janvier 2027 · 7 jours / 6 nuits"});
+Object.assign(jpTranslations.it, {"homeCruise_regaldate": "3–9 gennaio 2027 · 7 giorni / 6 notti"});
+Object.assign(jpTranslations.es, {"homeCruise_featuredIntro": "Descubre itinerarios seleccionados para tu próxima travesía."});
+Object.assign(jpTranslations.en, {"homeCruise_featuredIntro": "Discover selected itineraries for your next voyage."});
+Object.assign(jpTranslations.pt, {"homeCruise_featuredIntro": "Descubra itinerários selecionados para sua próxima viagem."});
+Object.assign(jpTranslations.fr, {"homeCruise_featuredIntro": "Découvrez des itinéraires sélectionnés pour votre prochain voyage."});
+Object.assign(jpTranslations.it, {"homeCruise_featuredIntro": "Scopri itinerari selezionati per il tuo prossimo viaggio."});
 const jpLanguageStorageKey = 'jpglobaltravel-language';
 const allowedLanguages = ['es','en','pt','fr','it'];
 const languageSelector = document.getElementById('site-language');
@@ -871,9 +947,14 @@ function setSiteLanguage(lang) {
     if (typeof translated === 'string') element.textContent = translated;
   });
   document.querySelectorAll('[data-lang-link]').forEach(link => {
-    const target = link.getAttribute('data-original-href') || link.getAttribute('href').split('?')[0];
+    const target = link.getAttribute('data-original-href') || link.getAttribute('href');
     link.setAttribute('data-original-href',target);
-    link.setAttribute('href',lang === 'es' ? target : ['/excursion-chichen-itza.html','/excursion-teotihuacan.html','/excursion-isla-mujeres.html','/excursion-safari-aquila.html','/excursion-vinicunca.html','/excursion-valle-de-la-luna.html','/excursion-isla-saona.html','/excursion-islas-del-rosario.html','/excursion-valparaiso-vina-del-mar-casablanca.html','/excursion-vina-montes.html','/excursion-porto-de-galinhas.html','/excursion-hierve-el-agua.html','/excursion-capadocia-tour-rojo.html','/excursion-capadocia-globos.html','/excursion-guatape.html'].includes(target) ? target.replace(/\.html$/, '-' + lang + '.html') : target + '?lang=' + encodeURIComponent(lang));
+    const url = new URL(target, window.location.href);
+    const file = url.pathname.split('/').pop();
+    const path = target.startsWith('/')?'/':'';
+    if(file==='viator.html') {link.setAttribute('href',path+'viator'+(lang==='es'?'':'-'+lang)+'.html'+url.hash);}
+    else if((file.startsWith('excursion-') && file!=='excursion-rio-de-janeiro.html') || file.startsWith('crucero-')) {link.setAttribute('href',path+file.replace(/\.html$/,lang==='es'?'.html':'-'+lang+'.html')+url.hash);}
+    else {if(lang==='es')url.searchParams.delete('lang');else url.searchParams.set('lang',lang);link.setAttribute('href',path+file+url.search+url.hash);}
   });
   document.querySelectorAll('[data-maceio-link]').forEach(a => a.setAttribute('href', 'maceio-verano-2027'+(lang==='es'?'':'-'+lang)+'.html'));
   languageSelector.value = lang;
@@ -919,6 +1000,7 @@ const jpWhatsAppMessage = "Hola, visité JP Global Travel y me gustaría recibir
   translateSocial();
 })();
 </script>
+<script>(function(){const ids=['jp-country','jp-service','jp-month'],fields=ids.map(id=>document.getElementById(id));const cards=[...document.querySelectorAll('article[data-jp-country]')];const selector=document.getElementById('site-language');const params=new URLSearchParams(location.search);const keys=['pais','servicio','mes'];fields.forEach((f,i)=>{const v=params.get(keys[i]);if(v&&[...f.options].some(o=>o.value===v))f.value=v});function apply(){const [c,t,m]=fields.map(e=>e.value);let count=0;for(const a of cards){const ok=(!c||a.dataset.jpCountry===c)&&(!t||a.dataset.jpService===t)&&(!m||!a.dataset.jpMonth||a.dataset.jpMonth.split(',').includes(m));a.hidden=!ok;if(ok)count++}document.getElementById('jp-filter-none').hidden=count!==0;for(const id of ['destinos-destacados','excursiones-destacadas','cruceros-destacados']){const section=document.getElementById(id);section.hidden=![...section.querySelectorAll('article[data-jp-country]')].some(a=>!a.hidden)}}function localize(){const l=selector.value;document.querySelectorAll('[data-jp-catalog]').forEach(a=>a.href='viator'+(l==='es'?'':'-'+l)+'.html#pais-'+a.dataset.jpCatalog);document.querySelectorAll('[data-jp-filter-link]').forEach(a=>{const [c,t]=a.dataset.jpFilterLink.split(':');a.href='index.html?lang='+l+'&pais='+c+'&servicio='+t+'#destinos-destacados'})}fields.forEach(f=>f.addEventListener('change',apply));document.getElementById('jp-filter-reset').addEventListener('click',()=>{fields.forEach(f=>f.value='');apply()});selector.addEventListener('change',localize);localize();apply()})();</script>
 </body>
 </html>
 
