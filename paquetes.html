@@ -106,7 +106,16 @@
       .language-picker { gap: 3px; }
       .language-picker select { padding: 5px 3px; font-size: 12px; }
     }
-  </style>
+  
+.jp-service-destinations{max-width:960px;margin:30px auto;padding:24px 18px;text-align:center;color:#253443}
+.jp-service-destinations h2{font:normal clamp(25px,4vw,34px) Georgia,serif;margin:0 0 24px}
+.jp-service-country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:16px}
+.jp-service-country{background:#FAF8F3;border:1px solid #E7E1D7;border-top:3px solid #B8985E;border-radius:6px;padding:18px 14px}
+.jp-service-country h3{font:normal 23px Georgia,serif;margin:0 0 14px}
+.jp-service-country a{display:block;background:#253443;color:#fff;padding:12px;text-decoration:none;border-radius:3px;font:14px Arial,Helvetica,sans-serif;margin:8px 0}
+.jp-service-country a:focus-visible{outline:2px solid #B69A63;outline-offset:3px}
+
+</style>
 <script src="/analytics.js" defer></script>
 </head>
 <body>
@@ -135,6 +144,7 @@
       <h1 id="titulo-pagina" data-i18n="heading">Paquetes</h1>
       <p data-i18n="intro">Cada viaje puede convertirse en una experiencia completa. Explora distintas propuestas y encuentra la opción que mejor se adapte a tu manera de viajar.</p>
     </section>
+<section class="jp-service-destinations" id="destinos-por-pais"><h2 data-jp-service-label="heading">Elige tu país</h2><div class="jp-service-country-grid"><article class="jp-service-country"><h3 data-jp-service-label="country_br">Brasil</h3><a data-jp-service-label="salvador" href="index.html?pais=br&amp;servicio=package#oferta-salvador" data-jp-home-filter="true">Salvador de Bahía</a></article><article class="jp-service-country"><h3 data-jp-service-label="country_cl">Chile</h3><a data-jp-service-label="atacama" href="index.html?pais=cl&amp;servicio=package#oferta-atacama" data-jp-home-filter="true">San Pedro de Atacama</a></article><article class="jp-service-country"><h3 data-jp-service-label="country_ar">Argentina</h3><a data-jp-service-label="buenosaires" href="index.html?pais=ar&amp;servicio=package#oferta-buenos-aires" data-jp-home-filter="true">Buenos Aires</a></article></div></section>
 
     <section class="collection" aria-labelledby="titulo-categorias">
       <h2 id="titulo-categorias" data-i18n="sectionTitle">Una experiencia para cada estilo de viaje.</h2>
@@ -385,5 +395,6 @@
     languageSelector.addEventListener('change', event => setSiteLanguage(event.target.value));
     setSiteLanguage(initialLang);
   </script>
+<script>(function(){const t={"es": {"heading": "Elige tu país", "country_br": "Brasil", "salvador": "Salvador de Bahía", "country_cl": "Chile", "atacama": "San Pedro de Atacama", "country_ar": "Argentina", "buenosaires": "Buenos Aires"}, "en": {"heading": "Choose a country", "country_br": "Brazil", "salvador": "Salvador, Bahia", "country_cl": "Chile", "atacama": "San Pedro de Atacama", "country_ar": "Argentina", "buenosaires": "Buenos Aires"}, "pt": {"heading": "Escolha um país", "country_br": "Brasil", "salvador": "Salvador da Bahia", "country_cl": "Chile", "atacama": "San Pedro de Atacama", "country_ar": "Argentina", "buenosaires": "Buenos Aires"}, "fr": {"heading": "Choisissez un pays", "country_br": "Brésil", "salvador": "Salvador de Bahia", "country_cl": "Chili", "atacama": "San Pedro de Atacama", "country_ar": "Argentine", "buenosaires": "Buenos Aires"}, "it": {"heading": "Scegli un Paese", "country_br": "Brasile", "salvador": "Salvador de Bahia", "country_cl": "Cile", "atacama": "San Pedro de Atacama", "country_ar": "Argentina", "buenosaires": "Buenos Aires"}};const selector=document.querySelector("select#site-language")||document.querySelector("select[aria-label]");function update(){const l=(document.documentElement.lang||"es").slice(0,2);document.querySelectorAll("[data-jp-service-label]").forEach(e=>{const v=(t[l]||t.es)[e.dataset.jpServiceLabel];if(v)e.textContent=v});document.querySelectorAll("[data-jp-home-filter]").forEach(a=>{const u=new URL(a.href,location.href);u.searchParams.set("lang",l);a.href=u.pathname.split("/").pop()+u.search+u.hash})}if(selector)selector.addEventListener("change",update);update()})();</script>
 </body>
 </html>
