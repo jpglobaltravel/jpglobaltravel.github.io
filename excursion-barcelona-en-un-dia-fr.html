@@ -59,6 +59,31 @@
 .booking .options{text-align:left;max-width:620px;margin:12px auto 20px;padding-left:24px}
 .booking .options li{margin:6px 0}
 .booking .price{font-size:18px}
+
+/* JP Global Travel: compact interior experience layout (vertical spacing only) */
+header{padding-block:12px}
+header nav{margin-block:5px}
+.hero{padding-block:16px 20px}
+.hero h1{margin-block:8px}
+.hero p{margin-block:6px}
+main{padding-block:10px}
+main section{margin-block:12px;padding-block:15px}
+main section h2{margin-bottom:9px}
+main section p{margin-block:8px}
+main section ul,main section ol{margin-block:8px 10px}
+.gallery-title{margin-block:14px 8px}
+main .booking{padding-block:18px}
+.return-links{margin-block:16px}
+footer{padding-block:18px}
+@media(max-width:650px){.hero{padding-block:16px 18px}main section{padding-block:14px}}
+.destination{margin-top:14px}
+@media(min-width:900px){
+  .gallery{max-width:720px;margin-inline:auto;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+  .gallery>*{grid-column:span 2;min-width:0}
+  .gallery>:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
+  .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
+  .gallery-title{max-width:720px}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Barcelone en une journée : Sagrada Família, Park Güell et quartier gothique","description":"Explorez Barcelone avec un guide et prise en charge à votre hébergement : Montjuïc, quartier gothique, Gaudí, Sagrada Família et Park Güell. Billets en supplément en petit groupe.","url":"https://www.jpglobaltravel.com/excursion-barcelona-en-un-dia-fr.html","inLanguage":"fr","image":["https://www.jpglobaltravel.com/barcelona-en-un-dia/00-portada.jpg","https://www.jpglobaltravel.com/barcelona-en-un-dia/01-montjuic.jpg","https://www.jpglobaltravel.com/barcelona-en-un-dia/02-barrio-gotico.jpg","https://www.jpglobaltravel.com/barcelona-en-un-dia/03-passeig-gracia.jpg","https://www.jpglobaltravel.com/barcelona-en-un-dia/04-gaudi.jpg","https://www.jpglobaltravel.com/barcelona-en-un-dia/05-sagrada-familia.jpg","https://www.jpglobaltravel.com/barcelona-en-un-dia/06-park-guell.jpg"],"itinerary":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Place","name":"Montjuïc"}},{"@type":"ListItem","position":2,"item":{"@type":"Place","name":"Barri Gòtic"}},{"@type":"ListItem","position":3,"item":{"@type":"Place","name":"Passeig de Gràcia"}},{"@type":"ListItem","position":4,"item":{"@type":"Place","name":"Sagrada Família"}},{"@type":"ListItem","position":5,"item":{"@type":"Place","name":"Park Güell"}}]}}</script>
 <script src="/analytics.js" defer></script>

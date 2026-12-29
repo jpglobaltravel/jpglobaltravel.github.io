@@ -58,6 +58,31 @@
 .promo p[data-terms],.promo p[data-expiry]{font-size:14px;margin:10px auto 0;max-width:600px}
 .promo[hidden]{display:none!important}
 @media(max-width:650px){.booking .promo{padding-top:16px;margin-top:18px}.promo button{margin:4px 4px 0}}
+
+/* JP Global Travel: compact interior experience layout (vertical spacing only) */
+header{padding-block:12px}
+header nav{margin-block:5px}
+.hero{padding-block:16px 20px}
+.hero h1{margin-block:8px}
+.hero p{margin-block:6px}
+main{padding-block:10px}
+main section{margin-block:12px;padding-block:15px}
+main section h2{margin-bottom:9px}
+main section p{margin-block:8px}
+main section ul,main section ol{margin-block:8px 10px}
+.gallery-title{margin-block:14px 8px}
+main .booking{padding-block:18px}
+.return-links{margin-block:16px}
+footer{padding-block:18px}
+@media(max-width:650px){.hero{padding-block:16px 18px}main section{padding-block:14px}}
+.destination{margin-top:14px}
+@media(min-width:900px){
+  .gallery{max-width:720px;margin-inline:auto;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+  .gallery>*{grid-column:span 2;min-width:0}
+  .gallery>:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
+  .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
+  .gallery-title{max-width:720px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Porto de Galinhas, Carneiros e Maragogi em 3 dias", "description": "Descubra Porto de Galinhas de buggy e faça passeios à Praia dos Carneiros e a Maragogi. Combo de 3 dias com busca na hospedagem em Porto de Galinhas.", "url": "https://www.jpglobaltravel.com/excursion-porto-de-galinhas-pt.html", "inLanguage": "pt-BR", "image": ["https://www.jpglobaltravel.com/porto-galinhas-05-carneiros-iglesia.jpg", "https://www.jpglobaltravel.com/porto-galinhas-01-portada-buggy.jpg", "https://www.jpglobaltravel.com/porto-galinhas-02-buggy-viajera.jpg", "https://www.jpglobaltravel.com/porto-galinhas-03-buggy-pareja.jpg", "https://www.jpglobaltravel.com/porto-galinhas-04-guia-grupo.jpg", "https://www.jpglobaltravel.com/porto-galinhas-06-arrecife.jpg", "https://www.jpglobaltravel.com/porto-galinhas-07-playa-palmeras.jpg"], "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Place", "name": "Porto de Galinhas"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Place", "name": "Praia dos Carneiros"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Place", "name": "Maragogi"}}]}, "provider": {"@type": "Organization", "name": "5amigos tour"}}</script>
 <script src="/analytics.js" defer></script>

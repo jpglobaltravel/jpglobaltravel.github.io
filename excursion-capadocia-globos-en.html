@@ -55,6 +55,31 @@
 .promo p[data-terms],.promo p[data-expiry]{font-size:14px;margin:10px auto 0;max-width:600px}
 .promo[hidden]{display:none!important}
 @media(max-width:650px){.booking .promo{padding-top:16px;margin-top:18px}.promo button{margin:4px 4px 0}}
+
+/* JP Global Travel: compact interior experience layout (vertical spacing only) */
+header{padding-block:12px}
+header nav{margin-block:5px}
+.hero{padding-block:16px 20px}
+.hero h1{margin-block:8px}
+.hero p{margin-block:6px}
+main{padding-block:10px}
+main section{margin-block:12px;padding-block:15px}
+main section h2{margin-bottom:9px}
+main section p{margin-block:8px}
+main section ul,main section ol{margin-block:8px 10px}
+.gallery-title{margin-block:14px 8px}
+main .booking{padding-block:18px}
+.return-links{margin-block:16px}
+footer{padding-block:18px}
+@media(max-width:650px){.hero{padding-block:16px 18px}main section{padding-block:14px}}
+.destination{margin-top:14px}
+@media(min-width:900px){
+  .gallery{max-width:720px;margin-inline:auto;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+  .gallery>*{grid-column:span 2;min-width:0}
+  .gallery>:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
+  .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
+  .gallery-title{max-width:720px}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Cappadocia: sunrise hot air balloon flight","description":"Float over Cappadocia at sunrise on an approximately one-hour hot air balloon flight with hotel transfers, a light breakfast and a celebratory toast.","url":"https://www.jpglobaltravel.com/excursion-capadocia-globos-en.html","inLanguage":"en","image":["https://www.jpglobaltravel.com/capadocia-globos/00-portada.jpg","https://www.jpglobaltravel.com/capadocia-globos/01-preparacion.jpg","https://www.jpglobaltravel.com/capadocia-globos/02-vuelo-valle.jpg","https://www.jpglobaltravel.com/capadocia-globos/03-cesta-pasajeros.jpg","https://www.jpglobaltravel.com/capadocia-globos/04-amanecer.jpg","https://www.jpglobaltravel.com/capadocia-globos/05-vista-desde-globo.jpg","https://www.jpglobaltravel.com/capadocia-globos/06-brindis.jpg"],"itinerary":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Place","name":"Göreme National Park, Cappadocia"}}]}}</script>
 <script src="/analytics.js" defer></script>
