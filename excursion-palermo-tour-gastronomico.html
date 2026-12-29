@@ -69,6 +69,19 @@ footer{padding-block:18px}
   .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
   .gallery-title{max-width:720px}
 }
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(25px,3.6vw,40px)}
+  main h2{font-size:23px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .gallery{max-width:580px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-inline:auto}
+  .gallery-title{max-width:580px}
+  .gallery>*,.gallery>:nth-last-child(2):nth-child(3n+1),.gallery>:last-child:nth-child(3n+1){grid-column:auto}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Buenos Aires: tour gastronómico por Palermo con Sherpa Food Tours","description":"Descubre Palermo Soho y Palermo Viejo en un tour gastronómico de 3,5 horas. Cuatro establecimientos locales, más de ocho degustaciones y guía local.","url":"https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico.html","inLanguage":"es","image":["https://www.jpglobaltravel.com/palermo-tour-gastronomico/01-portada-experiencia.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/02-palermo-arte.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/03-parrilla.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/04-empanadas.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/05-vinos.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/06-restaurante.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/07-degustaciones.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/08-guia-local.jpg","https://www.jpglobaltravel.com/palermo-tour-gastronomico/09-brindis.jpg"],"itinerary":{"@type":"Place","name":"Palermo, Buenos Aires","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"}},"identifier":"208148P1"}</script>
 <script src="/analytics.js" defer></script>

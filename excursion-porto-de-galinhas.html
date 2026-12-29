@@ -83,6 +83,19 @@ footer{padding-block:18px}
   .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
   .gallery-title{max-width:720px}
 }
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(25px,3.6vw,40px)}
+  main h2{font-size:23px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .gallery{max-width:580px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-inline:auto}
+  .gallery-title{max-width:580px}
+  .gallery>*,.gallery>:nth-last-child(2):nth-child(3n+1),.gallery>:last-child:nth-child(3n+1){grid-column:auto}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Porto de Galinhas, Carneiros y Maragogi en 3 días", "description": "Descubre Porto de Galinhas en buggy y disfruta de excursiones a Praia dos Carneiros y Maragogi. Combo de 3 días con recogida en Porto de Galinhas.", "url": "https://www.jpglobaltravel.com/excursion-porto-de-galinhas.html", "inLanguage": "es", "image": ["https://www.jpglobaltravel.com/porto-galinhas-05-carneiros-iglesia.jpg", "https://www.jpglobaltravel.com/porto-galinhas-01-portada-buggy.jpg", "https://www.jpglobaltravel.com/porto-galinhas-02-buggy-viajera.jpg", "https://www.jpglobaltravel.com/porto-galinhas-03-buggy-pareja.jpg", "https://www.jpglobaltravel.com/porto-galinhas-04-guia-grupo.jpg", "https://www.jpglobaltravel.com/porto-galinhas-06-arrecife.jpg", "https://www.jpglobaltravel.com/porto-galinhas-07-playa-palmeras.jpg"], "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Place", "name": "Porto de Galinhas"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Place", "name": "Praia dos Carneiros"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Place", "name": "Maragogi"}}]}, "provider": {"@type": "Organization", "name": "5amigos tour"}}</script>
 <script src="/analytics.js" defer></script>

@@ -69,6 +69,19 @@ footer{padding-block:18px}
   .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
   .gallery-title{max-width:720px}
 }
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(25px,3.6vw,40px)}
+  main h2{font-size:23px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .gallery{max-width:580px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-inline:auto}
+  .gallery-title{max-width:580px}
+  .gallery>*,.gallery>:nth-last-child(2):nth-child(3n+1),.gallery>:last-child:nth-child(3n+1){grid-column:auto}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Buenos Aires: clase de cocina argentina y experiencia gastronómica","description":"Aprende a preparar especialidades argentinas en Palermo Soho, con chefs profesionales. Elige entre la clase corta y la experiencia completa con carne y vino, según disponibilidad.","url":"https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina.html","inLanguage":"es","image":["https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/01-portada-asado.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/02-cocina.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/03-chef.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/04-empanadas.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/05-asado-mesa.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/06-verduras.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/07-mate.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/08-malbec.jpg","https://www.jpglobaltravel.com/buenos-aires-cocina-argentina/09-grupo.jpg"],"itinerary":{"@type":"Place","name":"The Argentine Experience","address":"Gorriti 4832, Palermo Soho, Buenos Aires, Argentina"},"identifier":"422114P1"}</script>
 <script src="/analytics.js" defer></script>

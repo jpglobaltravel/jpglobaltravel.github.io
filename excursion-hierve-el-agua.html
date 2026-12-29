@@ -81,6 +81,19 @@ footer{padding-block:18px}
   .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
   .gallery-title{max-width:720px}
 }
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(25px,3.6vw,40px)}
+  main h2{font-size:23px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .gallery{max-width:580px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-inline:auto}
+  .gallery-title{max-width:580px}
+  .gallery>*,.gallery>:nth-last-child(2):nth-child(3n+1),.gallery>:last-child:nth-child(3n+1){grid-column:auto}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Hierve el Agua, Mitla y tradiciones de Oaxaca","description":"Descubre Hierve el Agua, el Árbol del Tule, Mitla, los textiles de Teotitlán y el mezcal en una excursión de 11 horas desde Oaxaca con entradas incluidas.","url":"https://www.jpglobaltravel.com/excursion-hierve-el-agua.html","inLanguage":"es","image":["https://www.jpglobaltravel.com/oaxaca/00-portada.jpg","https://www.jpglobaltravel.com/oaxaca/01-cascadas-panoramica.jpg","https://www.jpglobaltravel.com/oaxaca/02-piscinas-naturales.jpg","https://www.jpglobaltravel.com/oaxaca/03-experiencia-viajeros.jpg","https://www.jpglobaltravel.com/oaxaca/04-piscina-panoramica.jpg","https://www.jpglobaltravel.com/oaxaca/05-artesania-textil.jpg","https://www.jpglobaltravel.com/oaxaca/06-cascada-petrificada.jpg"],"itinerary":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Place","name":"Santa María del Tule"}},{"@type":"ListItem","position":2,"item":{"@type":"Place","name":"Hierve el Agua"}},{"@type":"ListItem","position":3,"item":{"@type":"Place","name":"Mitla"}},{"@type":"ListItem","position":4,"item":{"@type":"Place","name":"Teotitlán del Valle"}},{"@type":"ListItem","position":5,"item":{"@type":"Place","name":"El Rey de Matatlán"}}]},"provider":{"@type":"Organization","name":"Zapotecos Tours"}}</script>
 <script src="/analytics.js" defer></script>

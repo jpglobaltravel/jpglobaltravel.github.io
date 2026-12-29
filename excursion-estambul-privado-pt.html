@@ -84,6 +84,19 @@ footer{padding-block:18px}
   .gallery>:last-child:nth-child(3n+1){grid-column:3/span 2}
   .gallery-title{max-width:720px}
 }
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(25px,3.6vw,40px)}
+  main h2{font-size:23px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .gallery{max-width:580px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-inline:auto}
+  .gallery-title{max-width:580px}
+  .gallery>*,.gallery>:nth-last-child(2):nth-child(3n+1),.gallery>:last-child:nth-child(3n+1){grid-column:auto}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Istambul: tour privativo de 1, 2 ou 3 dias","description":"Explore Istambul no seu ritmo com guia privativo por um, dois ou três dias. Santa Sofia, Mesquita Azul, bazares e patrimônio otomano.","url":"https://www.jpglobaltravel.com/excursion-estambul-privado-pt.html","inLanguage":"pt-BR","image":["https://www.jpglobaltravel.com/estambul-privado/00-portada.jpg","https://www.jpglobaltravel.com/estambul-privado/01-santa-sofia.jpg","https://www.jpglobaltravel.com/estambul-privado/02-viajeros.jpg","https://www.jpglobaltravel.com/estambul-privado/03-cisterna.jpg","https://www.jpglobaltravel.com/estambul-privado/04-cupula.jpg","https://www.jpglobaltravel.com/estambul-privado/05-tranvia.jpg","https://www.jpglobaltravel.com/estambul-privado/06-mosaico.jpg","https://www.jpglobaltravel.com/estambul-privado/07-guia.jpg","https://www.jpglobaltravel.com/estambul-privado/08-bosforo.jpg"],"itinerary":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Place","name":"Sultanahmet"}},{"@type":"ListItem","position":2,"item":{"@type":"Place","name":"Blue Mosque"}},{"@type":"ListItem","position":3,"item":{"@type":"Place","name":"Hagia Sophia"}},{"@type":"ListItem","position":4,"item":{"@type":"Place","name":"Basilica Cistern"}},{"@type":"ListItem","position":5,"item":{"@type":"Place","name":"Topkapi Palace"}},{"@type":"ListItem","position":6,"item":{"@type":"Place","name":"Grand Bazaar"}},{"@type":"ListItem","position":7,"item":{"@type":"Place","name":"Bosphorus Strait"}},{"@type":"ListItem","position":8,"item":{"@type":"Place","name":"Dolmabahçe Palace"}},{"@type":"ListItem","position":9,"item":{"@type":"Place","name":"Taksim"}},{"@type":"ListItem","position":10,"item":{"@type":"Place","name":"Fener and Balat"}}]}}</script>
 <script src="/analytics.js" defer></script>

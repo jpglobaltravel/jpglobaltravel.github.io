@@ -75,6 +75,18 @@ main .booking{padding-block:25px}
 details{padding-block:12px}
 footer{padding-block:24px}
 @media(max-width:650px){main section{padding-block:18px}}
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(30px,4.5vw,50px)}
+  main h2{font-size:27px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .intro .subtitle{font-size:16px}
+  footer h2{font-size:23px}
+}
 </style>
 
 <script type="application/ld+json">

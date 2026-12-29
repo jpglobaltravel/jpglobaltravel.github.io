@@ -288,6 +288,18 @@ footer{padding-block:18px}
 @media(max-width:650px){.hero{padding-block:16px 18px}main section{padding-block:14px}}
 .destination{margin-top:14px}
 @media(min-width:900px){.gallery{max-width:580px;gap:10px}.gallery-title{max-width:580px}}
+
+/* JP Global Travel: desktop optical proportions; all existing touch/mobile rules retained */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  body{font-size:15px}
+  h1{font-size:clamp(25px,3.6vw,40px)}
+  main h2{font-size:23px}
+  .hero p{font-size:15px}
+  .booking .price{font-size:17px}
+  .gallery-title{font-size:18px}
+  .gallery{max-width:580px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-inline:auto}
+  .gallery-title{max-width:580px}
+}
 </style>
 
 <script type="application/ld+json">
