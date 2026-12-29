@@ -1,0 +1,88 @@
+# JP Global Travel — internacionalización a 11 idiomas
+
+Estado: trabajo en curso, 29-12-2026. No fusionar hasta que las pruebas y la cobertura acordada estén completas.
+
+## Estándar editorial
+Redacción idiomática de nivel nativo por mercado; sin traducción literal. Adaptar las palabras clave, nombres turísticos, formatos de fechas, importes y CTA al mercado. Conservar exactitud de precios, inclusiones/exclusiones, horarios, idiomas reales del guía, disponibilidad, enlaces de afiliación y fotografías. No afirmar revisión humana nativa cuando no se ha realizado. No prometer guía en el idioma del sitio si el operador no lo indica.
+
+## Idiomas y URLs
+- Español: es (sufijo sin sufijo)
+- English: en (sufijo -en)
+- Português (Brasil): pt-BR (sufijo -pt)
+- Français: fr (sufijo -fr)
+- Italiano: it (sufijo -it)
+- Deutsch: de (sufijo -de)
+- 简体中文: zh-Hans (sufijo -zh)
+- Русский: ru (sufijo -ru)
+- Türkçe: tr (sufijo -tr)
+- 日本語: ja (sufijo -ja)
+- 한국어: ko (sufijo -ko)
+
+Crear HTML estático por idioma con canonical propia, grupo hreflang recíproco (incluye x-default), metadatos SEO localizados, etiquetas OG/Twitter, datos estructurados con inLanguage y sitemap. Preservar las URLs ya indexadas. No crear enlaces hacia páginas aún inexistentes ni anunciar al buscador versiones incompletas. Mantener los enlaces históricos con ?lang= en las páginas convertidas.
+
+## Inventario base
+Sitemap de main al 29/12/2026: 205 URLs, 49 grupos por nombre de archivo; 39 grupos con los cinco sufijos originales y 10 grupos con URL española única. Esta clasificación de URLs no garantiza que el contenido esté traducido; algunas páginas utilizan JavaScript y el inventario no incluye todas las páginas fuera del sitemap.
+
+| Grupo | Idiomas URL existentes | Estado |
+|---|---|---|
+| index.html | es | Pendiente de localización y auditoría |
+| hoteles.html | es | Pendiente de localización y auditoría |
+| cruceros.html | es | Pendiente de localización y auditoría |
+| viator.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| rio-botafogo-11-18-enero-2027.html | es | Pendiente de localización y auditoría |
+| rio-botafogo-18-25-enero-2027.html | es | Pendiente de localización y auditoría |
+| rio-botafogo-25-enero-1-febrero-2027.html | es | Pendiente de localización y auditoría |
+| rio-botafogo-4-11-enero-2027.html | es | Pendiente de localización y auditoría |
+| excursion-rio-de-janeiro.html | es | Pendiente de localización y auditoría |
+| excursion-arraial-do-cabo.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-ilha-grande-angra-dos-reis.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-paraty.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-san-andres.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-machu-picchu.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-chichen-itza.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-teotihuacan.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-isla-mujeres.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-safari-aquila.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-vinicunca.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-valle-de-la-luna.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-isla-saona.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-islas-del-rosario.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-valparaiso-vina-del-mar-casablanca.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| crucero-star-princess-caribe-enero-2027.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| crucero-regal-princess-caribe-enero-2027.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| crucero-msc-sinfonia-mediterraneo-febrero-2027.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| vuelos.html | es | Pendiente de localización y auditoría |
+| paquetes.html | es | Pendiente de localización y auditoría |
+| excursion-vina-montes.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| maceio-verano-2027.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-porto-de-galinhas.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-hierve-el-agua.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-capadocia-tour-rojo.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-capadocia-globos.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-bosforo-yate-privado.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-estambul-privado.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-guatape.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-montserrat.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-barcelona-en-un-dia.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-toledo-segovia.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-madrid-imperial.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-torres-del-paine.html | es, pt, en, fr, it | Pendiente de localización y auditoría |
+| excursion-roxy-dinner-show.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-buenos-aires-cocina-argentina.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-palermo-tour-gastronomico.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-buenos-aires-delta-tigre.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-lima-barranco-gastronomico.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-lima-paracas-huacachina.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| excursion-lima-identidad-culinaria.html | es, en, pt, fr, it | Pendiente de localización y auditoría |
+| cotizacion.html | es, pt, en, fr, it (antes en un único HTML dinámico, fuera del sitemap) | 11 páginas estáticas preparadas en esta rama |
+
+## Primer bloque: formulario de cotización
+Se revisaron los 5 diccionarios previos y se redactaron 6 nuevos. Se mantienen todos los campos y la misma acción Formspree; se añadió opción de excursiones y un campo oculto de idioma. El selector cambia textos, URL y metadatos sin limpiar los valores ya introducidos. Hasta que se traduzca la portada, los 6 idiomas nuevos enlazan a la portada inglesa con indicación del idioma. Se agregó un sitemap de preparación con las 11 URLs del formulario. No se ha enviado ninguna consulta de prueba real.
+
+## Siguiente bloque
+1. Portada, servicios, páginas de destinos/países y navegación: trasladar la lógica dinámica a HTML independiente con equivalentes reales y enlaces recíprocos. Revisar redacción preexistente.
+2. Catálogo y fichas de experiencias: ampliar las fichas existentes, sin añadir nuevos productos todavía. Preservar portada + ocho interiores, condiciones y atribución.
+3. Hoteles, vuelos, paquetes, cruceros y otras páginas activas. Comprobar inventario fuera del sitemap antes de cerrar.
+4. Validar cada conjunto lingüístico con pruebas HTML, navegación, enlaces, metadatos, equivalencia de importes/inclusiones, móvil y escritorio; después publicar y hacer seguimiento en Search Console.
+
+No se ha completado una revisión humana nativa ni una validación visual de esta rama. No está lista para fusionarse como internacionalización integral.
