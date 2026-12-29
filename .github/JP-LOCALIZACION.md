@@ -86,3 +86,6 @@ Se revisaron los 5 diccionarios previos y se redactaron 6 nuevos. Se mantienen t
 4. Validar cada conjunto lingüístico con pruebas HTML, navegación, enlaces, metadatos, equivalencia de importes/inclusiones, móvil y escritorio; después publicar y hacer seguimiento en Search Console.
 
 No se ha completado una revisión humana nativa ni una validación visual de esta rama. No está lista para fusionarse como internacionalización integral.
+
+## Piloto de ficha de experiencia: Torres del Paine
+11 HTML con revisión editorial de los 5 idiomas originales y 6 nuevas versiones. Los 11 tienen sus 9 fotos originales, enlaces comerciales idénticos, textos alternativos localizados, metaetiquetas SEO, hreflang recíproco, canonical y Schema TouristTrip. Se validó estructuralmente el HTML y la conservación de afiliación e imágenes. Los nuevos idiomas enlazan al catálogo inglés provisionalmente; antes de publicar completar navegación y catálogo nativos. Verificar términos y precios de Viator nuevamente antes de publicación, y validar visualmente. Sitemap de rama: 222 URLs (205 previas, 11 cotización, 6 Torres del Paine).
