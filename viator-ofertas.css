@@ -1,0 +1,13 @@
+/* JP Global Travel — ofertas Viator verificadas. Scoped to offer blocks; no gallery/image changes. */
+.jp-viator-deal{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin:12px auto 15px;max-width:100%;text-align:center;font-family:Arial,Helvetica,sans-serif;line-height:1.35;color:#253443}
+.jp-viator-deal[hidden]{display:none!important}
+.jp-viator-deal .jp-deal-label{display:inline-block;max-width:100%;padding:6px 12px;border:1px solid #b18b43;border-radius:5px;background:#e6cd91;color:#503717;font-size:13px;font-weight:700;letter-spacing:.15px;line-height:1.25;white-space:normal;overflow-wrap:anywhere}
+.jp-viator-deal .jp-deal-prices{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:3px 8px}
+.jp-viator-deal .jp-deal-prices del{color:#69737b;font-size:13px}
+.jp-viator-deal .jp-deal-prices strong{color:#253443;font-size:17px;font-weight:700}
+.jp-viator-deal .jp-deal-prices span{font-size:12px;color:#526270}
+.jp-viator-deal .jp-deal-note{display:block;max-width:35rem;color:#53616c;font-size:11.5px;line-height:1.4;overflow-wrap:anywhere}
+.booking .jp-viator-deal{margin:14px auto 18px}
+.booking .jp-viator-deal .jp-deal-prices strong{font-size:19px}
+.jp-tour-body .jp-viator-deal{margin:0 auto 14px}
+@media(max-width:600px){.jp-viator-deal{gap:5px;margin:10px auto 14px}.jp-viator-deal .jp-deal-label{font-size:12px;padding:6px 9px}.jp-viator-deal .jp-deal-prices strong{font-size:16px}.jp-viator-deal .jp-deal-note{font-size:11px}}

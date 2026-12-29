@@ -1,0 +1,2 @@
+/* Hide dated offers after the published end date (local calendar). Undated offers remain date-qualified. */
+(function(){function update(){const d=new Date(),today=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");document.querySelectorAll(".jp-viator-deal[data-jp-until]").forEach(el=>{el.hidden=today>el.dataset.jpUntil;});}update();window.addEventListener("pageshow",update);})();
