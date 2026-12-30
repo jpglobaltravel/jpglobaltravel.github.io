@@ -2,7 +2,7 @@
 (function () {
   const selector = document.getElementById('site-language');
   if (!selector) return;
-  const files = {es:'index.html',en:'index-en.html',pt:'index-pt.html',fr:'index-fr.html',it:'index-it.html'};
+  const files = {es:'index.html',en:'index-en.html',pt:'index-pt.html',fr:'index-fr.html',it:'index-it.html',de:'index-de.html',zh:'index-zh.html',ru:'index-ru.html',tr:'index-tr.html',ja:'index-ja.html',ko:'index-ko.html'};
   const has = key => Object.prototype.hasOwnProperty.call(files,key);
   const current = document.documentElement.dataset.homeLanguage;
   const url = new URL(window.location.href);
