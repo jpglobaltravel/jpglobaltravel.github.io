@@ -7,9 +7,9 @@ root=p.parents[1]
 cfg=json.loads((p/'catalog.json').read_text())
 source=(p/'catalog-source.html').read_text()
 origin='https://www.jpglobaltravel.com/'
-langs=['es','en','pt','fr','it','de','zh']
-tags={'es':'es','en':'en','pt':'pt-BR','fr':'fr','it':'it','de':'de','zh':'zh-Hans'}
-names={'es':'Español','en':'English','pt':'Português','fr':'Français','it':'Italiano','de':'Deutsch','zh':'简体中文'}
+langs=['es','en','pt','fr','it','de','zh','ru','tr']
+tags={'es':'es','en':'en','pt':'pt-BR','fr':'fr','it':'it','de':'de','zh':'zh-Hans','ru':'ru','tr':'tr'}
+names={'es':'Español','en':'English','pt':'Português','fr':'Français','it':'Italiano','de':'Deutsch','zh':'简体中文','ru':'Русский','tr':'Türkçe'}
 navs={'es':('Navegación principal','Idioma','Elige tu país'),'en':('Main navigation','Language','Choose your country'),'pt':('Navegação principal','Idioma','Escolha o país'),'fr':('Navigation principale','Langue','Choisissez votre pays'),'it':('Navigazione principale','Lingua','Scegli il Paese')}
 def page(l):return 'viator.html' if l=='es' else f'viator-{l}.html'
 def home(l):return 'index.html' if l=='es' else f'index-{l}.html'
