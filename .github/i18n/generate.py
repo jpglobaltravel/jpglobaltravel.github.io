@@ -6,7 +6,7 @@ p=Path(__file__).resolve().parent
 out=p.parents[1]
 cfg=json.loads((p/'config.json').read_text()); original=(p/'source.html').read_text()
 plain=json.loads((p/'plain.json').read_text())
-langs=['es','en','pt','fr','it']; origin='https://www.jpglobaltravel.com/'
+langs=['es','en','pt','fr','it','de','zh','ru','tr','ja','ko']; legacy=langs[:5]; origin='https://www.jpglobaltravel.com/'
 sitemap=etree.fromstring((out/'sitemap.xml').read_bytes())
 available={urlsplit(x.text).path.lstrip('/') for x in sitemap.xpath('//*[local-name()="loc"]')}
 def file(l):return 'index.html' if l=='es' else f'index-{l}.html'
@@ -26,9 +26,13 @@ def localize_href(h,l):
     elif (f.startswith(('excursion-','crucero-')) or f in ['viator.html','maceio-verano-2027.html']):
         dest=f.removesuffix('.html')+('' if l=='es' else '-'+l)+'.html'
         if dest in available:f=dest
+        elif l not in legacy:
+            english=f.removesuffix('.html')+'-en.html'
+            if english in available:f=english;q.pop('lang',None)
+            else:q['lang']='en'
         elif l!='es':q['lang']=l
     elif f.endswith('.html'):
-        if l!='es':q['lang']=l
+        if l!='es':q['lang']=l if l in legacy else 'en'
         else:q.pop('lang',None)
     return urlunsplit(('','','/'+f if h.startswith('/') else f,urlencode(q),u.fragment))
 for l in langs:
@@ -71,7 +75,24 @@ for l in langs:
         if i<len(langs)-1:a.tail=' · '
     # Every local link remains a valid existing file; old shared pages use ?lang.
     for a in r.xpath('//a[@href]'):
-        a.set('href',localize_href(a.get('href'),l))
+        if a.xpath('ancestor::noscript'):continue
+        href=localize_href(a.get('href'),l)
+        a.set('href',href)
+        u=urlsplit(href)
+        if l not in legacy and not u.netloc and (u.path.endswith('-en.html') or dict(parse_qsl(u.query)).get('lang')=='en'):
+            b=etree.SubElement(a,'span',{'class':'jp-language-fallback','lang':m['tag']})
+            b.text=m['fallback']
+    if l not in legacy:
+        a=r.get_element_by_id('jp-tour-go')
+        b=etree.SubElement(a,'span',{'class':'jp-language-fallback','lang':m['tag']})
+        b.text=m['fallback']
+        # Booking CTA points directly to the existing English Viator URL, even with JS disabled.
+        for script in r.xpath('//script'):
+            code=script.text or ''
+            if 'const key=l.split' in code:
+                match=re.search(r'"en":"([^"]+)"',code)
+                if match:a.set('href',match.group(1))
+        st=etree.SubElement(head,'style');st.text='.jp-language-fallback{font-size:.78em;white-space:normal;display:inline}'
     # Social destination URLs and WhatsApp prefill.
     for old,new in zip(["Instagram de JP Global Travel","Instagram de Experiencias de tu asesor","Instagram de JP Studio","Escríbenos por WhatsApp"],m['a11y']):
         for a in r.xpath('//*[@aria-label=$v]',v=old):a.set('aria-label',new)
@@ -85,7 +106,9 @@ for l in langs:
         elif 'const jpStudioInstagram =' in code:
             script.getparent().remove(script)
         elif "function localize(){const l=selector.value;" in code:
-            script.text=code.replace("a.href='index.html?lang='+l+'&pais='+c+'&servicio='+t+'#destinos-destacados'","a.href=(l==='es'?'index.html':'index-'+l+'.html')+'?pais='+c+'&servicio='+t+'#destinos-destacados'")
+            script.text=code.replace("const l=selector.value;","const l=selector.value;const catalogLang=['es','en','pt','fr','it'].includes(l)?l:'en';").replace("a.href='viator'+(l==='es'?'':'-'+l)","a.href='viator'+(catalogLang==='es'?'':'-'+catalogLang)").replace("a.href='index.html?lang='+l+'&pais='+c+'&servicio='+t+'#destinos-destacados'","a.href=(l==='es'?'index.html':'index-'+l+'.html')+'?pais='+c+'&servicio='+t+'#destinos-destacados'")
+        elif 'const key=l.split' in code:
+            script.text=code.replace("const key=l.split('-')[0];","const code=l.split('-')[0];const key=['es','en','pt','fr','it'].includes(code)?code:'en';")
     # localize unknown alt labels for actual images; decorative country card images stay decorative.
     head.find('title').text=t['pageTitle']
     setmeta(head,'description',t['description'])
