@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.jpglobaltravel.com/</loc>
@@ -300,11 +300,21 @@
   <url>
     <loc>https://www.jpglobaltravel.com/paquetes.html</loc>
   </url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-vina-montes.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-vina-montes-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-vina-montes-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-vina-montes-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-vina-montes-it.html</loc></url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-vina-montes.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-vina-montes-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-vina-montes-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-vina-montes-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-vina-montes-it.html</loc>
+  </url>
   <url>
     <loc>https://www.jpglobaltravel.com/maceio-verano-2027.html</loc>
   </url>
@@ -470,51 +480,141 @@
   <url>
     <loc>https://www.jpglobaltravel.com/excursion-toledo-segovia-it.html</loc>
   </url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-madrid-imperial.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-torres-del-paine.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-it.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-en.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-pt.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-fr.html</loc></url>
-  <url><loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-it.html</loc></url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-madrid-imperial.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-madrid-imperial-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-torres-del-paine.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-torres-del-paine-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-roxy-dinner-show-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-cocina-argentina-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-palermo-tour-gastronomico-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-buenos-aires-delta-tigre-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-barranco-gastronomico-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-paracas-huacachina-it.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-en.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-pt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-fr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/excursion-lima-identidad-culinaria-it.html</loc>
+  </url>
   <url>
     <loc>https://www.jpglobaltravel.com/cotizacion.html</loc>
   </url>
@@ -578,5 +678,22 @@
   <url>
     <loc>https://www.jpglobaltravel.com/index-it.html</loc>
   </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/index-de.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/index-zh.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/index-ru.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/index-tr.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/index-ja.html</loc>
+  </url>
+  <url>
+    <loc>https://www.jpglobaltravel.com/index-ko.html</loc>
+  </url>
 </urlset>
-
