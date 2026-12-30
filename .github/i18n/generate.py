@@ -109,6 +109,12 @@ for l in langs:
             script.text=code.replace("const l=selector.value;","const l=selector.value;const catalogLang=['es','en','pt','fr','it'].includes(l)?l:'en';").replace("a.href='viator'+(l==='es'?'':'-'+l)","a.href='viator'+(catalogLang==='es'?'':'-'+catalogLang)").replace("a.href='index.html?lang='+l+'&pais='+c+'&servicio='+t+'#destinos-destacados'","a.href=(l==='es'?'index.html':'index-'+l+'.html')+'?pais='+c+'&servicio='+t+'#destinos-destacados'")
         elif 'const key=l.split' in code:
             script.text=code.replace("const key=l.split('-')[0];","const code=l.split('-')[0];const key=['es','en','pt','fr','it'].includes(code)?code:'en';")
+        # Catalogs completed in a new language should open there; direct Viator remains English.
+        if script.getparent() is not None and l not in legacy and f'viator-{l}.html' in available:
+            if 'const catalogLang=' in (script.text or ''):
+                script.text=script.text.replace("const catalogLang=['es','en','pt','fr','it'].includes(l)?l:'en';",f"const catalogLang=l==='{l}'?l:(['es','en','pt','fr','it'].includes(l)?l:'en');")
+            if 'const code=l.split' in (script.text or ''):
+                script.text=script.text.replace("link.href=country.value?'viator'+(key==='es'?'':'-'+key)",f"const catalogKey=code==='{l}'?code:key;const note=link.querySelector('.jp-language-fallback');if(note)note.style.display=country.value&&catalogKey===code?'none':'inline';link.href=country.value?'viator'+(catalogKey==='es'?'':'-'+catalogKey)")
     # localize unknown alt labels for actual images; decorative country card images stay decorative.
     head.find('title').text=t['pageTitle']
     setmeta(head,'description',t['description'])
