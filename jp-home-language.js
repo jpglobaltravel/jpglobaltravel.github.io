@@ -6,7 +6,9 @@
   const has = key => Object.prototype.hasOwnProperty.call(files,key);
   const current = document.documentElement.dataset.homeLanguage;
   const url = new URL(window.location.href);
-  const requested = url.searchParams.get('lang');
+  const alias = {'pt-BR':'pt','zh-Hans':'zh'};
+  const raw = url.searchParams.get('lang');
+  const requested = alias[raw] || raw;
   function target(lang) {
     const next = new URL(files[lang],window.location.href);
     next.search = url.search;
