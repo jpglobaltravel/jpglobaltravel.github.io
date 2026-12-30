@@ -7,9 +7,9 @@ root=p.parents[1]
 cfg=json.loads((p/'catalog.json').read_text())
 source=(p/'catalog-source.html').read_text()
 origin='https://www.jpglobaltravel.com/'
-langs=['es','en','pt','fr','it','de','zh','ru','tr']
-tags={'es':'es','en':'en','pt':'pt-BR','fr':'fr','it':'it','de':'de','zh':'zh-Hans','ru':'ru','tr':'tr'}
-names={'es':'Español','en':'English','pt':'Português','fr':'Français','it':'Italiano','de':'Deutsch','zh':'简体中文','ru':'Русский','tr':'Türkçe'}
+langs=['es','en','pt','fr','it','de','zh','ru','tr','ja','ko']
+tags={'es':'es','en':'en','pt':'pt-BR','fr':'fr','it':'it','de':'de','zh':'zh-Hans','ru':'ru','tr':'tr','ja':'ja','ko':'ko'}
+names={'es':'Español','en':'English','pt':'Português','fr':'Français','it':'Italiano','de':'Deutsch','zh':'简体中文','ru':'Русский','tr':'Türkçe','ja':'日本語','ko':'한국어'}
 navs={'es':('Navegación principal','Idioma','Elige tu país'),'en':('Main navigation','Language','Choose your country'),'pt':('Navegação principal','Idioma','Escolha o país'),'fr':('Navigation principale','Langue','Choisissez votre pays'),'it':('Navigazione principale','Lingua','Scegli il Paese')}
 def page(l):return 'viator.html' if l=='es' else f'viator-{l}.html'
 def home(l):return 'index.html' if l=='es' else f'index-{l}.html'
@@ -49,7 +49,7 @@ for l in langs:
  for x in list(switch):switch.remove(x)
  for k in langs:
   a=etree.SubElement(switch,'a',href=page(k),hreflang=tags[k],lang=tags[k],title=names[k],style='display:inline-block;padding:5px;'+('font-weight:bold;text-decoration:underline;' if k==l else ''))
-  a.text='中文' if k=='zh' else k.upper();a.tail=' '
+  a.text={'zh':'中文','ja':'日本語','ko':'한국어'}.get(k,k.upper());a.tail=' '
   if k==l:a.set('aria-current','page')
  for a in r.xpath('//a[@href]'):
   u=urlsplit(a.get('href'));path=u.path.lstrip('/');q=dict(parse_qsl(u.query,keep_blank_values=True))
