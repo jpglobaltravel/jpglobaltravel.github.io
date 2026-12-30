@@ -151,3 +151,5 @@ La ficha original era únicamente española. Se crearon diez páginas independie
 
 ## Fase 21 — 30/12/2026: preparación de publicación autorizada
 Metadatos de inicio (description, OG, Twitter y JSON-LD) en 11 idiomas alineados con servicios destacados: excursiones y experiencias, hoteles, resorts y cruceros. Se conservan ofertas y páginas históricas. Los cuatro catálogos con imagen externa de Arraial do Cabo pasan a utilizar la misma portada local que los otros siete; no se cambian fotografías de galerías. Compatibilidad adicional de ?lang=pt-BR y ?lang=zh-Hans en portadas. 446 URLs únicas; 385 fichas de excursiones, 35 por catálogo y 11 idiomas. El propietario autorizó la publicación; quedan diferidas la ampliación de galerías y las revisiones visuales, lingüísticas humanas y comerciales. Sin solicitudes de indexación masiva.
+
+- Cierre: enlaces de retorno de los seis formularios nuevos corregidos al idioma correspondiente, también al cambiar el selector con JavaScript. Se conserva el endpoint Formspree y las opciones de consulta existentes; no se envían solicitudes de prueba reales.
