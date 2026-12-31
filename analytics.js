@@ -284,3 +284,27 @@
     init();
   }
 })();
+
+/* Functional language selection, independent of analytics consent.
+   Store only a visitor's explicit language change, never browsing history.
+   The homepage reads this preference on a neutral entry. */
+(function () {
+  const supported = new Set(['es','en','pt','fr','it','de','zh','ru','tr','ja','ko']);
+  function remember(raw) {
+    const lang = String(raw || '').toLowerCase().split(/[-_]/)[0];
+    if (!supported.has(lang)) return;
+    try {
+      localStorage.setItem('jpglobaltravel-language-preference',lang);
+      localStorage.setItem('jpglobaltravel-language',lang);
+    } catch (_) {}
+  }
+  document.addEventListener('click',function (event) {
+    const anchor = event.target.closest && event.target.closest('a[hreflang][lang]');
+    if (!anchor || !anchor.closest('header,nav') || anchor.origin !== location.origin) return;
+    remember(anchor.hreflang);
+  },true);
+  document.addEventListener('change',function (event) {
+    const field = event.target;
+    if (field && field.id === 'site-language') remember(field.value);
+  },true);
+})();
