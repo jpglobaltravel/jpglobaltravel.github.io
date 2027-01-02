@@ -1,0 +1,30 @@
+/* JP Global Travel — proportionately compact experience details, desktop only */
+@media (min-width:900px) and (hover:hover) and (pointer:fine) {
+  header{padding-block:10px}
+  header nav{margin-block:4px}
+  header .brand{font-size:21px}
+  .hero:not(:has(>img)){padding-block:13px 16px}
+  .hero h1{font-size:clamp(25px,3.06vw,34px);margin-block:7px}
+  .hero p{font-size:14px;margin-block:5px}
+  .destination{max-width:var(--jp-detail-cover-width,744px);margin-top:11px}
+  .destination img{max-width:min(100%,92vh);margin-inline:auto}
+  main{max-width:840px;padding-block:8px}
+  main section{margin-block:10px;padding-block:12px}
+  main section h2{font-size:21px;margin-bottom:8px}
+  main section p{margin-block:7px}
+  main section ul,main section ol{margin-block:7px 8px}
+  .gallery,.gallery-title{max-width:var(--jp-detail-gallery-width,493px)}
+  .gallery{gap:9px}
+  .gallery-title{font-size:17px;margin-block:12px 7px}
+  main .booking{padding-block:15px}
+  .return-links{margin-block:13px}
+  footer{padding-block:15px}
+  /* Legacy Río template has its cover and title in two separate blocks. */
+  .hero:has(>img){max-width:744px;margin-block:13px}
+  .hero>img{max-width:100%;max-height:55vh;width:auto;height:auto;margin-inline:auto}
+  .intro{padding-block:23px 15px}
+  .intro h1{font-size:clamp(26px,3.825vw,42.5px);margin-block:10px}
+  .intro .subtitle{font-size:15px}
+  .facts{margin-block:13px}
+  .fact{padding-block:13px}
+}
